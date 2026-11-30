@@ -10,10 +10,10 @@ Meilleur athlète belge de l'année
 
 # Hommes
 
-| Année | Vainqueur        | Remarque |
-| ----- | ---------------- | -------- |
-| 2026  | [[Isaac Kimeli]] |          |
-|       |                  |          |
+| Année | Vainqueur          | Remarque |
+| ----- | ------------------ | -------- |
+| 2026  | [[Isaac Kimeli]]   |          |
+| 2027  | [[Eliott Crestan]] |          |
 # Femmes
 
 | Année | Vainqueur                | Remarque |
@@ -30,4 +30,4 @@ Meilleur athlète belge de l'année
 | 2024  | [[Nafi Thiam]]           |          |
 | 2025  | [[Nafi Thiam]]           |          |
 | 2026  | [[Naomi Van den Broeck]] |          |
-|       |                          |          |
+| 2027  | [[Jana Van Lent]]        |          |

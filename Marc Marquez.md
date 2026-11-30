@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-
+![[image-892.webp|302x351]]
 # Marc Marquez
 
 # Informations Générales

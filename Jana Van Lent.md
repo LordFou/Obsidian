@@ -28,6 +28,8 @@ type: personne
 | 2026  | Ligue de Diamant - Monaco - 3000m                             | 11e                      | Record de Belgique (8:36.14)                      |
 | 2026  | [[Championnats d'Europe d'athlétisme]] - 10km                 | 3e 🥉                    | 31:47.81                                          |
 | 2026  | Athlète européenne du mois d’octobre                          | 1ière                    |                                                   |
+|       |                                                               |                          |                                                   |
+| 2027  | [[Spike d'or]]                                                | 1ière                    |                                                   |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
