@@ -4,37 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "47f748447f738773",
+        "id": "928167bb746c2871",
         "type": "tabs",
         "children": [
           {
-            "id": "0244bab4dc723d30",
+            "id": "f48a33f37d1ba2b5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Journal de bord/2026-11-29.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2026-11-29"
-            }
-          },
-          {
-            "id": "2a5474ffcf363a41",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "Notes de version 1.15.1"
+              "title": "Nouvel onglet"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -201,7 +184,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -222,8 +205,9 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "2a5474ffcf363a41",
+  "active": "18f2722646109de2",
   "lastOpenFiles": [
+    "Journal de bord/2026-11-30.md",
     "Diables Rouges.md",
     "Journal de bord/2026-11-29.md",
     "Alexander Zverev.md",
@@ -252,7 +236,6 @@
     "Attachments/image-886.webp",
     "Loisirs/Sport/Sportifs/Djemila Tassin.md",
     "Loisirs/Sport/Compétitions/Route du Rhum.md",
-    "Alexander Blockx.md",
     "Attachments/image-885.webp",
     "Attachments/image-884.webp",
     "Attachments/image-883.webp",
