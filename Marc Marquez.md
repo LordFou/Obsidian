@@ -17,6 +17,7 @@ type: personne
 | ----- | ---------------------- | -------- | -------- |
 | 2026  | [[GP Brésil]] - Sprint | 1ier     |          |
 | 2026  | [[GP Hongrie]]         | 1ier     |          |
+| 2026  |                        |          |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
