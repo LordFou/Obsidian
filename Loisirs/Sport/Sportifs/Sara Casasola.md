@@ -1,8 +1,7 @@
 ---
 type: personne
 ---
-
-![[image-888.webp|411x284]]
+![[image-895.webp|500x281]]
 # Sara Casasola
 
 # Informations Générales  
@@ -10,7 +9,7 @@ type: personne
 - **Nationalité** :  Italienne
 - **Sport / Discipline** :  [[Cyclocross]]
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  
+- **Équipe(s) / Club(s)** :  Crelan
 - **Période d’activité** :  
 
 # Palmarès et Distinctions  

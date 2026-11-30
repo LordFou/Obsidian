@@ -25,6 +25,7 @@ type: personne
 | 2026  | [[Grand Prix des USA]] - Course      | 3e         |                           |
 | 2026  | [[Grand Prix de Hongrie]]            | Abandon    |                           |
 | 2026  | [[Grand Prix de Las Vegas]] - Course | 3e         |                           |
+| 2026  | [[Grand Prix du Qatar]] - Course     | 3e         |                           |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

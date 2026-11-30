@@ -34,6 +34,7 @@ type: personne
 | 2026  | [[Grand Prix de Bahreïn]] - Course         | 2e         |                                  |
 | 2026  | [[Grand Prix des USA]] - Course            | ==🟡1ier== |                                  |
 | 2026  | [[Grand Prix du Mexique]] - Course         | 3e         |                                  |
+| 2026  | [[Grand Prix du Qatar]] - Course           | ==🟡1ier== |                                  |
 | 2026  | [[Championnat du Monde de F1]]             | ==🟡1ier== |                                  |
 
 # Style et Caractéristiques

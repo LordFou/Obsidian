@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Sport/Sportifs/Sara Casasola.md",
+                "file": "Oscar Piastri.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sara Casasola"
+              "title": "Oscar Piastri"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Sara Cas",
+                "query": "Oscar Pias",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,6 +211,11 @@
   },
   "active": "e5558b048e1865c6",
   "lastOpenFiles": [
+    "Georges Russell.md",
+    "Kimi Antonelli.md",
+    "Loisirs/Sport/Compétitions/Grand Prix du Qatar.md",
+    "Loisirs/Sport/Sportifs/Sara Casasola.md",
+    "Attachments/image-895.webp",
     "Thibau Nys.md",
     "Jana Van Lent.md",
     "Attachments/image-894.webp",
@@ -238,13 +243,9 @@
     "Loisirs/Sport/Sportifs/Lebron James.md",
     "Attachments/image-890.webp",
     "Carlos Alcaraz.md",
-    "Jannik Sinner.md",
-    "conflict-files-obsidian-git.md",
-    "Super-G.md",
     "Attachments/image-889.webp",
     "Attachments/image-888.webp",
     "Attachments/image-887.webp",
-    "Attachments/image-886.webp",
-    "Attachments/image-885.webp"
+    "Attachments/image-886.webp"
   ]
 }
