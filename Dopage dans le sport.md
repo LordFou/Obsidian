@@ -18,3 +18,6 @@
 
 # Manquement aux obligations
 - L'athlète et heptathlonienne [[Auriana Lazraq-Khlass]], 27 ans, a manqué à ses obligations de localisation, les 'whereabouts', à trois reprises en un an => 22 mois de suspension (Novembre 2026)
+
+# Refus de contrôle
+- [[Arthur Rinderknech]], confortablement installé dans le Top 100 à l’ATP depuis plusieurs années, risquerait une suspension de 4 ans pour avoir refusé un contrôle antidopage plus tôt dans l’année (Novembre 2026)

@@ -5,18 +5,18 @@ type: personne
 # Federica Brignone
 
 # Informations Générales
-- **Date de naissance** :  
+- **Date de naissance** :  1990
 - **Nationalité** :  Italienne
-- **Sport / Discipline** :  Ski
-- **Poste / Spécialité** (si applicable) :  Super G
+- **Sport / Discipline** :  [[Ski]]
+- **Poste / Spécialité** (si applicable) :  [[Super-G]]
 - **Équipe(s) / Club(s)** :  
-- **Période d’activité** :  
+- **Période d’activité** :  - Novembre (2026)
 
 # Palmarès et Distinctions
-| Année | Compétition | Résultat | Remarque |
-| ----- | ----------- | -------- | -------- |
-| 2026  | [[JO 2026]] | 1ière    |          |
-|       |             |          |          |
+| Année | Compétition           | Résultat | Remarque |
+| ----- | --------------------- | -------- | -------- |
+| 2026  | [[JO 2026]] - Super-G | 1ière 🥇 |          |
+|       |                       |          |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
