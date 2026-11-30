@@ -23,10 +23,13 @@ type: personne
 | 2022  | Championnat du Monde (Kemah)         | 2e        |          |
 | 2024  | [[JO 2024]]                          | 7e        |          |
 | 2024  | Championnat du Monde (Mar del Plata) | 2e        |          |
+|       |                                      |           |          |
 | 2025  | Sail Melbourne - classe ILCA6        | ==1ière== |          |
 | 2025  | Championnat d'Europe                 | 3e        |          |
+|       |                                      |           |          |
 | 2026  | Championnat d'Europe                 | 3e        |          |
 | 2026  | Championnat du Monde - classe ILCA6  | 2e        |          |
+| 2026  | Sail Melbourne - classe ILCA6        | 2e        |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
