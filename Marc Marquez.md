@@ -6,24 +6,26 @@ type: personne
 
 # Informations Générales
 - **Date de naissance** :  
-- **Nationalité** :  
-- **Sport / Discipline** :  
+- **Nationalité** :  Espagnol
+- **Sport / Discipline** :  [[Moto]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  
-- **Période d’activité** :  
+- **Période d’activité** :  - Novembre 2026
 
 # Palmarès et Distinctions
-| Année | Compétition            | Résultat | Remarque |
-| ----- | ---------------------- | -------- | -------- |
-| 2026  | [[GP Brésil]] - Sprint | 1ier     |          |
-| 2026  | [[GP Hongrie]]         | 1ier     |          |
-| 2026  |                        |          |          |
+| Année | Compétition                      | Résultat | Remarque |
+| ----- | -------------------------------- | -------- | -------- |
+| 2026  | [[GP Brésil]] - Sprint           | 1ier     |          |
+| 2026  | [[GP Hongrie]]                   | 1ier     |          |
+| 2026  | [[Championnat du Monde de Moto]] | 1ier     |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants
-Lister les records battus, les moments légendaires ou les anecdotes notables.
+- 8 titres de champion du monde
+- 225 Grand-Prix
+- 80 victoires
 
 # Controverses ou Événements Importants
 Évoquer les polémiques ou moments clés de sa carrière.
