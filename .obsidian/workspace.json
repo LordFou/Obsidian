@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "928167bb746c2871",
+        "id": "c9dcb9eb8574d8cb",
         "type": "tabs",
         "children": [
           {
-            "id": "f48a33f37d1ba2b5",
+            "id": "e5558b048e1865c6",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -51,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Diables",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -207,6 +207,11 @@
   },
   "active": "18f2722646109de2",
   "lastOpenFiles": [
+    "conflict-files-obsidian-git.md",
+    "Super-G.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/OctaRace.md",
+    "Journal de bord/2026-11-24.md",
+    "Attachments/image-889.webp",
     "Journal de bord/2026-11-30.md",
     "Diables Rouges.md",
     "Journal de bord/2026-11-29.md",
@@ -231,17 +236,12 @@
     "Dries Van Langendonck.md",
     "Attachments/image-887.webp",
     "Jasper De Buyst.md",
-    "6 Jours de Gand.md",
-    "Loisirs/Sport/Sportifs/Jonas Gerckens.md",
     "Attachments/image-886.webp",
-    "Loisirs/Sport/Sportifs/Djemila Tassin.md",
-    "Loisirs/Sport/Compétitions/Route du Rhum.md",
     "Attachments/image-885.webp",
     "Attachments/image-884.webp",
     "Attachments/image-883.webp",
     "Attachments/image-882.webp",
     "Attachments/image-881.webp",
-    "Attachments/image-880.webp",
-    "Attachments/image-879.webp"
+    "Attachments/image-880.webp"
   ]
 }

@@ -8,10 +8,10 @@ type: event
 
 # Hommes
 
-| Année | Vainqueur | Remarque |
-| ----- | --------- | -------- |
-| 2026  | Sénégal   |          |
-|       |           |          |
+| Année | Vainqueur | Remarque                                                       |
+| ----- | --------- | -------------------------------------------------------------- |
+| 2026  | Sénégal   | Grosse polémique sur le résultat.<br>Victoire contre le Maroc. |
+|       |           |                                                                |
 # Femmes
 
 | Année | Vainqueur | Remarque |
