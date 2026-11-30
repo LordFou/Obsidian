@@ -11,14 +11,14 @@
             "id": "e5558b048e1865c6",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "Loisirs/Sport/Sportifs/Lebron James.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Lebron James"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Lebron James",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,6 +211,9 @@
   },
   "active": "e5558b048e1865c6",
   "lastOpenFiles": [
+    "Attachments/image-890.webp",
+    "Carlos Alcaraz.md",
+    "Jannik Sinner.md",
     "conflict-files-obsidian-git.md",
     "Super-G.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/OctaRace.md",
@@ -221,7 +224,6 @@
     "Journal de bord/2026-11-29.md",
     "Alexander Zverev.md",
     "Loisirs/Sport/Compétitions/ATP Finals.md",
-    "Carlos Alcaraz.md",
     "Loisirs/Sport/Sportifs/Sacha Coenen.md",
     "Loisirs/Sport/Sportifs/Sara Casasola.md",
     "Thibau Nys.md",
@@ -237,9 +239,7 @@
     "Loisirs/Sport/Sportifs/Maelys Dapa.md",
     "Dopage dans le sport.md",
     "Primoz Roglic.md",
-    "Dries Van Langendonck.md",
     "Attachments/image-887.webp",
-    "Jasper De Buyst.md",
     "Attachments/image-886.webp",
     "Attachments/image-885.webp",
     "Attachments/image-884.webp",
