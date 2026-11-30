@@ -18,10 +18,14 @@ type: personne
 | ----- | ----------------------------------- | --------------- | --------------------------------------------------------------------- |
 | 2023  | [[Tournoi de Montréal]]             | ==Vainqueur==   |                                                                       |
 |       |                                     |                 |                                                                       |
+| 2024  | [[Australian Open]]                 | ==🟡Vainqueur== |                                                                       |
+|       |                                     |                 |                                                                       |
+| 2025  | [[Australian Open]]                 | ==🟡Vainqueur== |                                                                       |
 | 2025  | [[Roland-Garros]]                   | Finaliste       | Premier mondiale lors du tournoi<br>Défaite contre [[Carlos Alcaraz]] |
 | 2025  | [[Tournoi de Paris]]                | ==Vainqueur==   |                                                                       |
 | 2025  | [[Wimbledon]]                       | ==Vainqueur==   |                                                                       |
 |       |                                     |                 |                                                                       |
+| 2026  | [[Australian Open]]                 | Demi-finale     | Défaite contre [[Novak Djokovic]]                                     |
 | 2026  | [[Tournoi de Doha]]                 | Quart de finale |                                                                       |
 | 2026  | [[Tournoi Indian Wells]]            | ==Vainqueur==   | Victoire contre [[Daniil Medvedev]]                                   |
 | 2026  | [[Tournoi de Miami]]                | ==Vainqueur==   |                                                                       |
@@ -36,6 +40,8 @@ type: personne
 | 2026  | [[US Open]]                         | Forfait         | Blessé au genou                                                       |
 | 2026  | [[Tournoi de Pékin]]                | Forfait         |                                                                       |
 | 2026  | [[Tournoi de Shangaï]]              | Forfait         |                                                                       |
+|       |                                     |                 |                                                                       |
+| 2027  | [[Australian Open]]                 | Forfait         |                                                                       |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

@@ -11,7 +11,8 @@ type: event
 | Année | Vainqueur              | Nationalité | Remarque                  |
 | ----- | ---------------------- | ----------- | ------------------------- |
 | 2014  | [[Stanislas Wawrinka]] | Suisse      |                           |
-| 2025  | [[Carlos Alcaraz]]     | Espagnol    |                           |
+| 2024  | [[Jannik Sinner]]      | Italien     |                           |
+| 2025  | [[Jannik Sinner]]      | Italien     |                           |
 | 2026  | [[Carlos Alcaraz]]     | Espagnol    | contre [[Novak Djokovic]] |
 |       |                        |             |                           |
 |       |                        |             |                           |
