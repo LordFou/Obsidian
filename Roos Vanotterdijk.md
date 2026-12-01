@@ -48,8 +48,8 @@ type: personne
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 50m Pap                                | ==🟡1ière==                                                  | 24.56 (Finale)                                             | Record de Belgique                 |
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 200m 4N                                | 2e                                                           | 2:05.07 (Finale)                                           | Record de Belgique                 |
 | 2026  | Coupe du Monde - Classement général                                           | 3e                                                           |                                                            |                                    |
-| 2026  | Championnat du Monde - Petit Bain - 50m Pap                                   | 2e (Série)<br>()                                             | 24.80 (Série)                                              |                                    |
-| 2026  | Championnat du Monde - Petit Bain - 200m 4n                                   | 5e (Série)<br>4e (Série)                                     | ? (Série)<br>                                              |                                    |
+| 2026  | Championnat du Monde - Petit Bain - 50m Pap                                   | 2e (Série)<br>? (Demi)                                       | 24.80 (Série)<br>24.85 (Demi)                              |                                    |
+| 2026  | Championnat du Monde - Petit Bain - 200m 4n                                   | 5e (Série)<br>4e (Finale)                                    | ? (Série)<br>                                              |                                    |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
