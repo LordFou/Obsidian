@@ -25,6 +25,7 @@ type: personne
 | 2026  | Championnat d'Europe de Natation - 200m Nl             | 7e (Finale)               | ==Record de Belgique==              |
 | 2026  | Championnat d'Europe de Natation - 400m Nl             | 7e (Série)<br>7e (Finale) | 4:11.03 (Série)<br>4:08:20 (Finale) |
 | 2026  | Championnat d'Europe de Natation - 200m Pap            | 8e (Finale)               |                                     |
+| 2026  | Championnat du Monde - Petit Bain - 400m 4n            | 16e (Série)               |                                     |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

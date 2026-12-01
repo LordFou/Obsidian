@@ -15,10 +15,10 @@ type: personne
 
 # Palmarès et Distinctions  
 
-| Année | Compétition                                | Résultat    | Remarque |
-| ----- | ------------------------------------------ | ----------- | -------- |
-| 2026  | Championnat d'Europe de Natation - 400m 4n | 15e (Série) | 4:20.30  |
-|       |                                            |             |          |
+| Année | Compétition                                 | Résultat    | Remarque |
+| ----- | ------------------------------------------- | ----------- | -------- |
+| 2026  | Championnat d'Europe de Natation - 400m 4n  | 15e (Série) | 4:20.30  |
+| 2026  | Championnat du Monde - Petit Bain - 200m 4n | 22e (Série) |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.
