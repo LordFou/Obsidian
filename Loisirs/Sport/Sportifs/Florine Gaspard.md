@@ -37,6 +37,7 @@ type: personne
 | 2026  | Coupe du Monde (Tachkent) - Petit Bain - 50m Br                          | 3e                                            | 30.13 (Série)<br>29.86 (Finale)                        |                                          |
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 100m Br                           | 4e                                            | 1.05.29 (Finale)                                       |                                          |
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 50m Br                            | 2e                                            | 29.71 (Finale)                                         |                                          |
+| 2026  | Championnat du Monde - Petit Bain - 100m Br                              | 5e (Série)<br>4e (Finale)                     | ? (Série)<br>                                          |                                          |
 
 
 # Style et Caractéristiques
