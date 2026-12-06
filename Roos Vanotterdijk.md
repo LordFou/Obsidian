@@ -51,6 +51,7 @@ type: personne
 | 2026  | Championnat du Monde - Petit Bain - 50m Pap                                   | 2e (Série)<br>? (Demi)<br>9e (Finale)                        | 24.80 (Série)<br>24.85 (Demi)<br>24.98 (Finale)            |                                             |
 | 2026  | Championnat du Monde - Petit Bain - 200m 4n                                   | 5e (Série)<br>4e (Finale)                                    | ? (Série)<br>                                              |                                             |
 | 2026  | Championnat du Monde - Petit Bain - 100m Nl                                   | Forfait                                                      |                                                            | Pour se concentrer sur la finale du 50m Pap |
+| 2026  | Championnat du Monde - Petit Bain - 100m 4n                                   | 2e (Série) - Disqualification                                | Faux Départ                                                |                                             |
 |       |                                                                               |                                                              |                                                            |                                             |
 
 # Style et Caractéristiques

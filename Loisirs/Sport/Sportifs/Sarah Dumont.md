@@ -27,6 +27,8 @@ type: personne
 | 2026  | Championnat d'Europe de Natation - 200m Pap            | 8e (Finale)               |                                     |
 | 2026  | Championnat du Monde - Petit Bain - 400m 4n            | 16e (Série)               |                                     |
 | 2026  | Championnat du Monde - Petit Bain - 800m Nl            | 16e (Série)               | 8.18.84 (==🟡Record de Belgique==)  |
+| 2026  | Championnat du Monde - Petit Bain - 200m Pap           | 20e (Série)               | 2.09.39                             |
+|       |                                                        |                           |                                     |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

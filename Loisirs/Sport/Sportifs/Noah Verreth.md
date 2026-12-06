@@ -20,6 +20,7 @@ type: personne
 | 2026  | Championnats d'Europe de Natation - 50m Dos  | Série                   |                               |
 | 2026  | Championnats d'Europe de Natation - 100m Dos | Série                   |                               |
 | 2026  | Championnat du Monde - Petit Bain - 100m Dos | 16e (Série)<br>? (Demi) | 50.41 (Série)<br>50.62 (Demi) |
+| 2026  | Championnat du Monde - Petit Bain - 50m Dos  | 23e (Série)             | 23.28                         |
 |       |                                              |                         |                               |
 
 # Style et Caractéristiques
