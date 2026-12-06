@@ -15,6 +15,8 @@ type: personne
 # Palmarès et Distinctions
 | Année | Compétition                                                          | Résultat                                          | Remarque                                                     |                                              |
 | ----- | -------------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------- |
+| 2024  | Championnat du Monde - Petit Bain - 200m Nl                          | 3e 🥉                                             |                                                              |                                              |
+|       |                                                                      |                                                   |                                                              |                                              |
 | 2025  | [[Championnat du Monde de Natation\|Championnat du Monde]] - 400m Nl |                                                   |                                                              |                                              |
 | 2025  | [[Championnat du Monde de Natation\|Championnat du Monde]] - 200m Nl | Demi-finale                                       | 1:46.23                                                      |                                              |
 | 2025  | [[Championnat du Monde de Natation\|Championnat du Monde]] - 200m 4n | Demi-finale                                       | 2:00.18                                                      |                                              |
@@ -36,6 +38,7 @@ type: personne
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 1500m Nl                      | ==🟡1ier==                                        | 14.33.14 (Finale)                                            | Record de Belgique                           |
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 800m Nl                       | ==🟡1ier==                                        | 7.30.76 (Finale)                                             |                                              |
 | 2026  | Coupe du Monde - Classement général                                  | 3e                                                |                                                              |                                              |
+| 2026  | Championnat du Monde - Petit Bain - 400m Nl                          | 5e (Série)<br>(Finale)                            | 3.37.55 (Série)<br>(Finale)<br>                              |                                              |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
