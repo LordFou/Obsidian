@@ -25,6 +25,7 @@ type: personne
 | 2026  | [[Superprestige]] - Middelkerke            | 2e         |          |
 | 2026  | Aardbeiencross                             | Abandon    |          |
 | 2026  | Bollekescross                              | 2e         |          |
+| 2026  | [[Superprestige]] - Ruddervoorde           | ==🟡1ier== |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

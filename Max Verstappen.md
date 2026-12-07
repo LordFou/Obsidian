@@ -43,6 +43,7 @@ type: personne
 | 2026  | [[Grand Prix du Mexique]] - Course                | ==🟡1ier== |          |
 | 2026  | [[Grand Prix du Brésil]] - Course                 | 2e         |          |
 | 2026  | [[Grand Prix de Las Vegas]] - Course              | ==🟡1ier== |          |
+| 2026  | [[Grand Prix Abu Dhabi]]- Course                  | ==🟡1ier== |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

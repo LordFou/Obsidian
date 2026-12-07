@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Sport/Sportifs/Florine Gaspard.md",
+                "file": "Loisirs/Sport/Sportifs/Michael Vanthourenhout.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Florine Gaspard"
+              "title": "Michael Vanthourenhout"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Jelle Geens",
+                "query": "Michael Vanthourenhout",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,10 +211,14 @@
   },
   "active": "92662a0ebf40cbcd",
   "lastOpenFiles": [
+    "Loisirs/Sport/Compétitions/Grand Prix Abu Dhabi.md",
+    "Max Verstappen.md",
+    "Loisirs/Sport/Sportifs/Pierre Gasly.md",
+    "Attachments/image-903.webp",
+    "Loisirs/Sport/Sportifs/Florine Gaspard.md",
     "Attachments/image-902.webp",
     "Roos Vanotterdijk.md",
     "Loisirs/Sport/Sportifs/Lucas Henveaux.md",
-    "Loisirs/Sport/Sportifs/Florine Gaspard.md",
     "Jelle Geens.md",
     "Attachments/image-901.webp",
     "Attachments/image-900.webp",
@@ -241,11 +245,7 @@
     "Sam Maes.md",
     "Loisirs/Sport/Equipes/Belgian Lions.md",
     "Oscar Piastri.md",
-    "Georges Russell.md",
-    "Kimi Antonelli.md",
     "Attachments/image-895.webp",
-    "Attachments/image-894.webp",
-    "Attachments/image-893.webp",
-    "Attachments/image-892.webp"
+    "Attachments/image-894.webp"
   ]
 }
