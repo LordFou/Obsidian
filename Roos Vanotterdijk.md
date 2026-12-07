@@ -52,7 +52,8 @@ type: personne
 | 2026  | Championnat du Monde - Petit Bain - 200m 4n                                   | 5e (Série)<br>4e (Finale)                                    | ? (Série)<br>                                              |                                             |
 | 2026  | Championnat du Monde - Petit Bain - 100m Nl                                   | Forfait                                                      |                                                            | Pour se concentrer sur la finale du 50m Pap |
 | 2026  | Championnat du Monde - Petit Bain - 100m 4n                                   | 2e (Série) - Disqualification                                | Faux Départ                                                |                                             |
-| 2026  | Championnat du Monde - Petit Bain - 100m Pap                                  | 5e (Série)<br>2e (Demi)<br> (Finale)                         | 55.98 (Série)<br>54.85 (Demi)<br> (Finale)                 |                                             |
+| 2026  | Championnat du Monde - Petit Bain - 100m Pap                                  | 5e (Série)<br>2e (Demi)<br>2e (Finale)                       | 55.98 (Série)<br>54.85 (Demi)<br>54.46 (Finale)            | Record de Belgique<br>Record d'Eur          |
+| 2026  | Championnat du Monde - Petit Bain - 50m Nl                                    | ? (Série)<br>(Demi)<br>(Finale)                              | 24.13 (Série)<br>(Demi)<br>(Finale)<br>                    |                                             |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

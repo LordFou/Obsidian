@@ -20,7 +20,7 @@ type: personne
 | 2026  | Championnat d'Europe de Natation - 400m 4n  | 15e (Série) | 4:20.30                  |
 | 2026  | Championnat du Monde - Petit Bain - 200m 4n | 22e (Série) |                          |
 | 2026  | Championnat du Monde - Petit Bain - 400m Nl | 23e (Série) | 3.42.10 (Série) (PB)<br> |
-| 2026  | Championnat du Monde - Petit Bain - 400m 4n |             |                          |
+| 2026  | Championnat du Monde - Petit Bain - 400m 4n | 14e (Série) | 4.07.90 (Série)          |
 |       |                                             |             |                          |
 
 # Style et Caractéristiques  
