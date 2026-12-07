@@ -38,7 +38,7 @@ type: personne
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 100m Br                           | 4e                                            | 1.05.29 (Finale)                                                                              |                                          |
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 50m Br                            | 2e                                            | 29.71 (Finale)                                                                                |                                          |
 | 2026  | Championnat du Monde - Petit Bain - 100m Br                              | 9e (Série)<br>3e (Demi)<br>3e (Finale) 🥉     | 1.04.33 (Série)<br>1.03.45 (Demi) (Record Belgique)<br>1:03.41 (Finale) (Record Belgique)<br> |                                          |
-| 2026  | Championnat du Monde - Petit Bain - 50m Br                               | 5e (Série)<br>(Demi)<br>(Finale)              | 29.48 (Série)<br>(Demi)<br>(Finale)<br>                                                       |                                          |
+| 2026  | Championnat du Monde - Petit Bain - 50m Br                               | 5e (Série)<br>4e (Demi)<br>(Finale)           | 29.48 (Série)<br>29.33 (Demi)<br>(Finale)<br>                                                 |                                          |
 
 
 # Style et Caractéristiques
@@ -65,4 +65,4 @@ Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, e
 - [Article détaillé](#)
 ![[image-782.webp|500x281]]      ![[image-896.webp|500x281]]
 
-![[image-897.webp|500x281]]      
+![[image-897.webp|500x281]]      ![[image-900.webp|500x281]]      
