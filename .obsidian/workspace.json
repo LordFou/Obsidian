@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Sport/Sportifs/Michael Vanthourenhout.md",
+                "file": "Kimi Antonelli.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Michael Vanthourenhout"
+              "title": "Kimi Antonelli"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Michael Vanthourenhout",
+                "query": "Kimi",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,8 +211,11 @@
   },
   "active": "92662a0ebf40cbcd",
   "lastOpenFiles": [
-    "Loisirs/Sport/Compétitions/Grand Prix Abu Dhabi.md",
+    "Oscar Piastri.md",
     "Max Verstappen.md",
+    "Loisirs/Sport/Sportifs/Inge van der Heijden.md",
+    "Loisirs/Sport/Sportifs/Michael Vanthourenhout.md",
+    "Loisirs/Sport/Compétitions/Grand Prix Abu Dhabi.md",
     "Loisirs/Sport/Sportifs/Pierre Gasly.md",
     "Attachments/image-903.webp",
     "Loisirs/Sport/Sportifs/Florine Gaspard.md",
@@ -242,9 +245,6 @@
     "Championnat du Monde de Natation.md",
     "Journal de bord/2026-12-01.md",
     "Coupe Davis.md",
-    "Sam Maes.md",
-    "Loisirs/Sport/Equipes/Belgian Lions.md",
-    "Oscar Piastri.md",
     "Attachments/image-895.webp",
     "Attachments/image-894.webp"
   ]

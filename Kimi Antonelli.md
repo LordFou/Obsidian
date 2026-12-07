@@ -36,6 +36,9 @@ type: personne
 | 2026  | [[Grand Prix du Mexique]] - Course         | 3e         |                                  |
 | 2026  | [[Grand Prix du Qatar]] - Course           | ==🟡1ier== |                                  |
 | 2026  | [[Championnat du Monde de F1]]             | ==🟡1ier== |                                  |
+| 2026  | [[Grand Prix Abu Dhabi]] - Course          | 3e         |                                  |
+|       |                                            |            |                                  |
+| 2027  |                                            |            |                                  |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
