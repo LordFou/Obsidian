@@ -36,6 +36,8 @@ Tous les résultats de match des [[Diables Rouges]] => [RTBF Sport](https://www.
 |       |         |          |                            |
 # U17
 
-| Année | Epreuve | Résultat | Remarque                                                                                                                                                                                                                    |
-| ----- | ------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 2025  | Euro    | Finale   | Vic
+| Année | Epreuve | Résultat   | Remarque                                                                                                                                                                                                                                                                  |
+| ----- | ------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2025  | Euro    | Finale     | Victoire en demi contre la France<br>Défaite aux tirs au but contre l'Ital                                                                                                                                                                                                |
+| 2026  | Mondial | 1/4 Finale | Phase de groupe - Victoire contre le Vietnam (3-2)<br>Phase de groupe - Défaite contre le Mali (1-2)<br>Phase de groupe - Victoire contre la Nouvelle-Zélande (6-0)<br>1/8 finale - Victoire contre l'Arabie Saoudite (2-0)<br>1/4 finale - Défaite contre l'Italie (0-2) |
+|       |         |            |                                                                                                                                                                                                                                                                           |
