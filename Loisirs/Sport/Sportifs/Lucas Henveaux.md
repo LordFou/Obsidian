@@ -40,6 +40,7 @@ type: personne
 | 2026  | Coupe du Monde - Classement général                                  | 3e                                                |                                                              |                                              |
 | 2026  | Championnat du Monde - Petit Bain - 400m Nl                          | 5e (Série)<br>5e (Finale)                         | 3.37.55 (Série)<br>3.35.53 (Finale)<br>                      | Record de Belgique                           |
 | 2026  | Championnat du Monde - Petit Bain - 800m Nl                          | 7e (Série)                                        | 7.31.39 (Série)<br>                                          |                                              |
+| 2026  | Championnat du Monde - Petit Bain - 200m Nl                          | 8e (Finale)                                       | 1.42.14 (Finale)<br>                                         |                                              |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

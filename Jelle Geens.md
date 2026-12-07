@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-![[image-481.webp]]
+ ![[image-901.webp|372x340]]
 # Jelle Geens
 
 # Informations Générales
@@ -22,6 +22,7 @@ type: personne
 | 2026  | Ironman 70.3 - Geelong - Australie    | 2e       |                          |
 | 2026  | Ironman 70.3 - Texas - USA            | Abandon  | victime de crampes       |
 | 2026  | Ironman 70.3 - Hawaï - USA            |          |                          |
+| 2026  | Ironman - Busselton - Australie       | 1ier     |                          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
