@@ -62,6 +62,6 @@ Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, e
 # Sources et Références
 - [Lien vers une source](#)
 - [Article détaillé](#)
-![[image-782.webp|500x281]]
+![[image-782.webp|500x281]]      ![[image-896.webp|500x281]]
 
-![[image-896.webp|500x281]]
+![[image-897.webp|500x281]]

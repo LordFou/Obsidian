@@ -38,7 +38,7 @@ type: personne
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 1500m Nl                      | ==🟡1ier==                                        | 14.33.14 (Finale)                                            | Record de Belgique                           |
 | 2026  | Coupe du Monde (Astana) - Petit Bain - 800m Nl                       | ==🟡1ier==                                        | 7.30.76 (Finale)                                             |                                              |
 | 2026  | Coupe du Monde - Classement général                                  | 3e                                                |                                                              |                                              |
-| 2026  | Championnat du Monde - Petit Bain - 400m Nl                          | 5e (Série)<br>(Finale)                            | 3.37.55 (Série)<br>(Finale)<br>                              |                                              |
+| 2026  | Championnat du Monde - Petit Bain - 400m Nl                          | 5e (Série)<br>5e (Finale)                         | 3.37.55 (Série)<br>3.35.53 (Finale)<br>                      | Record de Belgique                           |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
@@ -48,10 +48,14 @@ Lister les records battus, les moments légendaires ou les anecdotes notables.
 
 # Controverses ou Événements Importants
 - Record de Belgique
-	- 800m Nl => 7:28.03
-	- 400m 4n => 4:03.89 (Petit Bain)
-	- 200m Nl => 1:45.72 (Grand Bain)
-	- 1500m Nl => ?
+	- Petit Bain
+		- 200m Nl => 1.41.13
+		- 400m Nl => 3.35.53 (Décembre 2026)
+		- 800m Nl => 7.28.03 
+		- 1500m Nl => 14.33.14
+		- 400m 4n => 4:03.89
+	- Grand Bain
+		- 200m Nl => 1:45.72
 
 # Retraite et Reconversion
 Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, etc.).
