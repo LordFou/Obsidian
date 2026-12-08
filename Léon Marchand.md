@@ -16,6 +16,7 @@ type: personne
 | Année | Compétition                                                          | Résultat | Remarque                        |
 | ----- | -------------------------------------------------------------------- | -------- | ------------------------------- |
 | 2025  | [[Championnat du Monde de Natation\|Championnat du Monde]] - 200m 4n | 1ier     | 1:52.69 - World Record en série |
+| 2026  | Championnat du Monde - Petit Bain - 50m Br                           |          |                                 |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
@@ -24,7 +25,7 @@ Décrire le style de jeu, les points forts/faibles, les particularités.
 Lister les records battus, les moments légendaires ou les anecdotes notables.
 
 # Controverses ou Événements Importants
-Évoquer les polémiques ou moments clés de sa carrière.
+- blessure à l’adducteur contractée à l'été 
 
 # Retraite et Reconversion
 Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, etc.).
