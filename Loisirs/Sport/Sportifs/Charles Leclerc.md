@@ -9,7 +9,7 @@ type: personne
 - **Nationalité** :  Français
 - **Sport / Discipline** :  [[F1]]
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  [[Ferrari]]
+- **Équipe(s) / Club(s)** :  [[Ferrari - Team F1]]
 - **Période d’activité** :  
 
 # Palmarès et Distinctions

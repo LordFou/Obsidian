@@ -9,7 +9,7 @@ type: personne
 - **Nationalité** : Italien
 - **Sport / Discipline** :  [[F1]]
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  [[Mercedes]]
+- **Équipe(s) / Club(s)** :  [[Mercedes - Team F1]]
 - **Période d’activité** :  
 
 # Palmarès et Distinctions

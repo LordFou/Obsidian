@@ -9,7 +9,7 @@ type: personne
 - **Nationalité** :  Néerlandais
 - **Sport / Discipline** :  F1
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  [[RedBull]]
+- **Équipe(s) / Club(s)** :  [[Redbull - Team F1]]
 - **Période d’activité** :  
 
 # Palmarès et Distinctions

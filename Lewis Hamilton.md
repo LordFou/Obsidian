@@ -9,7 +9,7 @@ type: personne
 - **Nationalité** :  Anglais
 - **Sport / Discipline** :  [[F1]]
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  [[Mercedes]],[[Ferrari]]
+- **Équipe(s) / Club(s)** :  [[Mercedes - Team F1]], [[Ferrari - Team F1]]
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
