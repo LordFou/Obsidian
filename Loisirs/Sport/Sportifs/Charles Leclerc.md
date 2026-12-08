@@ -24,7 +24,7 @@ type: personne
 | 2026  | [[Grand Prix de Belgique]]        | 2e       |          |
 | 2026  | [[Grand Prix d'Italie]]           | Abandon  | Crash    |
 | 2026  | [[Grand Prix des USA]] - Course   | 2e       |          |
-|       |                                   |          |          |
+| 2026  | [[Championnat du Monde de F1]]    | 6e       |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

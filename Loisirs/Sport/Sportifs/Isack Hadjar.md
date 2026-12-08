@@ -19,6 +19,7 @@ type: personne
 | ----- | ------------------------------------- | -------- | -------- |
 | 2026  | [[Grand Prix d'Azerbaïdjan]] - Course | 3e       |          |
 | 2026  | [[Grand Prix du Brésil]] - Course     | 3e       |          |
+| 2026  | [[Championnat du Monde de F1]]        | 8e       |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.

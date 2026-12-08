@@ -31,6 +31,8 @@ type: personne
 | 2026  | [[Grand Prix d'Azerbaïdjan]] - Course      | ==1ier== |                    |
 | 2026  | [[Grand Prix de Bahreïn]] - Course         | Abandon  |                    |
 | 2026  | [[Grand Prix du Qatar]] - Course           | 2e       |                    |
+| 2026  | [[Championnat du Monde de F1]]             | 3e       |                    |
+|       |                                            |          |                    |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
