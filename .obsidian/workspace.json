@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Léon Marchand.md",
+                "file": "Loisirs/Sport/Sportifs/Pieter Devos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Léon Marchand"
+              "title": "Pieter Devos"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Florine",
+                "query": "Pieter Devos",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,8 +211,11 @@
   },
   "active": "6182b99b25cefca0",
   "lastOpenFiles": [
-    "Loisirs/Sport/Sportifs/Florine Gaspard.md",
+    "Loisirs/Sport/Sportifs/Niels Bruynseels.md",
+    "Loisirs/Sport/Sportifs/Pieter Devos.md",
     "Léon Marchand.md",
+    "Attachments/image-904.webp",
+    "Loisirs/Sport/Sportifs/Florine Gaspard.md",
     "Journal de bord/2026-12-08.md",
     "Kimi Antonelli.md",
     "Oscar Piastri.md",
@@ -243,9 +246,6 @@
     "Loisirs/Sport/Sportifs/Sarah Dumont.md",
     "Journal de bord/2026-12-07.md",
     "Attachments/image-896.webp",
-    "Milan Fretin.md",
-    "Red Flames.md",
-    "Attachments/image-895.webp",
-    "Attachments/image-894.webp"
+    "Attachments/image-895.webp"
   ]
 }
