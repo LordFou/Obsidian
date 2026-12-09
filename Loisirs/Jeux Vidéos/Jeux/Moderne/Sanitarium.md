@@ -30,9 +30,9 @@ tags: mediaDB/game
 - **Développeur** : 
 	- Studio : [[DreamForge Intertainment]]
 	- Personnalités : 
-- **Éditeur** : [[Ziggurat]]
+- **Éditeur** : [[Ziggurat Interactive]]
 - **Plateformes** : [[PC]]
-- **Franchise** : 
+- **Franchise** : [[Franchise Sanitarium]]
 - **Genre** : [[Aventure]], [[Point & Click]], [[Horreur]]
 - **Résumé** :  le joueur est plongé dans la peau d'un homme amnésique, le visage couvert de bandages, qui se réveille dans un asile délabré après un accident de voiture.
 
@@ -51,6 +51,9 @@ tags: mediaDB/game
 - **Personnages principaux** : 
 - **Ennemis** :
 - **Thèmes abordés** : 
+	- [[la maladie mentale]]
+	- [[Le deuil]]
+	- [[la culpabilité]]
 - **Influencé par** :
 - **A inspiré** : 
 - **Comparable à** :
