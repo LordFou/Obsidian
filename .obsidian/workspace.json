@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Sport/Sportifs/Shai Gilgeous-Alexander.md",
+                "file": "Loisirs/Sport/Compétitions/Novak Djokovic.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shai Gilgeous-Alexander"
+              "title": "Novak Djokovic"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Boston",
+                "query": "Novak",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -207,6 +207,8 @@
   },
   "active": "2054b0cb3e51a3ee",
   "lastOpenFiles": [
+    "Attachments/image-905.webp",
+    "Loisirs/Sport/Sportifs/Shai Gilgeous-Alexander.md",
     "San Antonio Spurs.md",
     "Loisirs/Sport/Compétitions/NBA Cup.md",
     "NBA.md",
@@ -241,8 +243,6 @@
     "Jannik Sinner.md",
     "Australian Open.md",
     "Carlos Alcaraz.md",
-    "Loisirs/Jeux Vidéos/Another World.md",
-    "Journal de bord/2026-11-30.md",
     "Loisirs/Jeux Vidéos/Musées",
     "Famille/Vacances/Danemark/Bork Havn",
     "Famille/Vacances/Danemark",
