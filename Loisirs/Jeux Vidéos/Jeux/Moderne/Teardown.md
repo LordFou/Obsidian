@@ -34,7 +34,6 @@ tags: mediaDB/game
 	- Studio : [[Tuxedo Labs]]
 	- Personnalités : 
 		- [[Douglas Holmquist]] (Musique)
-		- 
 - **Éditeur** : [[Tuxedo Labs]]
 - **Plateformes** : 
 - **Franchise** : 
