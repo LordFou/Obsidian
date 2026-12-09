@@ -31,12 +31,12 @@ tags: mediaDB/game
 
 - **Année de sortie** :  2026
 - **Développeur** : 
-	- Studio : [[Aeternum Game Studios S.L]]
+	- Studio : [[Aeternum Game]]
 	- Personnalités : 
-- **Éditeur** : [[Aeternum Game Studios S.L]]
-- **Plateformes** : 
+- **Éditeur** : [[Aeternum Game]]
+- **Plateformes** : [[PC]], [[Playstation 5]], [[Xbox Series]]
 - **Franchise** : 
-- **Genre** : Action,Adventure,Indie,RPG
+- **Genre** : [[Metroïdvania]]
 - **Résumé** :  
 
 ## Détails Techniques
@@ -61,6 +61,8 @@ tags: mediaDB/game
 - 
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
-| Wiki        | https://store.steampowered.com/app/2710920 |
+| Description | URL                                              |
+| ----------- | ------------------------------------------------ |
+| Steam       | https://store.steampowered.com/app/2710920       |
+| Trailer     | https://youtu.be/ACrxcF2UgRg?si=5hFtJh8_h5InRHik |
+![[image-908.webp|500x281]]

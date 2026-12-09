@@ -30,9 +30,9 @@ tags: mediaDB/game
 
 - **Année de sortie** :  2021
 - **Développeur** : 
-	- Studio : Aeternum Game Studios S.L
+	- Studio : [[Aeternum Game]]
 	- Personnalités : 
-- **Éditeur** : Aeternum Game Studios S.L
+- **Éditeur** : [[Aeternum Game]]
 - **Plateformes** : 
 - **Franchise** : 
 - **Genre** : Action,Adventure,Indie

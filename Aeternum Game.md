@@ -24,10 +24,10 @@ content:
 ```
 
 ## Jeux Développés
-| Année | Titre             |
-| ----- | ----------------- |
-| 2021  | Aet               |
-| 2026  | [[Aeterna Lucis]] |
+| Année | Titre              |
+| ----- | ------------------ |
+| 2021  | [[Aeterna Noctis]] |
+| 2026  | [[Aeterna Lucis]]  |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)
