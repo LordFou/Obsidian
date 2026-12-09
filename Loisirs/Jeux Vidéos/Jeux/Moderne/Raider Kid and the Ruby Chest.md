@@ -35,7 +35,7 @@ tags: mediaDB/game
 - **Plateformes** : [[PC]], [[Playstation 5]], [[Xbox Series]], [[Switch]]
 - **Franchise** : 
 - **Genre** : [[Action]]
-- **Résumé** :  
+- **Résumé** :  un gamin coincé dans des vacances en famille qui s'éclipse pendant une conférence sur… les cailloux. Perdu dans des ruines antiques, il doit « emprunter » le matériel d'explorateurs moins chanceux passés avant lui pour ouvrir de nouveaux chemins, atteindre d'autres zones et se défendre.
 
 ## Détails Techniques
 - **Moteur de jeu** : 
@@ -43,23 +43,29 @@ tags: mediaDB/game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 	- Steam Rating : 0
-- **Gameplay** :
-- **Durée estimée** : 
+- **Gameplay** : cinq régions, sept boss, des dizaines d'objets à collectionner et une flopée de passages secrets
+- **Durée estimée** : quelques heures
 
 ## Histoire et Univers
 - **Lieu(x)** : 
 - **Epoque** : 
 - **Personnages principaux** : 
+	- Alex
 - **Ennemis** :
 - **Thèmes abordés** : 
 	- [[Archéologie]]
 - **Influencé par** :
+	- [[The Legend of Zelda - Link's Awakening]]
+	- [[Metroid II - Return of Samus]] 
+	- [[Wario Land 3]]
 - **A inspiré** : 
 - **Comparable à** :
+	- [[Spelunky]]
+	- [[La-Mulana]]
 ## Anecdotes et Curiosités
 - 
 ## Liens et Ressources
 
 | Description | URL       |
 | ----------- | --------- |
-| Wiki        | https://store.steampowered.com/app/1
+| Wiki        | https://store.steampowered.com/app/1085040 |
