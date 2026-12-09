@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Raider Kid and the Ruby Chest.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Raider Kid and the Ruby Chest"
+              "title": "Sanitarium"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Metro",
+                "query": "Sanitarium",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -207,9 +207,10 @@
   },
   "active": "2054b0cb3e51a3ee",
   "lastOpenFiles": [
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Raider Kid and the Ruby Chest.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium.md",
     "Attachments/image-906.webp",
     "The Legend of Zelda - Link's Awakening.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Raider Kid and the Ruby Chest.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Metroïd Prime 4 - Beyond.md",
     "Loisirs/Jeux Vidéos/Franchise Metroïd.md",
     "Zelda II - Adventure of Link.md",
@@ -239,7 +240,6 @@
     "Attachments/image-899.webp",
     "Attachments/image-898.webp",
     "Attachments/image-897.webp",
-    "Attachments/image-896.webp",
     "Journal de bord/2026-12-09.md",
     "Federica Brignone.md",
     "JO 2026.md",
