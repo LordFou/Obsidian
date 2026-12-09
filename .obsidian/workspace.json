@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Décès",
+                "query": "Grand Prix",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -206,7 +206,7 @@
       "obsidian-hypothesis-plugin:Sync your hypothesis highlights": false
     }
   },
-  "active": "2054b0cb3e51a3ee",
+  "active": "eb3c1bcab851ce97",
   "lastOpenFiles": [
     "Ludo Diercksens.md",
     "Les décès de sportifs.md",
