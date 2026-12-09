@@ -6,7 +6,6 @@
       {
         "id": "cd38569830df6cf3",
         "type": "tabs",
-        "dimension": 74.32646592709983,
         "children": [
           {
             "id": "2054b0cb3e51a3ee",
@@ -20,53 +19,7 @@
               },
               "icon": "lucide-file",
               "title": "Les décès de sportifs"
-            },
-            "group": "7c291b1bce558384"
-          }
-        ]
-      },
-      {
-        "id": "b2fc4f73aecdd6f2",
-        "type": "tabs",
-        "dimension": 25.673534072900157,
-        "children": [
-          {
-            "id": "c54d38a055f16192",
-            "type": "leaf",
-            "state": {
-              "type": "localgraph",
-              "state": {
-                "file": "Les décès de sportifs.md",
-                "options": {
-                  "collapse-filter": true,
-                  "search": "",
-                  "localJumps": 1,
-                  "localBacklinks": true,
-                  "localForelinks": true,
-                  "localInterlinks": false,
-                  "showTags": false,
-                  "showAttachments": false,
-                  "hideUnresolved": false,
-                  "collapse-color-groups": true,
-                  "colorGroups": [],
-                  "collapse-display": true,
-                  "showArrow": false,
-                  "textFadeMultiplier": 0,
-                  "nodeSizeMultiplier": 1,
-                  "lineSizeMultiplier": 1,
-                  "collapse-forces": true,
-                  "centerStrength": 0.518713248970312,
-                  "repelStrength": 10,
-                  "linkStrength": 1,
-                  "linkDistance": 250,
-                  "scale": 0.713275462622442,
-                  "close": true
-                }
-              },
-              "icon": "lucide-git-fork",
-              "title": "Graphique de Les décès de sportifs"
-            },
-            "group": "7c291b1bce558384"
+            }
           }
         ]
       }
@@ -257,6 +210,8 @@
   "lastOpenFiles": [
     "Décès dans le peloton.md",
     "Les décès de sportifs.md",
+    "Claude Guillemot.md",
+    "Journal de bord/Archives/2025-04-02.md",
     "Attachments/image-909.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Lucis.md",
     "Attachments/image-908.webp",
@@ -284,8 +239,6 @@
     "San Antonio Spurs.md",
     "Loisirs/Sport/Compétitions/NBA Cup.md",
     "NBA.md",
-    "New York Knicks.md",
-    "conflict-files-obsidian-git.md",
     "Attachments/image-904.webp",
     "Attachments/image-903.webp",
     "Attachments/image-902.webp",
