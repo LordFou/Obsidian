@@ -66,6 +66,8 @@ tags: mediaDB/game
 - 
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
-| Wiki        | https://store.steampowered.com/app/1085040 |
+| Description | URL                                              |
+| ----------- | ------------------------------------------------ |
+| Steam       | https://store.steampowered.com/app/1085040       |
+| Trailer     | https://youtu.be/BPSwkxXYtGw?si=8UnCPpQde3wwy-yp |
+![[image-906.webp|500x458]]
