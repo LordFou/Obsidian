@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Les décès de sportifs.md",
+                "file": "Rallye des Legend Boucles.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Les décès de sportifs"
+              "title": "Rallye des Legend Boucles"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Grand Prix",
+                "query": "Décès",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -206,11 +206,12 @@
       "obsidian-hypothesis-plugin:Sync your hypothesis highlights": false
     }
   },
-  "active": "eb3c1bcab851ce97",
+  "active": "2054b0cb3e51a3ee",
   "lastOpenFiles": [
+    "Journal de bord/2026-05-02.md",
     "Ludo Diercksens.md",
-    "Les décès de sportifs.md",
     "Décès dans le peloton.md",
+    "Les décès de sportifs.md",
     "Claude Guillemot.md",
     "Journal de bord/Archives/2025-04-02.md",
     "Attachments/image-909.webp",
@@ -238,7 +239,6 @@
     "Attachments/image-905.webp",
     "Loisirs/Sport/Sportifs/Shai Gilgeous-Alexander.md",
     "San Antonio Spurs.md",
-    "Loisirs/Sport/Compétitions/NBA Cup.md",
     "Attachments/image-904.webp",
     "Attachments/image-903.webp",
     "Attachments/image-902.webp",
