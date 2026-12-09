@@ -73,4 +73,11 @@ date: Novembre 2026
 title: Disparition tragique
 content: [[Jesus de Miguel]], footballeur et attaquant de Tenerife, décède après un choc violent sur le terrain
 ![[image-875.webp|500x604]]
+
+date: Décembre 2026  
+title: Féminicide
+content: L'espoir de l'athlétisme éthiopien [[Firehiwot Gesese]], 20 ans, a été retrouvée morte, vraisemblablement tuée par son mari.
+![[image-909.webp|500x281]]
 ```
+
+

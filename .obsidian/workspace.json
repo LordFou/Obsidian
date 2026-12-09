@@ -6,7 +6,7 @@
       {
         "id": "cd38569830df6cf3",
         "type": "tabs",
-        "dimension": 61.64817749603804,
+        "dimension": 74.32646592709983,
         "children": [
           {
             "id": "2054b0cb3e51a3ee",
@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Lucis.md",
+                "file": "Les décès de sportifs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Aeterna Lucis"
+              "title": "Les décès de sportifs"
             },
             "group": "7c291b1bce558384"
           }
@@ -28,7 +28,7 @@
       {
         "id": "b2fc4f73aecdd6f2",
         "type": "tabs",
-        "dimension": 38.35182250396196,
+        "dimension": 25.673534072900157,
         "children": [
           {
             "id": "c54d38a055f16192",
@@ -36,7 +36,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Lucis.md",
+                "file": "Les décès de sportifs.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -60,11 +60,11 @@
                   "linkStrength": 1,
                   "linkDistance": 250,
                   "scale": 0.713275462622442,
-                  "close": false
+                  "close": true
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graphique de Aeterna Lucis"
+              "title": "Graphique de Les décès de sportifs"
             },
             "group": "7c291b1bce558384"
           }
@@ -102,7 +102,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Aeternum",
+                "query": "Décès",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -134,7 +134,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -255,10 +255,13 @@
   },
   "active": "2054b0cb3e51a3ee",
   "lastOpenFiles": [
+    "Décès dans le peloton.md",
+    "Les décès de sportifs.md",
+    "Attachments/image-909.webp",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Lucis.md",
     "Attachments/image-908.webp",
     "Aeternum Game.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Noctis.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Lucis.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Teardown.md",
     "Tuxedo Labs.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium Enhanced.md",
@@ -283,14 +286,11 @@
     "NBA.md",
     "New York Knicks.md",
     "conflict-files-obsidian-git.md",
-    "Redbull - Team F1.md",
     "Attachments/image-904.webp",
     "Attachments/image-903.webp",
     "Attachments/image-902.webp",
     "Attachments/image-901.webp",
     "Attachments/image-900.webp",
-    "Attachments/image-899.webp",
-    "Attachments/image-898.webp",
     "Loisirs/Jeux Vidéos/Musées",
     "Famille/Vacances/Danemark/Bork Havn",
     "Famille/Vacances/Danemark",
