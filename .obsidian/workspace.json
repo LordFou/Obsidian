@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium Enhanced.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Teardown.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sanitarium Enhanced"
+              "title": "Teardown"
             },
             "group": "7c291b1bce558384"
           }
@@ -36,7 +36,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium Enhanced.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Teardown.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -64,7 +64,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graphique de Sanitarium Enhanced"
+              "title": "Graphique de Teardown"
             },
             "group": "7c291b1bce558384"
           }
@@ -102,7 +102,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Sanitarium",
+                "query": "Teardown",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -255,11 +255,12 @@
   },
   "active": "2054b0cb3e51a3ee",
   "lastOpenFiles": [
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium Enhanced.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Teardown.md",
     "Attachments/image-907.webp",
     "Franchise Sanitarium.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium.md",
     "Le deuil.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium Enhanced.md",
     "QUByte Interactive.md",
     "DreamForge Intertainment.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Raider Kid and the Ruby Chest.md",
@@ -290,7 +291,6 @@
     "Attachments/image-900.webp",
     "Attachments/image-899.webp",
     "Attachments/image-898.webp",
-    "Attachments/image-897.webp",
     "Loisirs/Jeux Vidéos/Musées",
     "Famille/Vacances/Danemark/Bork Havn",
     "Famille/Vacances/Danemark",
