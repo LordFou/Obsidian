@@ -27,6 +27,7 @@ type: personne
 | 2026  | [[JO 2026]] - Slalom Géant                                       | Disqualifié             |                                  |
 | 2026  | Coupe du Monde - Kranjska Gora                                   | Eliminé au 1ier passage |                                  |
 | 2026  | Coupe du Monde - Lillehammer (Norvège)                           | 6e                      |                                  |
+| 2026  | Coupe du Monde - Copper Mountain (Colorado - USA) - Slalom Géant | Abandon                 |                                  |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-
+![[image-893.webp|383x339]]
 # Johannes Klaebo
 
 # Informations Générales
@@ -26,6 +26,7 @@ Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants
 - Athlète le plus titré des JO d'hiver => 11 médailles d'or
+- Record de victoires en Coupe du monde de ski de fond, signant un 114e succès
 
 # Controverses ou Événements Importants
 - Lors d'une étape de la coupe du monde 2026 de ski de fond à Drammen en Norvège, il a été embarqué dans une chute et a tapé fort la tête contre la neige. => 

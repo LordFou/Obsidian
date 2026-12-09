@@ -11,7 +11,7 @@ type: event
 | Année | Vainqueur          | Nationalité | Remarque |
 | ----- | ------------------ | ----------- | -------- |
 | 2025  | [[Max Verstappen]] | Néerlandais |          |
-|       |                    |             |          |
+| 2026  | [[Max Verstappen]] | Néerlandais |          |
 # Femmes
 
 | Année | Vainqueur | Nationalité | Remarque |

@@ -64,7 +64,7 @@ type: personne
 | 2026  | [[Tour de Grande Bretagne]] - 1e étape                                      | ==1ière==      |                                                                  |
 | 2026  | [[Tour de Grande Bretagne]] - 2e étape                                      | ==1ière==      |                                                                  |
 | 2026  | [[Championnat du Monde de Cyclisme sur piste\|Champ. Monde Piste]] - Omnium | Forfait        | ==🔴Grosse Chute !!!!==                                          |
-|       |                                                                             |                |                                                                  |
+| 2026  | [[Vélo d'Or]] - Sprint                                                      | ==🟡1ière==    |                                                                  |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

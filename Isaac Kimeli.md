@@ -28,6 +28,7 @@ content: Un peu dégouté par ses derniers résultats sur piste en 5 et 10 km, i
 | 2026  | Ligue de Diamant - Monaco - 5000m              | 10e           |                                       |
 | 2026  | [[Championnats d'Europe d'athlétisme]] - 5000m | 9e            | Finale (13'23,17)                     |
 | 2026  | [[Championnats d'Europe d'athlétisme]] - 10km  | Abandon       |                                       |
+| 2026  | Championnat de Belgique de Cross Country       | ==🟡1ière==   |                                       |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

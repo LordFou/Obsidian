@@ -25,13 +25,18 @@ type: personne
 | 2026  | Championnat d'Europe de Natation - 200m Nl             | 7e (Finale)               | ==Record de Belgique==              |
 | 2026  | Championnat d'Europe de Natation - 400m Nl             | 7e (Série)<br>7e (Finale) | 4:11.03 (Série)<br>4:08:20 (Finale) |
 | 2026  | Championnat d'Europe de Natation - 200m Pap            | 8e (Finale)               |                                     |
+| 2026  | Championnat du Monde - Petit Bain - 400m 4n            | 16e (Série)               |                                     |
+| 2026  | Championnat du Monde - Petit Bain - 800m Nl            | 16e (Série)               | 8.18.84 (==🟡Record de Belgique==)  |
+| 2026  | Championnat du Monde - Petit Bain - 200m Pap           | 20e (Série)               | 2.09.39                             |
+|       |                                                        |                           |                                     |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants
 - Record de Belgique
-	- 800m Nl - Grand Bassin - 8:30.44 (Juin 2026)
+	- 800m Nl - Grand Bassin - 8.30.44 (Juin 2026)
+	- 800m Nl - Petit Bain - 8.18.84 (Décembre 2026)
 	- 200m Pap - Grand Bassin - 2:09.64 
 	- 400m 4n - Grand Bassin - 4:42.44
 	- 200m Nl - Grand Bassin

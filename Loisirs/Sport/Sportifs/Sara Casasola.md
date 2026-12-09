@@ -1,8 +1,7 @@
 ---
 type: personne
 ---
-
-![[image-888.webp|411x284]]
+![[image-895.webp|500x281]]
 # Sara Casasola
 
 # Informations Générales  
@@ -10,15 +9,16 @@ type: personne
 - **Nationalité** :  Italienne
 - **Sport / Discipline** :  [[Cyclocross]]
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  
+- **Équipe(s) / Club(s)** :  Crelan
 - **Période d’activité** :  
 
 # Palmarès et Distinctions  
 
-| Année | Compétition                     | Résultat | Remarque |
-| ----- | ------------------------------- | -------- | -------- |
-| 2026  | HG Cross - Lokeren              | 1ière    |          |
-| 2026  | Trophée X2O - Cross de Beringen | 1ière    |          |
+| Année | Compétition                                         | Résultat | Remarque |
+| ----- | --------------------------------------------------- | -------- | -------- |
+| 2026  | HG Cross - Lokeren                                  | 1ière    |          |
+| 2026  | Trophée X2O - Cross de Beringen                     | 1ière    |          |
+| 2026  | CXWorldCup - 2e Manche - Tabor (République Tchèque) | 1ière    |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.

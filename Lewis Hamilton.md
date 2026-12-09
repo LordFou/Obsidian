@@ -9,7 +9,7 @@ type: personne
 - **Nationalité** :  Anglais
 - **Sport / Discipline** :  [[F1]]
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  [[Mercedes]],[[Ferrari]]
+- **Équipe(s) / Club(s)** :  [[Mercedes - Team F1]], [[Ferrari - Team F1]]
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
@@ -26,6 +26,7 @@ type: personne
 | 2026  | [[Grand Prix de Madrid]] - Course          | Abandon  |          |
 | 2026  | [[Grand Prix de Bahreïn]] - Course         | 3e       |          |
 | 2026  | [[Grand Prix du Mexique]] - Course         | 2e       |          |
+| 2026  | [[Championnat du Monde de F1]]             | 5e       |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

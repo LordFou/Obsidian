@@ -44,6 +44,8 @@ type: personne
 | 2026  | [[Championnat d'Europe de Cyclocross\|Champ. Europe]]                    | ==1ier==   |                                   |
 | 2026  | Bollekescross                                                            | ==🟡1ièr== |                                   |
 | 2026  | Trophée X2O - Cross de Beringen                                          | ==🟡1ier== |                                   |
+| 2026  | CXWorldCup - 1e Manche - Ostrava (République Tchèque)                    | ==1ier==   |                                   |
+| 2026  | CXWorldCup - 2e Manche - Tabor (République Tchèque)                      | ==1ier==   |                                   |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

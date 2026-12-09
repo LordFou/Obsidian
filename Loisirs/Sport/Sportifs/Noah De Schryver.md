@@ -15,16 +15,19 @@ type: personne
 
 # Palmarès et Distinctions  
 
-| Année | Compétition                                 | Résultat | Remarque |
-| ----- | ------------------------------------------- | -------- | -------- |
-| 2026  | Championnats d'Europe de Natation - 200m Br | Série    |          |
-|       |                                             |          |          |
+| Année | Compétition                                              | Résultat    | Remarque |
+| ----- | -------------------------------------------------------- | ----------- | -------- |
+| 2026  | Championnats d'Europe de Natation - 200m Br              | Série       |          |
+| 2026  | Championnats du Monde de Natation - Petit Bain - 200m Br | 14e (Série) | 2.05.29  |
+|       |                                                          |             |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants  
-Lister lebattus, les moments légendaires ou les anecdotes notables.
+- Record de Belgique
+	- Petit Bain
+		- 200m Br => 2.04.51
 
 # Controverses ou Événements Importants  
 Évoquer les polémiques ou moments clés de sa carrière.

@@ -25,6 +25,8 @@ type: personne
 | 2026  | Meeting international de Liège - 600m                                         | 1ier        | 1:13.53<br>==Record de Belgique==                            |
 | 2026  | [[Championnats d'Europe d'athlétisme]]                                        | Forfait     | Blessé à la cuisse gauche                                    |
 | 2026  | [[Ultimate Championship]] - 800m                                              | 8e          | 1'43"14                                                      |
+|       |                                                                               |             |                                                              |
+| 2027  | [[Spike d'or]]                                                                | 1ier        |                                                              |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
