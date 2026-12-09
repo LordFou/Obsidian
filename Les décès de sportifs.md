@@ -2,6 +2,7 @@
 [line-5, body-2]
 date: Juillet 2025
 title: [[Samuele Privitera]] est mort à 19 ans après une chute en course sur la 1re étape du [[Tour du Val d'Aoste]].
+content:
 ![[Pasted image 20250717131358.png]]
 
 date:  30/07/2025
