@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Something is Wrong with the Library.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/The Witcher 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Something is Wrong with the Library"
+              "title": "The Witcher 4"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Something is Wrong with the Library",
+                "query": "The Witcher",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,8 +211,11 @@
   },
   "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
-    "Strange Scaffold.md",
+    "Franchise The Witcher.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/The Witcher 4.md",
+    "Reigns - The Witcher.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Something is Wrong with the Library.md",
+    "Strange Scaffold.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Hold The Mine.md",
     "Attachments/image-916.webp",
     "Hookaria Games.md",
@@ -241,9 +244,6 @@
     "Attachments/image-910.webp",
     "Culture/L'extrême droite.md",
     "Loisirs/Sport/Sportifs/Aleksandr Vlasov.md",
-    "conflict-files-obsidian-git.md",
-    "Tuxedo Labs.md",
-    "The Legend of Zelda - Link's Awakening.md",
     "Attachments/image-909.webp",
     "Attachments/image-908.webp",
     "Attachments/image-904.webp"
