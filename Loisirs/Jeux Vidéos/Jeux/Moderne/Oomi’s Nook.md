@@ -34,8 +34,8 @@ tags: mediaDB/game
 - **Éditeur** : [[Find the Lamp Games]]
 - **Plateformes** : [[PC]]
 - **Franchise** : 
-- **Genre** : 
-- **Résumé** :  
+- **Genre** : [[Cosy]]
+- **Résumé** :  un agréable jeu où l'on construit pas à pas de petits dioramas grâce à tout un tas d'autocollants.
 
 ## Détails Techniques
 - **Moteur de jeu** : 
@@ -59,6 +59,6 @@ tags: mediaDB/game
 - 
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
+| Description | URL                                        |
+| ----------- | ------------------------------------------ |
 | Wiki        | https://store.steampowered.com/app/4164330 |
