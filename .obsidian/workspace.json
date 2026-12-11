@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b2bad344b9a06dc4",
+        "id": "8e7c42ee23b6fd12",
         "type": "tabs",
         "children": [
           {
-            "id": "c56c779e647dc92d",
+            "id": "22232ed162b0af7c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Loisirs/Sport/Sportifs/Aleksandr Vlasov.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Aleksandr Vlasov"
+              "title": "Nouvel onglet"
             }
           }
         ]
@@ -209,7 +205,7 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "c56c779e647dc92d",
+  "active": "18f2722646109de2",
   "lastOpenFiles": [
     "Loisirs/Sport/Arne Marit.md",
     "Redbull - Team F1.md",
