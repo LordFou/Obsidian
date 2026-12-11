@@ -35,7 +35,7 @@ tags: mediaDB/game
 	- Studio : [[Millionhare Studios]]
 	- Personnalités : 
 - **Éditeur** : [[Whitethorn Games]]
-- **Plateformes** : 
+- **Plateformes** : [[PC]], [[Playstation 5]], [[Playstation 4]], [[Xbox Series]], [[XBox One]], [[Switch]]
 - **Franchise** : 
 - **Genre** : [[Simulation]] d'élevage d'animaux dont des lamas
 - **Résumé** :  
@@ -58,10 +58,12 @@ tags: mediaDB/game
 - **Influencé par** :
 - **A inspiré** : 
 - **Comparable à** :
+	- [[Stardew Valley]] (Style Graphique principalement)
 ## Anecdotes et Curiosités
 - 
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
-| Wiki        | https://store.steampowered.com/app/2262630 |
+| Description | URL                                        |
+| ----------- | ------------------------------------------ |
+| Steam       | https://store.steampowered.com/app/2262630 |
+![[image-919.webp|500x282]]
