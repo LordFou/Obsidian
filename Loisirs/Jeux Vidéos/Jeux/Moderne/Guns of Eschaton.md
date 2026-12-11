@@ -34,7 +34,7 @@ tags: mediaDB/game
 - **Éditeur** : [[4Divinity]]
 - **Plateformes** : [[PC]]
 - **Franchise** : 
-- **Genre** : [[Action]], [[RPG]]
+- **Genre** : [[FPS]], [[Souls Like]]
 - **Résumé** :  
 
 ## Détails Techniques
@@ -42,12 +42,13 @@ tags: mediaDB/game
 - **Graphismes** : (2D, 3D, Pixel Art, etc.)
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
-	- Steam Rating : 0
+	- ![[image-914.webp|361x402]]
 - **Gameplay** :
 - **Durée estimée** : 
 
 ## Histoire et Univers
 - **Lieu(x)** : 
+	- [[Far West]] corrompu
 - **Epoque** : 
 - **Personnages principaux** : 
 - **Ennemis** :
@@ -59,6 +60,7 @@ tags: mediaDB/game
 - 
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
-| Wiki        | https://store.steampowered.com/app/3734220 |
+| Description | URL                                        |
+| ----------- | ------------------------------------------ |
+| Steam       | https://store.steampowered.com/app/3734220 |
+![[image-913.webp|500x282]]
