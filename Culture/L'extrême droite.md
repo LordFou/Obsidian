@@ -4,6 +4,9 @@
   ![[image-679.webp|500x281]] 
 
 # Pays
+## Allemagne
+- Décembre 2026 - L'extrême droite prend le pouvoir dans une des régions d'Allemagne...
+	- 2 jours plus tard, premier projet de loi pour annuler les médias publiques
 ## USA
 - Lors du 250e anniversaire des USA; un groupe néo nazi, le "Patriot Front" parade sans aucun problème en plein jour.
   ![[image-708.webp|500x333]]
@@ -11,14 +14,15 @@
 - Juin 2025 : les nationalistes remportent les élections
 ## France
 
-## Médias
+
+### Médias
 
 - CNEWS
   ![[image-740.webp|500x313]]
   ![[image-741.webp|500x454]]
 
 
-## Personnalités
+### Personnalités
 
 - [[Alain Soral]] 
 	- Mars 2026 => L’influenceur antisémite s’était installé à Lausanne pour éviter la prison. Il vient de faire ses bagages pour Moscou 
