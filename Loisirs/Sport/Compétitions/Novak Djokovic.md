@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-
+![[image-905.webp|231x260]]
 # Novak Djokovic
 
 # Informations Générales
@@ -36,17 +36,23 @@ type: personne
 | 2026  | [[Tournoi de Shangaï]]    | 2e tour         |                                                                                                         |
 | 2026  | [[Tournoi de Bâle]]       | 2e tour         | Défaite contre [[Jan-Lennard Struff]]                                                                   |
 | 2026  | [[Tournoi de Paris]]      | 2e tour         | Défaite contre [[Rinky Hijikata]] (ATP 83)                                                              |
+|       |                           |                 |                                                                                                         |
+| 2027  | [[Australian Open]]       |                 | 22e participation ! (WR)                                                                                |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants
 - 1ier joueur à avoir remporté les neuf tournois de catégorie Masters 1000, la plus importante après celle du Grand Chelem
-- Il a le record du plus grand nombre de matchs joués dans un tournoi du [[Grand Chelem]]
 - 24 titres du [[Grand Chelem]]
-- Record du nombre de victoire en simple à Wimbledon (106)
 - Il a participé au quart de finale le plus long de l'histoire de [[Wimbledon]] (5h15) en 2026.
-- 33e victoire consécutives au [[Tournoi de Pékin]]
+- Record
+	- du nombre de victoires à l'[[Australian Open]] (10)
+	- du nombre de participations à l'[[Australian Open]] (22)
+	- du plus grand nombre de participations à un tournoi du [[Grand Chelem]] (85)
+	- du plus grand nombre de matchs joués dans un tournoi du [[Grand Chelem]]
+	- du nombre de victoires en simple à [[Wimbledon]] (106)
+	- du nombre de victoires consécutives au [[Tournoi de Pékin]] (33)
 
 # Controverses ou Événements Importants
 Évoquer les polémiques ou moments clés de sa carrière.

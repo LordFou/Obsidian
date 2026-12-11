@@ -10,10 +10,10 @@ type: event
 
 | Année | Vainqueur  | Résultat |          | Remarque                                    |
 | ----- | ---------- | -------- | -------- | ------------------------------------------- |
-| 1970  | [[Knicks]] |          | New York |                                             |
-| 1973  | [[Knicks]] |          | New York |                                             |
+| 1970  | [[New York Knicks]] |          | New York |                                             |
+| 1973  | [[New York Knicks]] |          | New York |                                             |
 | 2025  | [[OKC]]    |          |          |                                             |
-| 2026  | [[Knicks]] | 4-1      | New York | Victoire contre les [[Spurs]] (San Antonio) |
+| 2026  | [[New York Knicks]] | 4-1      | New York | Victoire contre les [[San Antonio Spurs]] (San Antonio) |
 # Femmes
 
 | Année | Vainqueur | Nationalité | Remarque |

@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8e7c42ee23b6fd12",
+        "id": "b152f2e0e2561d87",
         "type": "tabs",
         "children": [
           {
-            "id": "22232ed162b0af7c",
+            "id": "d78d3efd3d0a6d82",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -205,8 +205,27 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "18f2722646109de2",
+  "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
+    "Loisirs/Sport/Sportifs/Aleksandr Vlasov.md",
+    "conflict-files-obsidian-git.md",
+    "Tuxedo Labs.md",
+    "The Legend of Zelda - Link's Awakening.md",
+    "San Antonio Spurs.md",
+    "QUByte Interactive.md",
+    "New York Knicks.md",
+    "Loisirs/Sport/Compétitions/NBA Cup.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Teardown.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium Enhanced.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Raider Kid and the Ruby Chest.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Noctis.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Aeterna Lucis.md",
+    "Journal de bord/2026-12-09.md",
+    "Franchise Sanitarium.md",
+    "DreamForge Intertainment.md",
+    "Attachments/image-909.webp",
+    "Attachments/image-908.webp",
     "Loisirs/Sport/Arne Marit.md",
     "Redbull - Team F1.md",
     "Journal de bord/2026-12-11.md",
@@ -216,32 +235,13 @@
     "Bora Redbull.md",
     "Loisirs/Sport/Sportifs/Isack Hadjar.md",
     "Oscar Piastri.md",
-    "Loisirs/Sport/Sportifs/Charles Leclerc.md",
-    "Lando Norris.md",
-    "Georges Russell.md",
-    "Max Verstappen.md",
-    "Kimi Antonelli.md",
-    "Loisirs/Sport/Sportifs/Marine Simonis.md",
-    "Loisirs/Sport/Sportifs/Pieter Devos.md",
-    "Loisirs/Sport/Sportifs/Niels Bruynseels.md",
-    "Léon Marchand.md",
     "Attachments/image-904.webp",
-    "Loisirs/Sport/Sportifs/Florine Gaspard.md",
-    "Journal de bord/2026-12-08.md",
-    "Loisirs/Sport/Sportifs/Inge van der Heijden.md",
-    "Loisirs/Sport/Sportifs/Michael Vanthourenhout.md",
-    "Loisirs/Sport/Compétitions/Grand Prix Abu Dhabi.md",
-    "Loisirs/Sport/Sportifs/Pierre Gasly.md",
     "Attachments/image-903.webp",
     "Attachments/image-902.webp",
-    "Roos Vanotterdijk.md",
-    "Loisirs/Sport/Sportifs/Lucas Henveaux.md",
     "Attachments/image-901.webp",
     "Attachments/image-900.webp",
     "Attachments/image-899.webp",
     "Attachments/image-898.webp",
-    "Attachments/image-897.webp",
-    "Attachments/image-896.webp",
-    "Attachments/image-895.webp"
+    "Attachments/image-897.webp"
   ]
 }
