@@ -34,10 +34,10 @@ tags: mediaDB/game
 - **Éditeur** : 
 	- [[Strange Scaffold]]
 	- [[Frosty Pop]]
-- **Plateformes** : 
+- **Plateformes** : [[PC]]
 - **Franchise** : 
-- **Genre** : Simulation
-- **Résumé** :  
+- **Genre** : [[Jeu de rangement]], [[Horreur]]
+- **Résumé** :  acte la fusion entre les jeux de rangement et les jeux d'horreur, il se déroule dans une bibliothèque maudite, où il faudra ranger de vrais bouquins existants selon [la classification décimale de Dewey](https://fr.wikipedia.org/wiki/Classification_d%C3%A9cimale_de_Dewey).
 
 ## Détails Techniques
 - **Moteur de jeu** : 
