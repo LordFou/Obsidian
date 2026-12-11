@@ -38,8 +38,8 @@ tags: mediaDB/game
 	- [[Gamersky Games]]
 - **Plateformes** : 
 - **Franchise** : 
-- **Genre** : Casual,Indie,Simulation
-- **Résumé** :  
+- **Genre** : [[Cosy]]
+- **Résumé** :  On y bichonne notre foodtruck à loisir avant de l'emmener quelque part sur une île japonaise pour y servir des sushis.
 
 ## Détails Techniques
 - **Moteur de jeu** : 

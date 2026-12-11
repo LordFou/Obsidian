@@ -6,6 +6,7 @@
       {
         "id": "b152f2e0e2561d87",
         "type": "tabs",
+        "dimension": 62.75380710659898,
         "children": [
           {
             "id": "d78d3efd3d0a6d82",
@@ -13,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Sushi On Wheels.md",
+                "file": "Millionhare Studios.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sushi On Wheels"
+              "title": "Millionhare Studios"
             },
             "group": "3e258a6ac14b5cad"
           }
@@ -27,6 +28,7 @@
       {
         "id": "738b2ef8e3ae5a24",
         "type": "tabs",
+        "dimension": 37.246192893401016,
         "children": [
           {
             "id": "c63a0f60f52e412d",
@@ -34,7 +36,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Sushi On Wheels.md",
+                "file": "Millionhare Studios.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -62,7 +64,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graphique de Sushi On Wheels"
+              "title": "Graphique de Millionhare Studios"
             },
             "group": "3e258a6ac14b5cad"
           }
@@ -100,7 +102,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Sushi on Wheels",
+                "query": "Sailwind",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -237,7 +239,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 354.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -254,10 +257,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "c63a0f60f52e412d",
+  "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Elements Destiny.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Wish Upon A Llama.md",
+    "Millionhare Studios.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sailwind.md",
+    "Raw Lion Workshop.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Sushi On Wheels.md",
+    "Greene Rapture.md",
+    "Rogue Duck Interactive.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Elements Destiny.md",
     "Attachments/image-918.webp",
     "ShrooMoon UG.md",
     "Attachments/image-917.webp",
@@ -283,13 +292,7 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Half-Life 2.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Dirt Town.md",
     "Attachments/image-912.webp",
-    "Skyturns.md",
-    "Picnic Post NL.md",
-    "Trophée National Mérite Sportif.md",
-    "Isaac Kimeli.md",
-    "Tim Merlier.md",
     "Attachments/image-911.webp",
-    "Julie Allemand.md",
     "Attachments/image-910.webp",
     "Attachments/image-909.webp"
   ]
