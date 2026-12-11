@@ -13,13 +13,58 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/The Witcher 4.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Sushi On Wheels.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Witcher 4"
-            }
+              "title": "Sushi On Wheels"
+            },
+            "group": "3e258a6ac14b5cad"
+          }
+        ]
+      },
+      {
+        "id": "738b2ef8e3ae5a24",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c63a0f60f52e412d",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Sushi On Wheels.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graphique de Sushi On Wheels"
+            },
+            "group": "3e258a6ac14b5cad"
           }
         ]
       }
@@ -55,7 +100,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "The Witcher",
+                "query": "Sushi on Wheels",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -209,10 +254,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "d78d3efd3d0a6d82",
+  "active": "c63a0f60f52e412d",
   "lastOpenFiles": [
-    "Franchise The Witcher.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Elements Destiny.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sushi On Wheels.md",
+    "Attachments/image-918.webp",
+    "ShrooMoon UG.md",
+    "Attachments/image-917.webp",
+    "Franchise Onimusha.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/The Witcher 4.md",
+    "Franchise The Witcher.md",
     "Reigns - The Witcher.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Something is Wrong with the Library.md",
     "Strange Scaffold.md",
@@ -239,13 +290,7 @@
     "Tim Merlier.md",
     "Attachments/image-911.webp",
     "Julie Allemand.md",
-    "Emma Meesseman.md",
-    "Loisirs/Sport/Sportifs/Damien Touzé.md",
     "Attachments/image-910.webp",
-    "Culture/L'extrême droite.md",
-    "Loisirs/Sport/Sportifs/Aleksandr Vlasov.md",
-    "Attachments/image-909.webp",
-    "Attachments/image-908.webp",
-    "Attachments/image-904.webp"
+    "Attachments/image-909.webp"
   ]
 }
