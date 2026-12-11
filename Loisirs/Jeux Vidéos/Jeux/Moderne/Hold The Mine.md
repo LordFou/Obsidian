@@ -6,7 +6,7 @@ type: game
 
 ## Informations Générales
 
-- **Année de sortie** : 
+- **Année de sortie** : 2026
 - **Développeur** : 
 	- Studio : [[Hookaria Games]]
 	- Personnalités : 
@@ -14,7 +14,7 @@ type: game
 - **Plateformes** : [[PC]]
 - **Franchise** : 
 - **Genre** : [[Roguelite]], [[Construction]]
-- **Résumé** : 
+- **Résumé** : le jour, on creuse au fond d'une mine pour récupérer des ressources, et la nuit on en protège l'entrée à la surface. La défense est automatique, mais elle est assurée par des héros nains qu'il faut trouver, équiper et améliorer, de sorte que chaque bloc, chaque coffre, chaque ressource dénichée au fond de la mine trouve une utilité. Des reliques avec de puissants bonus passifs, des bâtiments à construire dans les grottes et une progression entre les niveaux viennent pimenter cette recette
 
 ## Détails Techniques
 - **Moteur de jeu** : 
@@ -38,6 +38,7 @@ type: game
 - 
 ## Liens et Ressources
 
-| Description | URL |
-| ----------- | --- |
-|             |     |
+| Description | URL |     |
+| ----------- | --- | --- |
+|             |     |     |
+![[image-916.webp|500x282]]
