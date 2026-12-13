@@ -20,20 +20,20 @@ played: false
 personalRating: 0
 tags: mediaDB/game
 ---
-![image](N/A)
+![[image-923.webp|500x281]]
 # Space Chaser
 
 ## Informations Générales
 
 - **Année de sortie** :  1979
 - **Développeur** : 
-	- Studio : 
+	- Studio : [[Taïto]]
 	- Personnalités : 
 - **Éditeur** : 
-- **Plateformes** : 
+- **Plateformes** : Arcade
 - **Franchise** : 
-- **Genre** : Action,Sci-Fi
-- **Résumé** :  
+- **Genre** : [[Arcade]]
+- **Résumé** :  A bord d'un petit vaisseau, vous devez ramasser des points dans un dédale en évitant des poursuivants.
 
 ## Détails Techniques
 - **Moteur de jeu** : 
@@ -50,6 +50,7 @@ tags: mediaDB/game
 - **Personnages principaux** : 
 - **Ennemis** :
 - **Thèmes abordés** : 
+	- [[Les labyrinthes]]
 - **Influencé par** :
 - **A inspiré** : 
 - **Comparable à** :
@@ -57,6 +58,7 @@ tags: mediaDB/game
 - 
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
-| Wiki        | https://www.imdb.com/title/tt2061804/ |
+| Description | URL                                   |
+| ----------- | ------------------------------------- |
+| Source      | https://www.imdb.com/title/tt2061804/ |
+![[image-922.webp|500x705]]

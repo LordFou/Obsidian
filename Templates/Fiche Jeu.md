@@ -37,4 +37,4 @@
 
 | Description | URL       |
 | ----------- | --------- |
-| Wiki        | {{ url }} |
+| Source      | {{ url }} |

@@ -19,7 +19,52 @@
               },
               "icon": "lucide-file",
               "title": "Space Chaser"
-            }
+            },
+            "group": "4019e3933288925a"
+          }
+        ]
+      },
+      {
+        "id": "e32cefd6ad7cc913",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8032c33de9b81129",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graphique de Space Chaser"
+            },
+            "group": "4019e3933288925a"
           }
         ]
       }
@@ -79,8 +124,7 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -192,7 +236,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -211,8 +256,16 @@
   },
   "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
-    "Loisirs/Sport/Sportifs/Sara Casasola.md",
+    "Culture/Les labyrinthes.md",
+    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Pac-Man.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Taïto.md",
+    "Templates/Fiche Sportif.md",
+    "Templates/Fiche Jeu.md",
+    "Templates/Fiche Franchise Jeu Vidéo.md",
+    "Attachments/image-923.webp",
+    "Attachments/image-922.webp",
+    "Loisirs/Sport/Sportifs/Sara Casasola.md",
     "Loisirs/Sport/Sportifs/Michael Vanthourenhout.md",
     "Lucinda Brand.md",
     "Loisirs/Sport/Sportifs/Manon Bakker.md",
@@ -232,20 +285,12 @@
     "Golden State Valkyries.md",
     "San Antonio Spurs.md",
     "Journal de bord/2026-12-13.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/10 Million Pixels.md",
-    "BATTLE LAB.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Abyssal Lapidary Playtest.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Abyssal Lapidary.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Mik.md",
     "Attachments/image-920.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Wish Upon A Llama.md",
     "Attachments/image-919.webp",
     "Attachments/image-918.webp",
     "Attachments/image-917.webp",
     "Attachments/image-916.webp",
     "Attachments/image-915.webp",
-    "Attachments/image-914.webp",
-    "Attachments/image-913.webp",
-    "Attachments/image-912.webp"
+    "Attachments/image-914.webp"
   ]
 }
