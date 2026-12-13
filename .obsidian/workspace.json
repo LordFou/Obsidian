@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
+                "file": "P.T. Adamczyk.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Space Chaser"
+              "title": "P.T. Adamczyk"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Space Inv",
+                "query": "The Witcher",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,8 +211,10 @@
   },
   "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
-    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Space Invaders.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/The Witcher 4.md",
+    "P.T. Adamczyk.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
+    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Space Invaders.md",
     "Généalogie des Jeux Vidéos.canvas",
     "Tomohiro Nishikado.md",
     "Head-On.md",
@@ -238,7 +240,6 @@
     "Lucinda Brand.md",
     "Loisirs/Sport/Sportifs/Manon Bakker.md",
     "Isaac Kimeli.md",
-    "Nadia Battocletti.md",
     "Attachments/image-921.webp",
     "Attachments/image-920.webp",
     "Attachments/image-919.webp",

@@ -30,6 +30,7 @@ tags: mediaDB/game
 - **Développeur** : 
 	- Studio : [[CD Projekt]]
 	- Personnalités : 
+		- [[P.T. Adamczyk]] (Musique)
 - **Éditeur** : [[CD Projekt]]
 - **Plateformes** : 
 - **Franchise** : 
