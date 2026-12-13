@@ -14,7 +14,6 @@
 - Juin 2025 : les nationalistes remportent les élections
 ## France
 
-
 ### Médias
 
 - CNEWS
