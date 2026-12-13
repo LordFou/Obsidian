@@ -44,7 +44,7 @@ tags: mediaDB/game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : 
 	- 
-- **Gameplay** : vous pilotez un petit vaisseau dans un labyrinthe vu de dessus et vous devez effacer tous les points du tracé sans vous faire percuter par les missiles lancés à vos trousses. Une fois l'écran nettoyé, un nouveau labyrinthe vous attend et le niveau augmente. Chaque point ramassé vaut 10 points multipliés par le numéro du niveau en cours, de 1 à 9, le neuvième niveau se répétant ensuite.
+- **Gameplay** : vous pilotez un petit vaisseau dans un labyrinthe vu de dessus et vous devez effacer tous les points du tracé sans vous faire percuter par les missiles lancés à vos trousses. Une fois l'écran nettoyé, un nouveau labyrinthe vous attend et le niveau augmente. Chaque point ramassé vaut 10 points multipliés par le numéro du niveau en cours, de 1 à 9, le neuvième niveau se répétant ensuite. Par rapport à [[Pac-Man]], il y a en plus une gestion du carburant pour l'accélération.
 - **Durée estimée** : 
 
 ## Histoire et Univers
@@ -60,7 +60,7 @@ tags: mediaDB/game
 	- [[Pac-Man]]
 		- Tracé fermé
 		- Eléments à collecter
-		- 
+		- Ennemis à éviter
 - **Comparable à** :
 	- [[Head-On]]
 ## Anecdotes et Curiosités

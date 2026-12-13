@@ -13,12 +13,16 @@
 		{"id":"3e3a516ec965bd42","type":"text","text":"[[Pac-Man]]","x":140,"y":-719,"width":140,"height":50},
 		{"id":"bbe28bbb8442dd17","type":"text","text":"[[Crazy Climber]]","x":300,"y":-720,"width":171,"height":50},
 		{"id":"442d812ad837a1a6","type":"text","text":"[[Miner 2049er]]","x":137,"y":-565,"width":163,"height":50},
-		{"id":"47080698240826e8","x":280,"y":-440,"width":250,"height":60,"type":"text","text":"[[Franchise Slay The Spire]]"},
-		{"id":"a9500bdf7cf43fd2","x":518,"y":-202,"width":138,"height":60,"type":"text","text":"[[Wildfrost]]"},
-		{"id":"e6dff916339dc2e9","x":268,"y":-150,"width":137,"height":60,"type":"text","text":"[[Griftlands]]"},
-		{"id":"b0dccfed12c969de","x":386,"y":-60,"width":185,"height":60,"type":"text","text":"[[The Royal Writ]]"},
-		{"id":"b522c0cc8b31e50a","x":50,"y":-262,"width":250,"height":60,"type":"text","text":"[[Franchise Monster Train]]"},
-		{"id":"869747b31bab12d5","x":656,"y":-280,"width":160,"height":52,"type":"text","text":"[[Roguebook]]"}
+		{"id":"47080698240826e8","type":"text","text":"[[Franchise Slay The Spire]]","x":280,"y":-440,"width":250,"height":60},
+		{"id":"a9500bdf7cf43fd2","type":"text","text":"[[Wildfrost]]","x":518,"y":-202,"width":138,"height":60},
+		{"id":"e6dff916339dc2e9","type":"text","text":"[[Griftlands]]","x":268,"y":-150,"width":137,"height":60},
+		{"id":"b0dccfed12c969de","type":"text","text":"[[The Royal Writ]]","x":386,"y":-60,"width":185,"height":60},
+		{"id":"b522c0cc8b31e50a","type":"text","text":"[[Franchise Monster Train]]","x":50,"y":-262,"width":250,"height":60},
+		{"id":"869747b31bab12d5","type":"text","text":"[[Roguebook]]","x":656,"y":-280,"width":160,"height":52},
+		{"id":"3793e78665655aa7","type":"text","text":"[[Space Chaser]] (1979)","x":-1360,"y":-807,"width":250,"height":60},
+		{"id":"79d43ec57678e5ab","type":"text","text":"[[Head-On]] (1980)","x":-1000,"y":-807,"width":250,"height":60},
+		{"id":"0636eb26950e670d","type":"text","text":"[[Pac-Man]] (1980)","x":-1180,"y":-630,"width":250,"height":60},
+		{"id":"ab470338e4754624","x":-1580,"y":-1000,"width":250,"height":60,"type":"text","text":"[[Space Invaders]] (1978)"}
 	],
 	"edges":[
 		{"id":"4a18a36038fad2b6","fromNode":"5ee6d9504f663625","fromSide":"bottom","toNode":"ba5a91f9b58b8e46","toSide":"top"},
@@ -32,6 +36,9 @@
 		{"id":"be2f13b75db0b188","fromNode":"47080698240826e8","fromSide":"bottom","toNode":"e6dff916339dc2e9","toSide":"top"},
 		{"id":"cc3843c9f45cc569","fromNode":"47080698240826e8","fromSide":"bottom","toNode":"b0dccfed12c969de","toSide":"top"},
 		{"id":"4cffad78eb513108","fromNode":"47080698240826e8","fromSide":"bottom","toNode":"a9500bdf7cf43fd2","toSide":"top"},
-		{"id":"dc2a176f0090040f","fromNode":"47080698240826e8","fromSide":"bottom","toNode":"869747b31bab12d5","toSide":"top"}
+		{"id":"dc2a176f0090040f","fromNode":"47080698240826e8","fromSide":"bottom","toNode":"869747b31bab12d5","toSide":"top"},
+		{"id":"b875d240ff6c099e","fromNode":"3793e78665655aa7","fromSide":"bottom","toNode":"0636eb26950e670d","toSide":"top"},
+		{"id":"611914edabb54abf","fromNode":"79d43ec57678e5ab","fromSide":"bottom","toNode":"0636eb26950e670d","toSide":"top"},
+		{"id":"bad4cbf61a78f98c","fromNode":"ab470338e4754624","fromSide":"bottom","toNode":"3793e78665655aa7","toSide":"top"}
 	]
 }
