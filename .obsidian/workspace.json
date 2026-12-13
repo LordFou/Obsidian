@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "extr",
+                "query": "Zach Cregger",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -209,7 +209,7 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "d78d3efd3d0a6d82",
+  "active": "245850f62a8cdb3b",
   "lastOpenFiles": [
     "Planet of Lana  Face à lhorizon - Pointn Think.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/OctaRace.md",
