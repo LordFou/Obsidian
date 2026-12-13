@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/10 Million Pixels.md",
+                "file": "Journal de bord/2026-12-13.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10 Million Pixels"
+              "title": "2026-12-13"
             },
             "group": "3e258a6ac14b5cad"
           }
@@ -36,7 +36,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/10 Million Pixels.md",
+                "file": "Journal de bord/2026-12-13.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -64,7 +64,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graphique de 10 Million Pixels"
+              "title": "Graphique de 2026-12-13"
             },
             "group": "3e258a6ac14b5cad"
           }
@@ -259,8 +259,9 @@
   },
   "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
-    "BATTLE LAB.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/10 Million Pixels.md",
+    "Journal de bord/2026-12-13.md",
+    "BATTLE LAB.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Abyssal Lapidary Playtest.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Abyssal Lapidary.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Mik.md",
@@ -292,7 +293,6 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Guns of Eschaton.md",
     "Attachments/image-914.webp",
     "Attachments/image-913.webp",
-    "Viktor Antonov.md",
     "Attachments/image-912.webp",
     "Attachments/image-911.webp"
   ]
