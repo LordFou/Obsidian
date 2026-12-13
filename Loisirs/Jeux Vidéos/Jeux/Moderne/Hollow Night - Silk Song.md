@@ -16,7 +16,7 @@ type: game
 - **Genre** : [[Action Aventure]], [[Plateforme]], [[Metroïdvania]]
 - **Résumé** : 
 - **DLC** :
-	- Sea Of Sorrow
+	- Sea Of Sorrow (Gratuit)
 
 ## Détails Techniques
 - **Moteur de jeu** : 

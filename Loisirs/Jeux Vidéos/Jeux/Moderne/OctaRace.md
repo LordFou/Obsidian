@@ -55,7 +55,7 @@ tags: mediaDB/game
 - **Ennemis** :
 - **Thèmes abordés** : 
 - **Influencé par** :
-	- [[Micro Machines]]
+	- [[Micro Machines V3]]
 	- [[Super Off Road]]
 	- [[Death Rally]]
 - **A inspiré** : 
