@@ -29,8 +29,11 @@ tags: mediaDB/game
 - **Développeur** : 
 	- Studio : [[Taïto]]
 	- Personnalités : 
-- **Éditeur** : 
-- **Plateformes** : 
+- **Éditeur** : [[Taïto]]
+- **Plateformes** : [[Borne Arcade]]
+	- Processeur Intel 8080
+	- Puce sonore SN76477
+	- Version cocktail existante
 - **Franchise** : 
 - **Genre** : [[Arcade]]
 - **Résumé** :  A bord d'un petit vaisseau, vous devez ramasser des points dans un dédale en évitant des poursuivants.
@@ -41,7 +44,7 @@ tags: mediaDB/game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : 
 	- 
-- **Gameplay** : vous pilotez un petit vaisseau dans un labyrinthe vu de dessus et vous devez effacer tous les points du tracé sans vous faire percuter par les missiles lancés à vos trousses. Une fois l'écran nettoyé, un nouveau labyrinthe vous attend et le niveau augmente.
+- **Gameplay** : vous pilotez un petit vaisseau dans un labyrinthe vu de dessus et vous devez effacer tous les points du tracé sans vous faire percuter par les missiles lancés à vos trousses. Une fois l'écran nettoyé, un nouveau labyrinthe vous attend et le niveau augmente. Chaque point ramassé vaut 10 points multipliés par le numéro du niveau en cours, de 1 à 9, le neuvième niveau se répétant ensuite.
 - **Durée estimée** : 
 
 ## Histoire et Univers
@@ -52,9 +55,14 @@ tags: mediaDB/game
 - **Thèmes abordés** : 
 	- [[Les labyrinthes]]
 - **Influencé par** :
+	- [[Star Wars]] (design du vaisseau)
 - **A inspiré** : 
 	- [[Pac-Man]]
+		- Tracé fermé
+		- Eléments à collecter
+		- 
 - **Comparable à** :
+	- [[Head-On]]
 ## Anecdotes et Curiosités
 - 
 ## Liens et Ressources
