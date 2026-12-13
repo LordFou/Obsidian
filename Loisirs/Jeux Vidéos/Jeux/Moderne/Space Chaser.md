@@ -43,9 +43,8 @@ tags: mediaDB/game
 - **Graphismes** : (2D, 3D, Pixel Art, etc.)
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : 
-	- 
 - **Gameplay** : vous pilotez un petit vaisseau dans un labyrinthe vu de dessus et vous devez effacer tous les points du tracé sans vous faire percuter par les missiles lancés à vos trousses. Une fois l'écran nettoyé, un nouveau labyrinthe vous attend et le niveau augmente. Chaque point ramassé vaut 10 points multipliés par le numéro du niveau en cours, de 1 à 9, le neuvième niveau se répétant ensuite. Par rapport à [[Pac-Man]], il y a en plus une gestion du carburant pour l'accélération.
-- **Durée estimée** : 
+- **Durée estimée** : jeu très court
 
 ## Histoire et Univers
 - **Lieu(x)** : 
@@ -56,6 +55,7 @@ tags: mediaDB/game
 	- [[Les labyrinthes]]
 - **Influencé par** :
 	- [[Star Wars]] (design du vaisseau)
+	- [[Space Invaders]]
 - **A inspiré** : 
 	- [[Pac-Man]]
 		- Tracé fermé
@@ -67,7 +67,10 @@ tags: mediaDB/game
 - 
 ## Liens et Ressources
 
-| Description | URL                                   |
-| ----------- | ------------------------------------- |
-| Source      | https://www.imdb.com/title/tt2061804/ |
+| Description    | URL                                                                             |
+| -------------- | ------------------------------------------------------------------------------- |
+| Source         | https://www.imdb.com/title/tt2061804/                                           |
+| Gameplay Vidéo | https://youtu.be/hvyMvqtjzsM?si=2sUDiWrx7fJoMr78                                |
+| Article        | https://retrogaming.me/space-chaser-le-jeu-de-labyrinthe-taito-de-1979-revient/ |
+|                |                                                                                 |
 ![[image-922.webp|500x705]]

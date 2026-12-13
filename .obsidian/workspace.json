@@ -11,17 +11,14 @@
             "id": "d78d3efd3d0a6d82",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie des Jeux Vidéos.canvas",
-                "viewState": {
-                  "x": -843.054646805678,
-                  "y": -601.8697662777752,
-                  "zoom": -0.5944515991152644
-                }
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie des Jeux Vidéos"
+              "icon": "lucide-file",
+              "title": "Space Chaser"
             }
           }
         ]
@@ -215,11 +212,11 @@
   "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
     "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Space Invaders.md",
-    "Tomohiro Nishikado.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
     "Généalogie des Jeux Vidéos.canvas",
+    "Tomohiro Nishikado.md",
     "Head-On.md",
     "Sega.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
     "Star Wars.md",
     "Loisirs/Jeux Vidéos/Jeux/Cosmic Smash.md",
     "Loisirs/Jeux Vidéos/Jeux/Dig Dug.md",
@@ -242,7 +239,6 @@
     "Loisirs/Sport/Sportifs/Manon Bakker.md",
     "Isaac Kimeli.md",
     "Nadia Battocletti.md",
-    "Jana Van Lent.md",
     "Attachments/image-921.webp",
     "Attachments/image-920.webp",
     "Attachments/image-919.webp",
