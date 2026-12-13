@@ -28,6 +28,8 @@ type: personne
 | 2026  | Coupe du Monde - Kranjska Gora                                   | Eliminé au 1ier passage |                                  |
 | 2026  | Coupe du Monde - Lillehammer (Norvège)                           | 6e                      |                                  |
 | 2026  | Coupe du Monde - Copper Mountain (Colorado - USA) - Slalom Géant | Abandon                 |                                  |
+| 2026  | Coupe du Monde - Beaver Creek (USA) - Slalom Géant               | Abandon                 |                                  |
+| 2026  | Coupe du Monde - Val d'Isère (France) - Slalom Géant             | 8e                      |                                  |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
