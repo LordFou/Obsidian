@@ -30,7 +30,7 @@ tags: mediaDB/game
 	- Studio : [[Taïto]]
 	- Personnalités : 
 - **Éditeur** : 
-- **Plateformes** : Arcade
+- **Plateformes** : 
 - **Franchise** : 
 - **Genre** : [[Arcade]]
 - **Résumé** :  A bord d'un petit vaisseau, vous devez ramasser des points dans un dédale en évitant des poursuivants.
@@ -39,9 +39,9 @@ tags: mediaDB/game
 - **Moteur de jeu** : 
 - **Graphismes** : (2D, 3D, Pixel Art, etc.)
 - **Audio** : (Type de musique, Bande-son notable)
-- **Réception critique** : (Notes, Awards, Réactions de la presse)
-	- Steam Rating : NaN
-- **Gameplay** :
+- **Réception critique** : 
+	- 
+- **Gameplay** : vous pilotez un petit vaisseau dans un labyrinthe vu de dessus et vous devez effacer tous les points du tracé sans vous faire percuter par les missiles lancés à vos trousses. Une fois l'écran nettoyé, un nouveau labyrinthe vous attend et le niveau augmente.
 - **Durée estimée** : 
 
 ## Histoire et Univers
@@ -53,6 +53,7 @@ tags: mediaDB/game
 	- [[Les labyrinthes]]
 - **Influencé par** :
 - **A inspiré** : 
+	- [[Pac-Man]]
 - **Comparable à** :
 ## Anecdotes et Curiosités
 - 

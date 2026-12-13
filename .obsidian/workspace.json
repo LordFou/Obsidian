@@ -100,7 +100,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Space Chaser",
+                "query": "Space Invader",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -124,7 +124,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -256,9 +257,17 @@
   },
   "active": "d78d3efd3d0a6d82",
   "lastOpenFiles": [
+    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Space Invaders.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
+    "Loisirs/Jeux Vidéos/Jeux/Cosmic Smash.md",
+    "Loisirs/Jeux Vidéos/Jeux/Dig Dug.md",
+    "Loisirs/Jeux Vidéos/Catégories/Deckbuilding.md",
+    "Loisirs/Jeux Vidéos/Coyotte Time.md",
+    "Loisirs/Jeux Vidéos/Plateformes/Cosmos.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Assoupi.md",
+    "Loisirs/Jeux Vidéos/Sociétés/1LastGame.md",
     "Culture/Les labyrinthes.md",
     "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Pac-Man.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Space Chaser.md",
     "Loisirs/Jeux Vidéos/Sociétés/Taïto.md",
     "Templates/Fiche Sportif.md",
     "Templates/Fiche Jeu.md",
@@ -276,15 +285,7 @@
     "Loisirs/Sport/Sportifs/Elodie Smetz.md",
     "Loisirs/Sport/Sportifs/Armand Marchant.md",
     "Dries Van Langendonck.md",
-    "Loisirs/Sport/Sportifs/Willem Renders.md",
     "Attachments/image-921.webp",
-    "Loisirs/Sport/Compétitions/NBA Cup.md",
-    "Boston Celtics.md",
-    "Championnat WNBA.md",
-    "NBA.md",
-    "Golden State Valkyries.md",
-    "San Antonio Spurs.md",
-    "Journal de bord/2026-12-13.md",
     "Attachments/image-920.webp",
     "Attachments/image-919.webp",
     "Attachments/image-918.webp",
