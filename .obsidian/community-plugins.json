@@ -1,7 +1,6 @@
 [
   "obsidian-timeline",
   "obsidian-mind-map",
-  "obsidian-media-db-plugin",
   "obsidian-icon-folder",
   "obsidian-icon-shortcodes",
   "obsidian-hypothesis-plugin",
@@ -15,5 +14,6 @@
   "supercharged-links-obsidian",
   "creases",
   "image-converter",
-  "various-complements"
+  "various-complements",
+  "obsidian-media-db-plugin"
 ]
