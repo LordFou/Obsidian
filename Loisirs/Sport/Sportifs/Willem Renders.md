@@ -15,10 +15,10 @@ type: personne
 
 # Palmarès et Distinctions  
 
-| Année | Compétition   | Résultat | Remarque |
-| ----- | ------------- | -------- | -------- |
-| 2026  | Euro de Cross | 1ier     |          |
-|       |               |          |          |
+| Année | Compétition            | Résultat | Remarque |
+| ----- | ---------------------- | -------- | -------- |
+| 2026  | Euro de Cross - Junior | 1ier     |          |
+|       |                        |          |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.

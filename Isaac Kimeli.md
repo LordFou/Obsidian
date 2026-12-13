@@ -33,7 +33,7 @@ content: Isaac Kimeli s’offrira une dernière danse en cross lors des champion
 | 2026  | [[Championnats d'Europe d'athlétisme]] - 5000m | 9e            | Finale (13'23,17)                     |
 | 2026  | [[Championnats d'Europe d'athlétisme]] - 10km  | Abandon       |                                       |
 | 2026  | Championnat de Belgique de Cross Country       | ==🟡1ière==   |                                       |
-|       |                                                |               |                                       |
+| 2026  | Champ. Europe Cross Country                    | 5e            |                                       |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

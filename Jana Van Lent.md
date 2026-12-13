@@ -32,7 +32,8 @@ type: personne
 | 2026  | Athlète européenne du mois d’octobre                          | ==🟡1ière==              |                                                   |
 | 2026  | Championnat de Belgique de Cross Country                      | ==🟡1ière==              |                                                   |
 |       |                                                               |                          |                                                   |
-| 2027  | [[Spike d'or]]                                                | ==🟡1ière==              |                                                   |
+| 2026  | [[Spike d'or]]                                                | ==🟡1ière==              |                                                   |
+| 2026  | Champ. Europe Cross Country                                   | 4e                       |                                                   |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

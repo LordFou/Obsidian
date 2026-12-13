@@ -19,6 +19,7 @@ type: personne
 | 2026  | HG Cross - Lokeren                                  | 1ière    |          |
 | 2026  | Trophée X2O - Cross de Beringen                     | 1ière    |          |
 | 2026  | CXWorldCup - 2e Manche - Tabor (République Tchèque) | 1ière    |          |
+| 2026  | CXWorldCup - 3e Manche - Glasgow (Irlande)          | 1ière    |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.
