@@ -14,7 +14,7 @@ type: game
 - **Éditeur** : 
 - **Plateformes** : [[PLATO]]
 - **Franchise** : 
-- **Genre** : [[RPG]], [[Dungeon Crawler]]
+- **Genre** : [[RPG]], [[Dungeon Crawler]], [[Roguelike]]
 - **Résumé** :  vous explorez un donjon et combattez des monstres pour trouver trésors et expériences.
 
 ## Détails Techniques
@@ -22,6 +22,7 @@ type: game
 - **Graphismes** : (2D, 3D, Pixel Art, etc.)
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** :
+	- Très bon jeu pour l'époque avec une bonne variété de monstres. Assez pour relancer une partie dans la foulée.
 - **Gameplay** :
 	- But : amassez 20k XP
 		- Si vous mourrez, votre personnage est supprimé
@@ -31,6 +32,7 @@ type: game
 		- Dextérité
 		- Constitution
 		- Intelligence
+	- 16 sortilèges
 - **Durée estimée** : 
 
 ## Histoire et Univers
@@ -41,6 +43,7 @@ type: game
 - **Thèmes abordés** : 
 - **Influencé par** :
 - **A inspiré** : 
+	- [[Rogue]] (côté [[Roguelike]])
 - **Comparable à** :
 ## Anecdotes et Curiosités
 - pedit5 pour ne pas être détecter par les admins system du [[PLATO]]

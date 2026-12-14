@@ -29,13 +29,27 @@
               "state": {
                 "file": "Généalogie des Jeux Vidéos.canvas",
                 "viewState": {
-                  "x": -715.2808139534884,
-                  "y": -1458.6095725835758,
+                  "x": -660.2586625143613,
+                  "y": -1555.9973037096918,
                   "zoom": 0.062349038163377224
                 }
               },
               "icon": "lucide-layout-dashboard",
               "title": "Généalogie des Jeux Vidéos"
+            }
+          },
+          {
+            "id": "78fd2cdc03211120",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "dnd"
             }
           },
           {
@@ -61,16 +75,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "The Dungeon (pedit5).md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Dungeon (pedit5)"
+              "title": "dnd"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -260,15 +274,21 @@
   },
   "active": "3a960a9a1dc16232",
   "lastOpenFiles": [
+    "Ray Wood.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+    "Gary Whisenhunt.md",
+    "Généalogie CRPG.canvas",
+    "The Dungeon (pedit5).md",
+    "Historique Ordinateurs.canvas",
+    "Généalogie des Jeux Vidéos.canvas",
+    "Attachments/image-927.webp",
+    "Attachments/image-926.webp",
+    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Rogue.md",
     "Attachments/image-925.webp",
     "Reginald Rutherford.md",
-    "The Dungeon (pedit5).md",
-    "Généalogie CRPG.canvas",
     "PLATO.md",
     "Attachments/image-924.webp",
     "Historique des CRPG.md",
-    "Historique Ordinateurs.canvas",
-    "Généalogie des Jeux Vidéos.canvas",
     "Généalogie PLATO.canvas",
     "Empire.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Spasim.md",
@@ -293,17 +313,11 @@
     "Head-On.md",
     "Sega.md",
     "Star Wars.md",
-    "Loisirs/Jeux Vidéos/Jeux/Cosmic Smash.md",
-    "Loisirs/Jeux Vidéos/Jeux/Dig Dug.md",
-    "Loisirs/Jeux Vidéos/Catégories/Deckbuilding.md",
     "Attachments/image-923.webp",
     "Attachments/image-922.webp",
     "Attachments/image-921.webp",
     "Attachments/image-920.webp",
     "Attachments/image-919.webp",
-    "Attachments/image-918.webp",
-    "Attachments/image-917.webp",
-    "Attachments/image-916.webp",
-    "Attachments/image-915.webp"
+    "Attachments/image-918.webp"
   ]
 }

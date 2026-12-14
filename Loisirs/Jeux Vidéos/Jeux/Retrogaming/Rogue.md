@@ -1,6 +1,9 @@
+---
+type: game
+---
+![[Pasted image 20250320023043.png]]
 # Rogue
 
-![[Pasted image 20250320023043.png]]
 ## Informations Générales
 
 - **Année de sortie** : [[1980]]
@@ -27,6 +30,7 @@
 - **Ennemis** :
 - **Thèmes abordés** : Exploration, Trésors
 - **Influencé par** :
+	- [[The Dungeon (pedit5)]]
 - **A inspiré** : 
 ## Anecdotes et Curiosités
 - C'est lui qui donne son nom au type de jeu rogue-like à cause de son système de mort permanente
