@@ -29,9 +29,9 @@
               "state": {
                 "file": "Généalogie des Jeux Vidéos.canvas",
                 "viewState": {
-                  "x": -382,
-                  "y": -860,
-                  "zoom": -0.9376509618366228
+                  "x": -715.2808139534884,
+                  "y": -1458.6095725835758,
+                  "zoom": 0.062349038163377224
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -59,14 +59,17 @@
             "id": "3a960a9a1dc16232",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Historique des CRPG.md",
-                "mode": "source",
-                "source": true
+                "file": "Généalogie CRPG.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Historique des CRPG"
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie CRPG"
             }
           }
         ],
@@ -260,16 +263,17 @@
   },
   "active": "3a960a9a1dc16232",
   "lastOpenFiles": [
+    "PLATO.md",
+    "Attachments/image-924.webp",
     "Historique des CRPG.md",
     "Historique Ordinateurs.canvas",
-    "Généalogie CRPG.canvas",
     "Généalogie des Jeux Vidéos.canvas",
+    "Généalogie CRPG.canvas",
     "Généalogie PLATO.canvas",
     "Empire.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Spasim.md",
     "Historique Jeux Vidéo.canvas",
     "Généalogie PLATO.md",
-    "PLATO.md",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Plateformes/Odissey.md",
     "Généalogie des consoles de jeux vidéo.canvas",
@@ -294,7 +298,6 @@
     "Loisirs/Jeux Vidéos/Catégories/Deckbuilding.md",
     "Loisirs/Jeux Vidéos/Coyotte Time.md",
     "Loisirs/Jeux Vidéos/Plateformes/Cosmos.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Assoupi.md",
     "Attachments/image-923.webp",
     "Attachments/image-922.webp",
     "Attachments/image-921.webp",
@@ -303,7 +306,6 @@
     "Attachments/image-918.webp",
     "Attachments/image-917.webp",
     "Attachments/image-916.webp",
-    "Attachments/image-915.webp",
-    "Attachments/image-914.webp"
+    "Attachments/image-915.webp"
   ]
 }

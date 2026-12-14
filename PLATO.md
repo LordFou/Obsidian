@@ -1,7 +1,7 @@
 ---
 type: matos
 ---
-
+![[image-924.webp|220x293]]
 # PLATO - Programmed Logic for Automatic Teaching Operations
 
 ## Informations principales
@@ -24,9 +24,7 @@ type: matos
 - {{Titre du jeu 3 (année)}}
 
 ## Anecdotes et faits marquants
-- {{Fait ou anecdote 1}}
-- {{Fait ou anecdote 2}}
-- {{Lien avec la musique, le design, l’influence culturelle...}}
+- En 1976, il existe 950 terminaux dans le monde.
 
 | Description | URL |
 | ----------- | --- |

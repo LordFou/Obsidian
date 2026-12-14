@@ -1,1 +1,21 @@
-{}
+{
+	"nodes":[
+		{"id":"1178aec29347c572","x":-81,"y":-279,"width":140,"height":60,"type":"text","text":"[[PLATO]]"},
+		{"id":"f8ee28f98e28600d","x":-136,"y":-400,"width":250,"height":60,"type":"text","text":"m119h (1974)"},
+		{"id":"a480e92535801819","x":-460,"y":-309,"width":270,"height":60,"type":"text","text":"The Dungeon (pedit5) (1975)"},
+		{"id":"8ac347b43983a872","x":-440,"y":-140,"width":250,"height":60,"type":"text","text":"Moria (1975)"},
+		{"id":"1003ab1de60c586e","x":-440,"y":-219,"width":250,"height":60,"type":"text","text":"dnd (1975)"},
+		{"id":"f70a12333fad0b79","x":220,"y":-279,"width":250,"height":60,"type":"text","text":"Avatar (1979)"},
+		{"id":"c16180931ab96249","x":-100,"y":-80,"width":250,"height":60,"type":"text","text":"Oubliette (1977)"},
+		{"id":"d6fad7906af3c481","x":95,"y":-159,"width":250,"height":60,"type":"text","text":"Futurewar (1977)"}
+	],
+	"edges":[
+		{"id":"a85e7729c79f19ee","fromNode":"1178aec29347c572","fromSide":"left","toNode":"a480e92535801819","toSide":"right"},
+		{"id":"489b8e08e06cc91a","fromNode":"1178aec29347c572","fromSide":"top","toNode":"f8ee28f98e28600d","toSide":"bottom"},
+		{"id":"fe9cbde560155d60","fromNode":"1178aec29347c572","fromSide":"left","toNode":"1003ab1de60c586e","toSide":"right"},
+		{"id":"39cfde7ce969034a","fromNode":"1178aec29347c572","fromSide":"left","toNode":"8ac347b43983a872","toSide":"right"},
+		{"id":"cde7f1979d04c9a4","fromNode":"1178aec29347c572","fromSide":"right","toNode":"f70a12333fad0b79","toSide":"left"},
+		{"id":"2827fc7b67cf704a","fromNode":"1178aec29347c572","fromSide":"bottom","toNode":"d6fad7906af3c481","toSide":"left"},
+		{"id":"894586a73a787c43","fromNode":"1178aec29347c572","fromSide":"bottom","toNode":"c16180931ab96249","toSide":"top"}
+	]
+}
