@@ -59,17 +59,14 @@
             "id": "3a960a9a1dc16232",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie CRPG.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "The Dungeon (pedit5).md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie CRPG"
+              "icon": "lucide-file",
+              "title": "The Dungeon (pedit5)"
             }
           }
         ],
@@ -263,12 +260,15 @@
   },
   "active": "3a960a9a1dc16232",
   "lastOpenFiles": [
+    "Attachments/image-925.webp",
+    "Reginald Rutherford.md",
+    "The Dungeon (pedit5).md",
+    "Généalogie CRPG.canvas",
     "PLATO.md",
     "Attachments/image-924.webp",
     "Historique des CRPG.md",
     "Historique Ordinateurs.canvas",
     "Généalogie des Jeux Vidéos.canvas",
-    "Généalogie CRPG.canvas",
     "Généalogie PLATO.canvas",
     "Empire.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Spasim.md",
@@ -296,8 +296,6 @@
     "Loisirs/Jeux Vidéos/Jeux/Cosmic Smash.md",
     "Loisirs/Jeux Vidéos/Jeux/Dig Dug.md",
     "Loisirs/Jeux Vidéos/Catégories/Deckbuilding.md",
-    "Loisirs/Jeux Vidéos/Coyotte Time.md",
-    "Loisirs/Jeux Vidéos/Plateformes/Cosmos.md",
     "Attachments/image-923.webp",
     "Attachments/image-922.webp",
     "Attachments/image-921.webp",
