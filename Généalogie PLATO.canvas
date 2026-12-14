@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"abf8e826e0e0783f","x":-359,"y":-376,"width":250,"height":60,"type":"text","text":"[[PLATO]] (1960)"},
+		{"id":"0aee1283b2fdcb4b","x":-358,"y":-280,"width":250,"height":60,"type":"text","text":"[[PLATO]] IV (1972)"}
+	],
+	"edges":[
+		{"id":"8ea169a361265993","fromNode":"abf8e826e0e0783f","fromSide":"bottom","toNode":"0aee1283b2fdcb4b","toSide":"top"}
+	]
+}

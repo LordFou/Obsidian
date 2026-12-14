@@ -22,7 +22,11 @@
 		{"id":"3793e78665655aa7","type":"text","text":"[[Space Chaser]] (1979)","x":-1360,"y":-807,"width":250,"height":60},
 		{"id":"79d43ec57678e5ab","type":"text","text":"[[Head-On]] (1980)","x":-1000,"y":-807,"width":250,"height":60},
 		{"id":"0636eb26950e670d","type":"text","text":"[[Pac-Man]] (1980)","x":-1180,"y":-630,"width":250,"height":60},
-		{"id":"ab470338e4754624","x":-1580,"y":-1000,"width":250,"height":60,"type":"text","text":"[[Space Invaders]] (1978)"}
+		{"id":"ab470338e4754624","type":"text","text":"[[Space Invaders]] (1978)","x":-1580,"y":-1000,"width":250,"height":60},
+		{"id":"2dd7c1c4e28a2c3f","type":"text","text":"[[PLATO]] IV","x":-900,"y":-1720,"width":250,"height":60},
+		{"id":"7b915d2dccaab4df","type":"text","text":"[[Empire]] (1973)","x":-900,"y":-1540,"width":250,"height":60},
+		{"id":"af382a1fa5f7f5ca","type":"text","text":"[[Spasim]] (1974)","x":-1200,"y":-1540,"width":250,"height":60},
+		{"id":"f9eba0d5d3038067","type":"text","text":"","x":-568,"y":-1545,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"4a18a36038fad2b6","fromNode":"5ee6d9504f663625","fromSide":"bottom","toNode":"ba5a91f9b58b8e46","toSide":"top"},
@@ -39,6 +43,9 @@
 		{"id":"dc2a176f0090040f","fromNode":"47080698240826e8","fromSide":"bottom","toNode":"869747b31bab12d5","toSide":"top"},
 		{"id":"b875d240ff6c099e","fromNode":"3793e78665655aa7","fromSide":"bottom","toNode":"0636eb26950e670d","toSide":"top"},
 		{"id":"611914edabb54abf","fromNode":"79d43ec57678e5ab","fromSide":"bottom","toNode":"0636eb26950e670d","toSide":"top"},
-		{"id":"bad4cbf61a78f98c","fromNode":"ab470338e4754624","fromSide":"bottom","toNode":"3793e78665655aa7","toSide":"top"}
+		{"id":"bad4cbf61a78f98c","fromNode":"ab470338e4754624","fromSide":"bottom","toNode":"3793e78665655aa7","toSide":"top"},
+		{"id":"12a85bcef6f06b47","fromNode":"2dd7c1c4e28a2c3f","fromSide":"bottom","toNode":"7b915d2dccaab4df","toSide":"top"},
+		{"id":"0c93f04cd823d06f","fromNode":"2dd7c1c4e28a2c3f","fromSide":"bottom","toNode":"af382a1fa5f7f5ca","toSide":"top"},
+		{"id":"c87037feb64e074e","fromNode":"2dd7c1c4e28a2c3f","fromSide":"bottom","toNode":"f9eba0d5d3038067","toSide":"top"}
 	]
 }
