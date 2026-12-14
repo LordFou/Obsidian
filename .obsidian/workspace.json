@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Plateformes/Odissey.md",
+                "file": "PLATO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Odissey"
+              "title": "PLATO"
             }
           }
         ]
@@ -211,11 +211,14 @@
   },
   "active": "57c4b7e45e067d6f",
   "lastOpenFiles": [
-    "Historique Jeu Vidéo.canvas",
+    "Historique Ordinateurs.canvas",
+    "PLATO.md",
+    "Historique Jeux Vidéo.canvas",
+    "Généalogie Matos Atari.canvas",
+    "Loisirs/Jeux Vidéos/Plateformes/Odissey.md",
     "Généalogie des consoles de jeux vidéo.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
-    "Généalogie Matos.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas",
     "Loisirs/Jeux Vidéos/Périphériques/Généalogie.md",
     "Journal de bord/2026-12-14.md",
@@ -240,8 +243,6 @@
     "Loisirs/Jeux Vidéos/Sociétés/1LastGame.md",
     "Culture/Les labyrinthes.md",
     "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Pac-Man.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Taïto.md",
-    "Templates/Fiche Sportif.md",
     "Attachments/image-923.webp",
     "Attachments/image-922.webp",
     "Attachments/image-921.webp",
