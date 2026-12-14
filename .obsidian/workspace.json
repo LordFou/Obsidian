@@ -112,7 +112,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -300,8 +300,9 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "81da0009a37778dd",
+  "active": "78fd2cdc03211120",
   "lastOpenFiles": [
+    "PLATO.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
     "Généalogie CRPG.canvas",
     "Généalogie des Jeux Vidéos.canvas",
@@ -316,7 +317,6 @@
     "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Rogue.md",
     "Attachments/image-925.webp",
     "Reginald Rutherford.md",
-    "PLATO.md",
     "Attachments/image-924.webp",
     "Historique des CRPG.md",
     "Généalogie PLATO.canvas",

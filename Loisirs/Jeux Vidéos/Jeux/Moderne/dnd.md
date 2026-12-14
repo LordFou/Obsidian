@@ -71,6 +71,7 @@ tags: mediaDB/game
 - Les dernières versions du jeu comportent près de 15 niveaux.
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
-| Source      | https://www.imdb.com/title/tt1986213/ |
+| Description    | URL                                         |
+| -------------- | ------------------------------------------- |
+| Source         | https://www.imdb.com/title/tt1986213/       |
+| Gameplay Vidéo | https://www.youtube.com/watch?v=hdPrzb534TY |
