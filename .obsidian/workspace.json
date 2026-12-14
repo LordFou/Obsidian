@@ -101,17 +101,14 @@
             "id": "81da0009a37778dd",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie CRPG.canvas",
-                "viewState": {
-                  "x": -275,
-                  "y": -210,
-                  "zoom": -0.2523353843973611
-                }
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie CRPG"
+              "icon": "lucide-file",
+              "title": "dnd"
             }
           }
         ],
@@ -305,13 +302,13 @@
   },
   "active": "81da0009a37778dd",
   "lastOpenFiles": [
+    "Généalogie CRPG.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
     "Généalogie des Jeux Vidéos.canvas",
     "Historique Ordinateurs.canvas",
     "The Dungeon (pedit5).md",
     "Flint Pellett.md",
     "Dirk Pellett.md",
-    "Généalogie CRPG.canvas",
     "Ray Wood.md",
     "Gary Whisenhunt.md",
     "Attachments/image-927.webp",

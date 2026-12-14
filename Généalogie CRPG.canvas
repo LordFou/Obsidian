@@ -1,14 +1,14 @@
 {
 	"nodes":[
 		{"id":"1178aec29347c572","type":"text","text":"[[PLATO]]","x":-81,"y":-279,"width":140,"height":60},
-		{"id":"f8ee28f98e28600d","type":"text","text":"m119h (1974)\n- Premier RPG de l'histoire","x":-136,"y":-460,"width":296,"height":120},
 		{"id":"8ac347b43983a872","type":"text","text":"Moria (1975)","x":-440,"y":-140,"width":250,"height":60},
 		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":220,"y":-279,"width":250,"height":60},
 		{"id":"c16180931ab96249","type":"text","text":"Oubliette (1977)","x":-100,"y":-80,"width":250,"height":60},
 		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":95,"y":-159,"width":250,"height":60},
 		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-860,"y":-400,"width":290,"height":60},
 		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-1020,"y":-140,"width":250,"height":60},
-		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-690,"y":-249,"width":250,"height":60}
+		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-690,"y":-249,"width":250,"height":60},
+		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974)\n=> ==🟡Premier RPG de l'histoire==","x":-159,"y":-440,"width":296,"height":80}
 	],
 	"edges":[
 		{"id":"a85e7729c79f19ee","fromNode":"1178aec29347c572","fromSide":"left","toNode":"a480e92535801819","toSide":"right"},

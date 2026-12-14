@@ -52,6 +52,7 @@ tags: mediaDB/game
 		- Nouveaux objets magiques
 		- Un conteneur pour les objets
 		- Une option de combat automatique quand les monstres sont trop faibles (!!!!!)
+	- Plus complexe que [[The Dungeon (pedit5)]], mais aussi plus dur et long 
 	- **Durée estimée** : 
 
 ## Histoire et Univers
@@ -67,6 +68,7 @@ tags: mediaDB/game
 ## Anecdotes et Curiosités
 - [[Ray Wood]] était un des admin system du mainframe [[PLATO]] utilisé => aucun souci de suppression car pas autorisé par l'université.
 - On pouvait dropper un génie de la lampe afin d'émettre une requête vers les admins système du jeu.
+- Les dernières versions du jeu comportent près de 15 niveaux.
 ## Liens et Ressources
 
 | Description | URL       |
