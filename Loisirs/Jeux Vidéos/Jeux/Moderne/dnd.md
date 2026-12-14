@@ -30,20 +30,29 @@ tags: mediaDB/game
 	- Personnalités : 
 		- [[Gary Whisenhunt]]
 		- [[Ray Wood]]
+		- [[Dirk Pellett]]
+		- [[Flint Pellett]]
 - **Éditeur** : 
 - **Plateformes** : [[PLATO]]
 - **Franchise** : 
-- **Genre** : Fantasy
+- **Genre** : [[Dungeon Crawler]], [[RPG]]
 - **Résumé** :  
 
 ## Détails Techniques
 - **Moteur de jeu** : 
 - **Graphismes** : (2D, 3D, Pixel Art, etc.)
 - **Audio** : (Type de musique, Bande-son notable)
-- **Réception critique** : (Notes, Awards, Réactions de la presse)
-	- Steam Rating : NaN
+- **Réception critique** : 
 - **Gameplay** :
-- **Durée estimée** : 
+	- Vous pouvez relancer les dés à la création de la fiche perso
+	- A la base, il n'y avait qu'un seul étage de donjon mais les créateurs ont décidé d'en rajouter au fur et à mesure.
+	- Ils ont aussi ajouté un classement des scores
+	- Enfin, ils ont aussi ajouté un but final, retrouver une orbe gardée par un dragon. => Le premier boss des jeux vidéos (???!!!!)
+	- [[Dirk Pellett]] de l’université de l’Iowa et [[Flint Pellett]] de l’université de l’Illinois améliorèrent le jeu de façon substantielle entre 1976 et 1985.
+		- Nouveaux objets magiques
+		- Un conteneur pour les objets
+		- Une option de combat automatique quand les monstres sont trop faibles (!!!!!)
+	- **Durée estimée** : 
 
 ## Histoire et Univers
 - **Lieu(x)** : 
@@ -54,8 +63,10 @@ tags: mediaDB/game
 - **Influencé par** :
 - **A inspiré** : 
 - **Comparable à** :
+	- [[The Dungeon (pedit5)]]
 ## Anecdotes et Curiosités
 - [[Ray Wood]] était un des admin system du mainframe [[PLATO]] utilisé => aucun souci de suppression car pas autorisé par l'université.
+- On pouvait dropper un génie de la lampe afin d'émettre une requête vers les admins système du jeu.
 ## Liens et Ressources
 
 | Description | URL       |

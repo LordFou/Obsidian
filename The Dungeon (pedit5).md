@@ -45,6 +45,7 @@ type: game
 - **A inspiré** : 
 	- [[Rogue]] (côté [[Roguelike]])
 - **Comparable à** :
+	- [[dnd]]
 ## Anecdotes et Curiosités
 - pedit5 pour ne pas être détecter par les admins system du [[PLATO]]
 ## Liens et Ressources

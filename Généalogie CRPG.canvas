@@ -1,23 +1,24 @@
 {
 	"nodes":[
 		{"id":"1178aec29347c572","type":"text","text":"[[PLATO]]","x":-81,"y":-279,"width":140,"height":60},
-		{"id":"f8ee28f98e28600d","type":"text","text":"m119h (1974)","x":-136,"y":-400,"width":250,"height":60},
+		{"id":"f8ee28f98e28600d","type":"text","text":"m119h (1974)\n- Premier RPG de l'histoire","x":-136,"y":-460,"width":296,"height":120},
 		{"id":"8ac347b43983a872","type":"text","text":"Moria (1975)","x":-440,"y":-140,"width":250,"height":60},
-		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-440,"y":-219,"width":250,"height":60},
 		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":220,"y":-279,"width":250,"height":60},
 		{"id":"c16180931ab96249","type":"text","text":"Oubliette (1977)","x":-100,"y":-80,"width":250,"height":60},
 		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":95,"y":-159,"width":250,"height":60},
-		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-840,"y":-309,"width":270,"height":60},
-		{"id":"60ef1676bbe2ae7b","x":-830,"y":-166,"width":250,"height":60,"type":"text","text":"[[Rogue]] (1980)"}
+		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-860,"y":-400,"width":290,"height":60},
+		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-1020,"y":-140,"width":250,"height":60},
+		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-690,"y":-249,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"a85e7729c79f19ee","fromNode":"1178aec29347c572","fromSide":"left","toNode":"a480e92535801819","toSide":"right"},
 		{"id":"489b8e08e06cc91a","fromNode":"1178aec29347c572","fromSide":"top","toNode":"f8ee28f98e28600d","toSide":"bottom"},
-		{"id":"fe9cbde560155d60","fromNode":"1178aec29347c572","fromSide":"left","toNode":"1003ab1de60c586e","toSide":"right"},
 		{"id":"39cfde7ce969034a","fromNode":"1178aec29347c572","fromSide":"left","toNode":"8ac347b43983a872","toSide":"right"},
 		{"id":"cde7f1979d04c9a4","fromNode":"1178aec29347c572","fromSide":"right","toNode":"f70a12333fad0b79","toSide":"left"},
 		{"id":"2827fc7b67cf704a","fromNode":"1178aec29347c572","fromSide":"bottom","toNode":"d6fad7906af3c481","toSide":"left"},
 		{"id":"894586a73a787c43","fromNode":"1178aec29347c572","fromSide":"bottom","toNode":"c16180931ab96249","toSide":"top"},
-		{"id":"4578f7b50d8f63db","fromNode":"a480e92535801819","fromSide":"bottom","toNode":"60ef1676bbe2ae7b","toSide":"top"}
+		{"id":"4578f7b50d8f63db","fromNode":"a480e92535801819","fromSide":"bottom","toNode":"60ef1676bbe2ae7b","toSide":"top"},
+		{"id":"5c7d77a0d0593b7a","fromNode":"1178aec29347c572","fromSide":"left","toNode":"1003ab1de60c586e","toSide":"right"},
+		{"id":"725b1c2c0ee6d7d7","fromNode":"a480e92535801819","fromSide":"bottom","toNode":"1003ab1de60c586e","toSide":"top"}
 	]
 }
