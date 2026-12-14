@@ -103,12 +103,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+                "file": "PLATO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "dnd"
+              "title": "PLATO"
             }
           }
         ],
@@ -302,8 +302,8 @@
   },
   "active": "81da0009a37778dd",
   "lastOpenFiles": [
-    "Généalogie CRPG.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+    "Généalogie CRPG.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Historique Ordinateurs.canvas",
     "The Dungeon (pedit5).md",
