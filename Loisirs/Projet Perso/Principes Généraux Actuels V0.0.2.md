@@ -114,19 +114,19 @@ Le système d'exploitation du PC personnel reste à préciser. Ne pas commencer 
 
 Cette section conserve aussi les pistes non retenues **pour le moment**, sans les considérer comme définitivement exclues.
 
-| Idée ou approche | Statut | Motif / condition de réexamen |
-|---|---|---|
-| Refaire Pong ou Breakout pour apprendre | Non retenu | Préférence pour un prototype fondé sur une idée originale ; un exercice isolé reste possible si utile. |
-| Application uniquement web | Non retenu à ce stade | Volonté explicite d'apprendre un moteur de jeu et d'envisager une évolution plus ludique. |
-| QCM à quatre réponses | Écarté pour la mécanique principale | Jugé trop réducteur ; la saisie libre sollicite mieux la mémoire. |
-| Saisie avec suggestions automatiques | Non retenu pour le prototype | Complexité supplémentaire ; peut être réexaminée pour les alias ou l'ergonomie. |
-| Questions identiques pour tous chaque jour | Reporté | Intéressant à terme, mais pas nécessaire pour valider le concept. |
-| Calcul complet du score, XP et niveaux | Reporté | Les coûts des indices et des tentatives sont retenus en principe, mais pas encore implémentés. |
-| Profil RPG et exploration historique | Vision future | Ne pas en déduire prématurément une architecture complexe. |
-| Comptes, serveur, classement et base de données | Reporté | Aucun besoin pour un premier prototype local. |
-| Architecture métier complète / abstractions génériques | Non retenu au départ | Suivre d'abord les conventions de Godot et refactoriser sur besoin réel. |
-| IA chargée de vérifier les titres saisis | Non retenu au départ | Préférer des règles déterministes et des alias explicites, testables et gratuits. |
-| IA exécutée localement avec Ollama | Piste future | Intéressant pour l'autonomie, mais ajoute de la complexité et dépend du matériel. |
+| Idée ou approche                                       | Statut                              | Motif / condition de réexamen                                                                          |
+| ------------------------------------------------------ | ----------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Refaire Pong ou Breakout pour apprendre                | Non retenu                          | Préférence pour un prototype fondé sur une idée originale ; un exercice isolé reste possible si utile. |
+| Application uniquement web                             | Non retenu à ce stade               | Volonté explicite d'apprendre un moteur de jeu et d'envisager une évolution plus ludique.              |
+| QCM à quatre réponses                                  | Écarté pour la mécanique principale | Jugé trop réducteur ; la saisie libre sollicite mieux la mémoire.                                      |
+| Saisie avec suggestions automatiques                   | Non retenu pour le prototype        | Complexité supplémentaire ; peut être réexaminée pour les alias ou l'ergonomie.                        |
+| Questions identiques pour tous chaque jour             | Reporté                             | Intéressant à terme, mais pas nécessaire pour valider le concept.                                      |
+| Calcul complet du score, XP et niveaux                 | Reporté                             | Les coûts des indices et des tentatives sont retenus en principe, mais pas encore implémentés.         |
+| Profil RPG et exploration historique                   | Vision future                       | Ne pas en déduire prématurément une architecture complexe.                                             |
+| Comptes, serveur, classement et base de données        | Reporté                             | Aucun besoin pour un premier prototype local.                                                          |
+| Architecture métier complète / abstractions génériques | Non retenu au départ                | Suivre d'abord les conventions de Godot et refactoriser sur besoin réel.                               |
+| IA chargée de vérifier les titres saisis               | Non retenu au départ                | Préférer des règles déterministes et des alias explicites, testables et gratuits.                      |
+| IA exécutée localement avec Ollama                     | Piste future                        | Intéressant pour l'autonomie, mais ajoute de la complexité et dépend du matériel.                      |
 
 ### Continuité de travail et IA
 
