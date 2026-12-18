@@ -1,0 +1,4 @@
+---
+type: societe
+---
+constructeur chinois
