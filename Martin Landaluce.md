@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-
+![[image-930.webp|442x342]]
 # Martin Landaluce
 
 # Informations Générales

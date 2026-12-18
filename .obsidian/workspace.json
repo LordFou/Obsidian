@@ -44,12 +44,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Next Gen ATP Finals.md",
+                "file": "Loisirs/Sport/Compétitions/Vélo de Cristal.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Next Gen ATP Finals"
+              "title": "Vélo de Cristal"
             }
           },
           {
@@ -146,7 +146,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Next Gen",
+                "query": "Vélo Crista",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -302,10 +302,15 @@
   },
   "active": "78fd2cdc03211120",
   "lastOpenFiles": [
-    "Jannik Sinner.md",
-    "Next Gen ATP Finals.md",
-    "Carlos Alcaraz.md",
+    "Red Panthers.md",
+    "Hockey Pro League.md",
     "Martin Landaluce.md",
+    "Attachments/image-930.webp",
+    "Next Gen ATP Finals.md",
+    "Learner Tien.md",
+    "Joao Fonseca.md",
+    "Jannik Sinner.md",
+    "Carlos Alcaraz.md",
     "Tournoi de Vienne.md",
     "Alexander Blockx.md",
     "Trophée Raymond Goethals.md",
@@ -332,13 +337,9 @@
     "Gary Whisenhunt.md",
     "Attachments/image-927.webp",
     "Attachments/image-926.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Rogue.md",
     "Attachments/image-925.webp",
-    "Reginald Rutherford.md",
     "Attachments/image-924.webp",
-    "Historique des CRPG.md",
     "Généalogie PLATO.canvas",
-    "Empire.md",
     "Historique Jeux Vidéo.canvas",
     "Généalogie Matos Atari.canvas",
     "Généalogie des consoles de jeux vidéo.canvas",
@@ -346,7 +347,6 @@
     "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas",
     "Attachments/image-923.webp",
     "Attachments/image-922.webp",
-    "Attachments/image-921.webp",
-    "Attachments/image-920.webp"
+    "Attachments/image-921.webp"
   ]
 }

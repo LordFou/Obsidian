@@ -13,9 +13,10 @@ type: personne
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
-| Année | Compétition       | Résultat | Remarque                           |
-| ----- | ----------------- | -------- | ---------------------------------- |
-| 2026  | [[Roland-Garros]] | 3e tour  | Victoire contre [[Novak Djokovic]] |
+| Année | Compétition             | Résultat        | Remarque                           |
+| ----- | ----------------------- | --------------- | ---------------------------------- |
+| 2024  | [[Next Gen ATP Finals]] | ==🟡Vainqueur== |                                    |
+| 2026  | [[Roland-Garros]]       | 3e tour         | Victoire contre [[Novak Djokovic]] |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

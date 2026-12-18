@@ -17,7 +17,7 @@ type: event
 |       |                     |          |
 # Femmes
 
-| Année | Vainqueur | Nationalité | Remarque |
-| ----- | --------- | ----------- | -------- |
-| 2025  |           |             |          |
-|       |           |             |          |
+| Année | Vainqueur         | Nationalité | Remarque |
+| ----- | ----------------- | ----------- | -------- |
+| 2025  |                   |             |          |
+| 2026  | [[Lotte Kopecky]] |             |          |
