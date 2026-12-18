@@ -170,8 +170,7 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -279,11 +278,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 400.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -300,7 +299,7 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "78fd2cdc03211120",
+  "active": "18f2722646109de2",
   "lastOpenFiles": [
     "PLATO.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
