@@ -146,7 +146,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Red Lions",
+                "query": "Laurens Sweeck",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -302,9 +302,17 @@
   },
   "active": "78fd2cdc03211120",
   "lastOpenFiles": [
+    "Laurens Sweeck.md",
+    "Attachments/image-931.webp",
+    "Dries Van Langendonck.md",
+    "Roos Vanotterdijk.md",
+    "Sportif-Sportive Belge de l'année.md",
+    "Loisirs/Sport/Sportifs/Remco Evenepoel.md",
+    "Loisirs/Sport/Sportifs/Nafi Thiam.md",
+    "PSG.md",
+    "Red Lions.md",
     "Red Panthers.md",
     "Hockey Pro League.md",
-    "Red Lions.md",
     "Loisirs/Sport/Sportifs/Valérie Tombou.md",
     "Loisirs/Sport/Compétitions/Vélo de Cristal.md",
     "Loisirs/Sport/Lotte Kopecky.md",
@@ -324,14 +332,7 @@
     "Matisse Van Kerckhove.md",
     "Attachments/image-928.webp",
     "Ferrari - Team F1.md",
-    "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.3.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
-    "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.2.md",
-    "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.1.md",
     "Loisirs/Projet Perso",
-    "Journal de bord/2026-12-18.md",
-    "Journal de bord/2026-12-17.md",
-    "PLATO.md",
     "Généalogie CRPG.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Historique Ordinateurs.canvas",
@@ -346,7 +347,6 @@
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas",
     "Attachments/image-923.webp",
-    "Attachments/image-922.webp",
-    "Attachments/image-921.webp"
+    "Attachments/image-922.webp"
   ]
 }

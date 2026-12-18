@@ -18,6 +18,7 @@ type: personne
 | 2025  | F4 - Doningto                            | 1ier     |          |
 | 2026  | Formule 4 britannique - Classement final | 1ier     |          |
 | 2026  | Gala de la FIA - Rookie de l'année       | 1ier     |          |
+| 2026  | [[Sportif-Sportive Belge de l'année]]    | 1ier     |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

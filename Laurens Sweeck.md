@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-
+![[image-931.webp|341x216]]
 # Laurens Sweeck
 
 # Informations Générales
@@ -13,12 +13,13 @@ type: personne
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
-| Année | Compétition                                   | Résultat | Remarque |
-| ----- | --------------------------------------------- | -------- | -------- |
-| 2025  | ExactCross de Maldegem                        | 1ier     | (?)      |
-| 2025  | [[Jaarmarktcross]]                            | 1ier     |          |
-| 2025  | [[Cross des dunes]] - CxWorldCup - 6e manche  | 2e       |          |
-| 2025  | CXWorldCup - 8e manche - Cross de Dendermonde | 3e       |          |
+| Année | Compétition                                   | Résultat   | Remarque |
+| ----- | --------------------------------------------- | ---------- | -------- |
+| 2025  | ExactCross de Maldegem                        | ==🟡1ier== | (?)      |
+| 2025  | [[Jaarmarktcross]]                            | ==🟡1ier== |          |
+| 2025  | [[Cross des dunes]] - CxWorldCup - 6e manche  | 2e         |          |
+| 2025  | CXWorldCup - 8e manche - Cross de Dendermonde | 3e         |          |
+| 2026  | Cross de Mol                                  | ==🟡1ier== |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

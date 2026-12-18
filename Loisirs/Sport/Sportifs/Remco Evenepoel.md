@@ -104,6 +104,8 @@ type: personne
 | 2026  | [[Championnat d'Europe de Cyclisme\|Champ. Europe]] - Course                     | ==1ier==    |                                                                                                                       |
 | 2026  | [[Tour de Lombardie]]                                                            | 4e          |                                                                                                                       |
 | 2026  | [[Chrono des Nations]]                                                           | ==🟡1ier==  | CLM                                                                                                                   |
+| 2026  | [[Vélo de Cristal]]                                                              | 1ier        |                                                                                                                       |
+| 2026  | [[Sportif-Sportive Belge de l'année]]                                            | 1ier        |                                                                                                                       |
 ## Historique
 ```timeline-labeled
 [line-5, body-2]

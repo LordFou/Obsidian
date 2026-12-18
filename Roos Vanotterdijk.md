@@ -54,6 +54,7 @@ type: personne
 | 2026  | Championnat du Monde - Petit Bain - 100m 4n                                   | 2e (Série) - Disqualification                                | Faux Départ                                                |                                                   |
 | 2026  | Championnat du Monde - Petit Bain - 100m Pap                                  | 5e (Série)<br>2e (Demi)<br>2e (Finale) 🥈                    | 55.98 (Série)<br>54.85 (Demi)<br>54.46 (Finale)            | ==🟡Record de Belgique==<br>==🟡Record d'Europe== |
 | 2026  | Championnat du Monde - Petit Bain - 50m Nl                                    | ? (Série)<br>16e (Demi)                                      | 24.13 (Série)<br>24.10 (Demi)<br>                          |                                                   |
+| 2026  | [[Sportif-Sportive Belge de l'année]]                                         | 1ière                                                        |                                                            |                                                   |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

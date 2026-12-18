@@ -12,10 +12,10 @@ type: event
 | ----- | ------------------- | -------- |
 | 2019  | [[Remco Evenepoel]] |          |
 | 2025  | [[Remco Evenepoel]] |          |
-|       |                     |          |
+| 2026  | [[Remco Evenepoel]] |          |
 # Femmes
 
-| Année | Vainqueur          | Nationalité | Remarque |
-| ----- | ------------------ | ----------- | -------- |
-| 2025  | [[Emma Meesseman]] |             |          |
-|       |                    |             |          |
+| Année | Vainqueur             | Remarque |
+| ----- | --------------------- | -------- |
+| 2025  | [[Emma Meesseman]]    |          |
+| 2026  | [[Roos Vanotterdijk]] |          |
