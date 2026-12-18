@@ -13,9 +13,9 @@ type: personne
 - **Période d’activité** :  2009-2024
 
 # Palmarès et Distinctions
-| Année | Compétition           | Résultat                   | Remarque         |
-| ----- | --------------------- | -------------------------- | ---------------- |
-| XXXX  | Nom de la compétition | 1ère place / Médaille d’or | Détail optionnel |
+| Année | Compétition         | Résultat   | Remarque |
+| ----- | ------------------- | ---------- | -------- |
+| 2019  | [[Vélo de Cristal]] | Vainqueure |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

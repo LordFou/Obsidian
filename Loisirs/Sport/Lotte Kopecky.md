@@ -39,6 +39,7 @@ type: personne
 | 2026  | [[Championnat d'Europe de Cyclisme sur piste\|Champ. Europe Piste]] - Elimination                 | ==1ière 🥇==   |                                                                         |
 | 2026  | [[Championnat de Belgique de Cyclisme sur piste\|Champ. National Piste]] - Madison (?)            | ==1ière 🥇==   | avec [[Shari Bossuyt]]                                                  |
 | 2026  | [[Championnat de Belgique de Cyclisme sur piste\|Champ. National Piste]] - Poursuite Individuelle | ==1ière 🥇==   |                                                                         |
+| 2026  | [[Vélo de Cristal]]                                                                               | ==🟡1ière==    |                                                                         |
 |       |                                                                                                   |                |                                                                         |
 | 2025  | [[Trophée de la Flandrienne]]                                                                     | 1ière 🥇       |                                                                         |
 | 2025  | [[Vélo de Cristal]]                                                                               | 1ière 🥇       |                                                                         |
