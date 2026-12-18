@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "bd024f7d8d994acf",
+        "id": "b081f69e9b3c29ff",
         "type": "tabs",
         "children": [
           {
-            "id": "3001c298e5d0fb7a",
+            "id": "d1f28b4b79b1bbf2",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vue graphique"
+              "icon": "lucide-file",
+              "title": "Nouvel onglet"
             }
           }
         ]
@@ -183,8 +183,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 472.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,7 +200,7 @@
       "obsidian-hypothesis-plugin:Sync your hypothesis highlights": false
     }
   },
-  "active": "3001c298e5d0fb7a",
+  "active": "d1f28b4b79b1bbf2",
   "lastOpenFiles": [
     "Journal de bord/2026-12-18.md",
     "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.3.md",
