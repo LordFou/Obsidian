@@ -13,7 +13,7 @@ Trophée du meilleur entraîneur belge de football de l'année
 | Année | Vainqueur           | Remarque |
 | ----- | ------------------- | -------- |
 | 2025  | [[Vincent Kompany]] |          |
-|       |                     |          |
+| 2026  | [[Hugo Broos]]      |          |
 # Femmes
 
 | Année | Vainqueur | Nationalité | Remarque |

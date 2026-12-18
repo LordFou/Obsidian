@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-![[image-158.webp]]
+![[image-928.webp|500x281]]
 # Matisse Van Kerckhove
 
 # Informations Générales
@@ -9,7 +9,7 @@ type: personne
 - **Nationalité** :  Belge
 - **Sport / Discipline** : [[Cyclisme]] 
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  
+- **Équipe(s) / Club(s)** :  [[Visma]] (2027 -> )
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
@@ -22,6 +22,8 @@ type: personne
 | 2026  | Alpes Isère Tour - Classement final                  | ==1ier== |          |
 | 2026  | [[Giro Next Gen]] - 5e étape                         | ==1ier== |          |
 | 2026  | [[Championnat d'Europe de Cyclisme]] - Espoirs - CLM | 2e 🥈    |          |
+|       |                                                      |          |          |
+| 2027  |                                                      |          |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
@@ -38,3 +40,4 @@ Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, e
 # Sources et Références
 - [Lien vers une source](#)
 - [Article détaillé](#)
+![[image-158.webp]]
