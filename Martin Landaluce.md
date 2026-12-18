@@ -16,7 +16,7 @@ type: personne
 | Année | Compétition                    | Résultat  | Remarque |
 | ----- | ------------------------------ | --------- | -------- |
 | 2025  | [[ATP - Challenger d’Orléans]] | Vainqueur |          |
-| 2026  |                                |           |          |
+| 2026  | [[Next Gen ATP Finals]]        | Vainqueur |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

@@ -15,6 +15,8 @@ type: personne
 # Palmarès et Distinctions
 | Année | Compétition                | Résultat        | Remarque                                     |
 | ----- | -------------------------- | --------------- | -------------------------------------------- |
+| 2021  | [[Next Gen ATP Finals]]    | ==🟡Vainqueur== |                                              |
+|       |                            |                 |                                              |
 | 2022  | [[US Open]]                | ==🟡Vainqueur== |                                              |
 |       |                            |                 |                                              |
 | 2023  | [[Wimbledon]]              | ==🟡Vainqueur== |                                              |

@@ -146,7 +146,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Next Gen ATP Finals",
+                "query": "Next Gen",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -279,7 +279,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -302,9 +302,12 @@
   },
   "active": "78fd2cdc03211120",
   "lastOpenFiles": [
-    "Alexander Blockx.md",
+    "Jannik Sinner.md",
     "Next Gen ATP Finals.md",
+    "Carlos Alcaraz.md",
     "Martin Landaluce.md",
+    "Tournoi de Vienne.md",
+    "Alexander Blockx.md",
     "Trophée Raymond Goethals.md",
     "Hugo Broos.md",
     "Attachments/image-929.webp",
@@ -336,11 +339,8 @@
     "Historique des CRPG.md",
     "Généalogie PLATO.canvas",
     "Empire.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Spasim.md",
     "Historique Jeux Vidéo.canvas",
-    "Généalogie PLATO.md",
     "Généalogie Matos Atari.canvas",
-    "Loisirs/Jeux Vidéos/Plateformes/Odissey.md",
     "Généalogie des consoles de jeux vidéo.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas",

@@ -16,6 +16,8 @@ type: personne
 # Palmarès et Distinctions
 | Année | Compétition                         | Résultat        | Remarque                                                              |
 | ----- | ----------------------------------- | --------------- | --------------------------------------------------------------------- |
+| 2019  | [[Next Gen ATP Finals]]             | ==🟡Vainqueur== |                                                                       |
+|       |                                     |                 |                                                                       |
 | 2023  | [[Tournoi de Montréal]]             | ==Vainqueur==   |                                                                       |
 |       |                                     |                 |                                                                       |
 | 2024  | [[Australian Open]]                 | ==🟡Vainqueur== |                                                                       |
