@@ -15,12 +15,13 @@ type: personne
 
 # Palmarès et Distinctions  
 
-| Année | Compétition                                      | Résultat | Remarque |
-| ----- | ------------------------------------------------ | -------- | -------- |
-| 2024  | [[Championnats d'Europe d'athlétisme]] - 5000m   | 1ière    |          |
-| 2024  | [[Championnats d'Europe d'athlétisme]] - 10 000m | 1ière    |          |
-| 2026  | [[Championnats d'Europe d'athlétisme]] - 5000m   | 1ière    |          |
-| 2026  | [[Championnats d'Europe d'athlétisme]] - 10 000m | 1ière    |          |
+| Année | Compétition                                     | Résultat    | Remarque |
+| ----- | ----------------------------------------------- | ----------- | -------- |
+| 2024  | [[Championnats d'Europe d'athlétisme]] - 5000m  | ==🟡1ière== |          |
+| 2024  | [[Championnats d'Europe d'athlétisme]] - 10000m | ==🟡1ière== |          |
+| 2026  | [[Championnats d'Europe d'athlétisme]] - 5000m  | ==🟡1ière== |          |
+| 2026  | [[Championnats d'Europe d'athlétisme]] - 10000m | ==🟡1ière== |          |
+| 2026  | Champ. Europe Cross Country                     | ==🟡1ière== |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.

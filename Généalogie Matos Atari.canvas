@@ -8,7 +8,8 @@
 		{"id":"0432e4798ce20719","type":"text","text":"600 XL","x":-260,"y":-101,"width":250,"height":60},
 		{"id":"8a32b8718b6ba287","type":"text","text":"800 XL","x":-260,"y":20,"width":250,"height":60},
 		{"id":"45f24173d7c55c79","type":"text","text":"130 XE","x":-259,"y":151,"width":250,"height":60},
-		{"id":"e5bb7f3ed7bceb6d","type":"text","text":"[[Atari 520 ST]]","x":-260,"y":260,"width":250,"height":60}
+		{"id":"e5bb7f3ed7bceb6d","type":"text","text":"[[Atari 520 ST]]","x":-260,"y":260,"width":250,"height":60},
+		{"id":"88e40559cb3f1c53","type":"text","text":"   ATARI","x":-189,"y":-580,"width":109,"height":60,"color":"1"}
 	],
 	"edges":[
 		{"id":"d665f834710b1e84","fromNode":"c37023bfeece0cbb","fromSide":"right","toNode":"9c8087aaf3a269ce","toSide":"left"},

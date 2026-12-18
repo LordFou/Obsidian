@@ -8,10 +8,10 @@ type: event
 
 # Hommes
 
-| Année | Vainqueur           | Remarque                   |
-| ----- | ------------------- | -------------------------- |
+| Année | Vainqueur           | Remarque                               |
+| ----- | ------------------- | -------------------------------------- |
 | 2025  | [[New York Knicks]] | Victoire face au [[San Antonio Spurs]] |
-| 2026  |                     |                            |
+| 2026  | [[Boston Celtics]]  | Victoire face au [[San Antonio Spurs]] |
 # Femmes
 
 | Année | Vainqueur | Remarque |

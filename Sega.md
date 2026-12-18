@@ -31,6 +31,7 @@ content:
 ## Jeux Développés
 | Année | Titre                          | Genre        | Plateformes           |
 | ----- | ------------------------------ | ------------ | --------------------- |
+| 1979  | [[Head-On]]                    | Arcade       | Borne Arcade          |
 | 1994  | [[Virtua Cop]]                 | Rail Shooter | PC, PS5, Xbox, Switch |
 | 2025  | [[Shinobi - Art of Vengeance]] | Plateforme   |                       |
 

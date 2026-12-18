@@ -26,6 +26,7 @@ type: personne
 | 2026  | Aardbeiencross                               | Abandon    |          |
 | 2026  | Bollekescross                                | 2e         |          |
 | 2026  | [[Superprestige]] - 5e manche - Ruddervoorde | ==🟡1ier== |          |
+| 2026  | CXWorldCup - 3e Manche - Glasgow (Irlande)   | ==🟡1ier== |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

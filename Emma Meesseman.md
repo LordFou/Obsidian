@@ -6,7 +6,7 @@ type: personne
 
 # Informations Générales
 - **Date de naissance** :  
-- **Nationalité** :  
+- **Nationalité** :  Belge
 - **Sport / Discipline** :  
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  
@@ -16,9 +16,11 @@ type: personne
 [line-5, body-2]
 date: 2013 à 2020
 title: WNBA chez les [[Washington Mystics]]
+content:
 
 date: 2022
 title: WNBA chez les [[Chicago Sky]]
+content: 
 
 date: 17/07/2025
 title: 3e saison avec Fenerbahçe 
@@ -44,6 +46,7 @@ content: C'est sa 3e équipe de [[WNBA]] dans sa carrière. Elle portera le num�
 | 2026  | Championnat de Turquie                | Vainqueure | Avec Fenerbahçe                 |
 | 2026  | Euroligue                             | Vainqueure | Avec Fenerbahçe                 |
 | 2026  | Supercoupe d'Europe                   | Vainqueure | Avec Fenerbahçe                 |
+| 2026  | Supercoupe de Turquie                 | Vainqueure | Avec Fenerbahçe                 |
 
 # Quote
 - "_C’est l’une des joueuses les plus talentueuses, intelligentes et altruistes au monde et sa présence élève tout le monde autour d’elle. Emma apporte une expérience inestimable, un palmarès de championnes et une polyvalence unique qui s’intègre parfaitement à notre groupe alors que nous poursuivons notre quête incessante du titre en 2025._" (**Jonathan Kolb**, directeur général du New York Liberty)

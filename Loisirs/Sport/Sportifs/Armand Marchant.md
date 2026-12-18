@@ -5,7 +5,7 @@ type: personne
 # Armand Marchant
 
 # Informations Générales
-- **Date de naissance** :  
+- **Date de naissance** :  1997
 - **Nationalité** :  Belge
 - **Sport / Discipline** : [[Ski]] 
 - **Poste / Spécialité** (si applicable) :  
@@ -28,6 +28,7 @@ type: personne
 | 2026  | Coupe du Monde - Hajfell (Norvège) - Slalom Géant             | Disqualifié au 1e passage  |                            |
 | 2026  | Coupe du Monde - Levi (Finlande) - Slalom Géant               | Eliminé en première manche |                            |
 | 2026  | Coupe du Monde - Gurgl (Autriche) - Slalom Géant              | 4e                         |                            |
+| 2026  | Coupe du Monde - Val d'Isère (France) - Slalom                | 6e                         |                            |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"c508a8b40d21a8e9","type":"text","text":"[[PLATO]] (1960)","x":-480,"y":-1000,"width":183,"height":60},
+		{"id":"cda8ae49ffded792","type":"text","text":"[[Généalogie PLATO.canvas|Histo PLATO]]","x":-220,"y":-1120,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"9f568c72854f21a2","fromNode":"c508a8b40d21a8e9","fromSide":"right","toNode":"cda8ae49ffded792","toSide":"left","toEnd":"none","color":"3"}
+	]
+}

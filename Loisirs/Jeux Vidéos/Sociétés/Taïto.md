@@ -14,9 +14,9 @@ Brève présentation de l’entreprise : origine, histoire, fondateurs, secteur 
 - **Site officiel** : [Lien](#)  
 
 ## Jeux Développés
-| Année | Titre      | Genre              | Plateformes           |
-| ----- | ---------- | ------------------ | --------------------- |
-| XXXX  | Nom du jeu | Action / RPG / FPS | PC, PS5, Xbox, Switch |
+| Année | Titre            | Genre  | Plateformes           |
+| ----- | ---------------- | ------ | --------------------- |
+| 1979  | [[Space Chaser]] | Arcade | PC, PS5, Xbox, Switch |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)

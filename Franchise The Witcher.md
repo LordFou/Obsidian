@@ -27,6 +27,7 @@ content:
 | [[The Witcher 3 - Wild Hunt]]                   | 2015  |
 | [[Reigns - The Witcher]]                        | 2026  |
 | [[The Witcher 3 - Wild Hunt Songs of the Past]] | prévu |
+| [[The Witcher 4]]                               | 2028  |
 
 
 ## Mécaniques et innovations

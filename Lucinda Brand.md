@@ -42,6 +42,7 @@ type: personne
 | 2026  | Aardbeiencross                                                           | ==🟡1ière==    |          |
 | 2026  | Bollekescross                                                            | ==🟡1ière==    |          |
 | 2026  | HG Cross - Lokeren                                                       | 2e             |          |
+| 2026  | CXWorldCup - 3e Manche - Glasgow (Irlande)                               | 2e             |          |
 
 
 # Style et Caractéristiques

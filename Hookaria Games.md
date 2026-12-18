@@ -26,7 +26,7 @@ content:
 ## Jeux Développés
 | Année | Titre             |
 | ----- | ----------------- |
-| XXXX  | [[Hold The Mine]] |
+| 2026  | [[Hold The Mine]] |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)
