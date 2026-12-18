@@ -1,37 +1,132 @@
 {
   "main": {
-    "id": "9b5738f129032660",
+    "id": "f3f83180870b7147",
     "type": "split",
     "children": [
       {
-        "id": "b081f69e9b3c29ff",
+        "id": "aa8a16ba0dfdf4ea",
         "type": "tabs",
         "children": [
           {
-            "id": "d1f28b4b79b1bbf2",
+            "id": "57c4b7e45e067d6f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Empire.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nouvel onglet"
+              "title": "Empire"
+            }
+          },
+          {
+            "id": "accd8a1de0b46f1a",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Généalogie des Jeux Vidéos.canvas",
+                "viewState": {
+                  "x": -660.2586625143613,
+                  "y": -1555.9973037096918,
+                  "zoom": 0.062349038163377224
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie des Jeux Vidéos"
+            }
+          },
+          {
+            "id": "78fd2cdc03211120",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Principes Généraux Actuels V0.0.3"
+            }
+          },
+          {
+            "id": "d9fac5187eec237f",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Historique Ordinateurs.canvas",
+                "viewState": {
+                  "x": -225,
+                  "y": -1030,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Historique Ordinateurs"
+            }
+          },
+          {
+            "id": "3a960a9a1dc16232",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Dungeon (pedit5).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Dungeon (pedit5)"
+            }
+          },
+          {
+            "id": "57cd3109250f6b73",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "dnd"
+            }
+          },
+          {
+            "id": "81da0009a37778dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PLATO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PLATO"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "10646f34a5623bcc",
+    "id": "502adf7c640efea1",
     "type": "split",
     "children": [
       {
-        "id": "1a516746cabd1b8e",
+        "id": "7639977c60f8f28b",
         "type": "tabs",
         "children": [
           {
-            "id": "2066e9a3d214d366",
+            "id": "96417dc30c1b96bf",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -46,13 +141,13 @@
             }
           },
           {
-            "id": "eb3c1bcab851ce97",
+            "id": "245850f62a8cdb3b",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "GP La Mar",
-                "matchingCase": true,
+                "query": ".canvas",
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
                 "extraContext": false,
@@ -63,74 +158,67 @@
             }
           },
           {
-            "id": "b4ebb1a377404fc4",
+            "id": "2e4949c43cea5af5",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Signets"
-            }
-          },
-          {
-            "id": "dbacc6f984f28690",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 294.3000183105469
+    "width": 300
   },
   "right": {
-    "id": "424a7915b112611b",
+    "id": "5e6955520fa4fe4b",
     "type": "split",
     "children": [
       {
-        "id": "793a32453de58a2b",
+        "id": "1109fbf3d2a35951",
         "type": "tabs",
         "children": [
           {
-            "id": "38e1afb54a3a7718",
+            "id": "36090af6f8c01c4a",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Escape from Ever After.md",
+                "file": "Championnat du Monde de Cyclisme.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
-                "backlinkCollapsed": true,
-                "unlinkedCollapsed": false
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Rétrolien pour Escape from Ever After"
+              "title": "Rétroliens"
             }
           },
           {
-            "id": "e2303466fd1c8ab2",
+            "id": "dc3a85a95d0a6804",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Escape from Ever After.md",
+                "file": "Championnat du Monde de Cyclisme.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Liens sortants de Escape from Ever After"
+              "title": "Liens sortants"
             }
           },
           {
-            "id": "9871d3b303142bba",
+            "id": "9ad1c7b11450ac65",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -145,11 +233,12 @@
             }
           },
           {
-            "id": "662b93150171007e",
+            "id": "24c360ec86456402",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "Championnat du Monde de Cyclisme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -159,7 +248,7 @@
             }
           },
           {
-            "id": "a57efce46b870585",
+            "id": "63e081442f448ce5",
             "type": "leaf",
             "state": {
               "type": "calendar",
@@ -169,7 +258,7 @@
             }
           },
           {
-            "id": "cfaee1bb38725775",
+            "id": "18f2722646109de2",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -177,82 +266,86 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "5144f6cd9e74e2b7",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
         ],
         "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 356.699951171875
+    "width": 400.5
   },
   "left-ribbon": {
     "hiddenItems": {
       "canvas:Créer un nouveau canvas": false,
-      "bases:Créer une nouvelle base": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
       "obsidian-media-db-plugin:Add new Media DB entry": false,
+      "obsidian-hypothesis-plugin:Sync your hypothesis highlights": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-hypothesis-plugin:Sync your hypothesis highlights": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "cfaee1bb38725775",
+  "active": "78fd2cdc03211120",
   "lastOpenFiles": [
-    "Tomohiro Nishikado.md",
-    "The Dungeon (pedit5).md",
-    "Strange Scaffold.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Assoupi.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Aspyr Media.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Asobo.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Asamado Games.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Armature Studio.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Arcane Alpacas LLC.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Annapurna Interactive.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Amplitude Studio.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Algebra Factory.md",
-    "Loisirs/Jeux Vidéos/Sociétés/@unepic_fran.md",
-    "Loisirs/Jeux Vidéos/Sociétés/8BitDo.md",
-    "Loisirs/Jeux Vidéos/Sociétés/3DClouds.md",
-    "Loisirs/Jeux Vidéos/Sociétés/1LastGame.md",
-    "Loisirs/Jeux Vidéos/Sociétés/13AM Games.md",
-    "Loisirs/Jeux Vidéos/Jeux/Cosmic Smash.md",
-    "Loisirs/Jeux Vidéos/Jeux/Avatar - Frontiers of Pandora.md",
-    "Loisirs/Jeux Vidéos/Jeux/Arrest Of A Stone Buddha.md",
-    "Loisirs/Jeux Vidéos/Jeux/Another World.md",
-    "Loisirs/Jeux Vidéos/Jeux/Animal Crossing.md",
-    "Loisirs/Jeux Vidéos/Jeux/Amnesia.md",
-    "Loisirs/Jeux Vidéos/Jeux/Alzara - Radiant Echoes.md",
-    "Loisirs/Jeux Vidéos/Jeux/Aetheris.md",
-    "Loisirs/Jeux Vidéos/Jeux/ABZÛ.md",
-    "Historique Ordinateurs.canvas",
-    "Historique Jeux Vidéo.canvas",
-    "Généalogie des consoles de jeux vidéo.canvas",
-    "Généalogie PLATO.canvas",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+    "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.3.md",
+    "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.2.md",
+    "Loisirs/Projet Perso/Principes Généraux Actuels V0.0.1.md",
+    "Loisirs/Projet Perso",
+    "Journal de bord/2026-12-18.md",
+    "Journal de bord/2026-12-17.md",
+    "PLATO.md",
     "Généalogie CRPG.canvas",
+    "Généalogie des Jeux Vidéos.canvas",
+    "Historique Ordinateurs.canvas",
+    "The Dungeon (pedit5).md",
+    "Flint Pellett.md",
+    "Dirk Pellett.md",
+    "Ray Wood.md",
+    "Gary Whisenhunt.md",
     "Attachments/image-927.webp",
     "Attachments/image-926.webp",
+    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Rogue.md",
     "Attachments/image-925.webp",
+    "Reginald Rutherford.md",
     "Attachments/image-924.webp",
+    "Historique des CRPG.md",
+    "Généalogie PLATO.canvas",
+    "Empire.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Spasim.md",
+    "Historique Jeux Vidéo.canvas",
+    "Généalogie PLATO.md",
+    "Généalogie Matos Atari.canvas",
+    "Loisirs/Jeux Vidéos/Plateformes/Odissey.md",
+    "Généalogie des consoles de jeux vidéo.canvas",
+    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
+    "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas",
+    "Loisirs/Jeux Vidéos/Périphériques/Généalogie.md",
+    "Journal de bord/2026-12-14.md",
+    "Planet of Lana  Face à lhorizon - Pointn Think.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/OctaRace.md",
+    "Pixel Almost Perfect.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Hollow Night - Silk Song.md",
+    "P.T. Adamczyk.md",
     "Attachments/image-923.webp",
     "Attachments/image-922.webp",
     "Attachments/image-921.webp",
     "Attachments/image-920.webp",
     "Attachments/image-919.webp",
-    "Attachments/image-918.webp",
-    "Loisirs/Projet Perso",
-    "Loisirs/Jeux Vidéos/Musées",
-    "Famille/Vacances/Danemark/Bork Havn",
-    "Famille/Vacances/Danemark",
-    "Famille/Vacances",
-    "Loisirs/Sport/Compétitions/Sans titre",
-    "Sans titre",
-    "TI-99",
-    "Media DB/wiki",
-    "Media DB/games",
-    "Loisirs/Jeux Vidéos/Généalogie Société.canvas"
+    "Attachments/image-918.webp"
   ]
 }
