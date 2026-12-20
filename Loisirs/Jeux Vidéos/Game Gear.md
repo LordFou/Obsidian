@@ -1,3 +1,7 @@
+---
+type: matos
+---
+
 # Game Gear
 
 ## Informations principales

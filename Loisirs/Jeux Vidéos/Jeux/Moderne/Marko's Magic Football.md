@@ -27,20 +27,20 @@ tags: mediaDB/game
 
 ## Informations Générales
 
-- **Année de sortie** :  1994
+- **Année de sortie** :  1993 
 - **Développeur** : 
-	- Studio : 
+	- Studio :   [[Domark Software]]
 	- Personnalités : 
-- **Éditeur** : 
-- **Plateformes** : [[Mega Drive]]
+- **Éditeur** :   Domark Software Ltd.
+- **Plateformes** : [[Mega Drive]] (1994), [[Game Gear]] 
 - **Franchise** : 
-- **Genre** : Adventure,Animation,Fantasy
-- **Résumé** :  
+- **Genre** : [[Plateforme]]
+- **Résumé** :  vous dirigez un enfant avec un ballon de foot qui doit évoluer dans les tableaux. Il dribble et réalise des figures contre les ennemis ou l'environnement pour pouvoir avancer.
 
 ## Détails Techniques
 - **Moteur de jeu** : 
-- **Graphismes** : (2D, 3D, Pixel Art, etc.)
-- **Audio** : (Type de musique, Bande-son notable)
+- **Graphismes** : 2D, vue de côté
+- **Audio** : répétitif
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 	- Steam Rating : NaN
 - **Gameplay** :
