@@ -43,15 +43,22 @@ tags: mediaDB/game
 - **Audio** : répétitif
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 	- Steam Rating : NaN
-- **Gameplay** :
+- **Gameplay** : 
+	- Jeu avec le ballon pour 
+		- tuer des ennemis
+		- casser l'environnement
 - **Durée estimée** : 
 
 ## Histoire et Univers
 - **Lieu(x)** : 
+	- [[Les égouts]]
 - **Epoque** : 
+	- [[Contemporaine]]
 - **Personnages principaux** : 
+	- Marko
 - **Ennemis** :
 - **Thèmes abordés** : 
+	- [[Football]]
 - **Influencé par** :
 - **A inspiré** : 
 - **Comparable à** :
