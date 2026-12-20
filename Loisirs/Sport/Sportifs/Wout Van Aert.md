@@ -87,9 +87,9 @@ Après maintes tentatives durant ce tour 2025 et une nouvelle fois avec résilie
 | 2025  | [[Tour de France]] - 21e étape                                    | 1e 🥇    | Victoire sur les Champs Elysées <br>après une lutte avec [[Tadej Pogacar]] |
 | 2025  | [[Critérium d'Herentals]]                                         | 1e 🥇    |                                                                            |
 | 2025  | [[Tour d'Allemagne]] - 1e étape                                   | 5e       | CLM                                                                        |
-| 2025  | CXWorldCup - Coupe du Monde - 5e Manche - Anvers (Belgique)       | 7e       |                                                                            |
+| 2025  | CXWorldCup - 5e Manche - Anvers (Belgique)                        | 7e       |                                                                            |
 | 2025  | X2O - Cross Hofstade                                              | 2e       |                                                                            |
-| 2025  | CXWorldCup - 8e manche - Cross de Dendermonde                     | 6e       |                                                                            |
+| 2025  | CXWorldCup - 8e manche - Dendermonde                              | 6e       |                                                                            |
 | 2025  | Cross Heusden-Zolder -  Superprestige                             | 2e       |                                                                            |
 | 2025  | Cross de Loenhout                                                 | 2e       | derrière [[Mathieu van der Poel]]                                          |
 |       |                                                                   |          |                                                                            |
@@ -101,6 +101,7 @@ Après maintes tentatives durant ce tour 2025 et une nouvelle fois avec résilie
 | 2026  | Championnat de Belgique de Gravel                                 | 2e       |                                                                            |
 | 2026  | [[Tour d'Espagne]] - 10e étape                                    | 4e       |                                                                            |
 | 2026  | [[Tour d'Espagne]] - 18e étape                                    | 5e       | CLM                                                                        |
+| 2026  | CXWorldCup - 4e Manche - Anvers (Belgique)                        | 3e       |                                                                            |
 
 ![[Pasted image 20250415003019.png]]
 # Style et Caractéristiques

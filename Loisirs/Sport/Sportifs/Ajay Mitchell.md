@@ -25,7 +25,7 @@ Décrire le style de jeu, les points forts/faibles, les particularités.
 - Quelques heures après le décès de son papa ([[Barry Mitchell]]) en décembre 2025, il preste un match de fou en son hommage  - Oklahoma City contre Los Angeles Clippers (122-101) => 16 points, 7 rebonds, 5 assists et 2 contres en 29 minutes.
 - 35 points en 1 match NBA
 # Controverses ou Événements Importants
-Évoquer les polémiques ou moments clés de sa carrière.
+- Décembre 2026 - Blessures aux 2 ligaments du genoux -> fin de saison
 
 # Retraite et Reconversion
 Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, etc.).

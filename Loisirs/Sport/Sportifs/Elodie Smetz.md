@@ -15,10 +15,10 @@ type: personne
 
 # Palmarès et Distinctions  
 
-| Année | Compétition            | Résultat | Remarque |
-| ----- | ---------------------- | -------- | -------- |
-| 2026  | Euro de Cross - Junior | 2e       |          |
-|       |                        |          |          |
+| Année | Compétition                                      | Résultat | Remarque |
+| ----- | ------------------------------------------------ | -------- | -------- |
+| 2026  | Euro de Cross - Junior                           | 2e       |          |
+| 2026  | Championnats de France sur route - 5 km - Junior | 1ière    |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.

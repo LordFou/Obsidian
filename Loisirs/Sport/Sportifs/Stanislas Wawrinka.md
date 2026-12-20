@@ -10,7 +10,8 @@ type: personne
 - **Sport / Discipline** : [[Tennis]] 
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  
-- **Période d’activité** :  - Octobre 2026
+- **Période d’activité** :  - Décembre 2026
+- Top Ranking : 3e
 
 # Palmarès et Distinctions
 | Année | Compétition          | Résultat  | Remarque               |
