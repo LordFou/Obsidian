@@ -13,9 +13,13 @@ type: personne
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
-| Année | Compétition                      | Résultat | Remarque |
-| ----- | -------------------------------- | -------- | -------- |
-| 2026  | Trophée X2O - Cross de Bruxelles | 1ier     |          |
+| Année | Compétition                                     | Résultat    | Remarque |
+| ----- | ----------------------------------------------- | ----------- | -------- |
+| 2024  | Zilvermeercross (Mol)                           | ==🟡1ière== |          |
+| 2026  | Exact Cross - 5e manche - Zilvermeercross (Mol) | ==🟡1ière== |          |
+| 2026  | Coupe du Monde - Cross de Zonhoven              | ==🟡1ière== |          |
+| 2026  | Trophée X2O - Cross de Bruxelles                | ==🟡1ière== |          |
+| 2026  | CXWorldCup - 5e Manche - Coxyde (Belgique)      | 2e          |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

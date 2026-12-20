@@ -44,6 +44,7 @@ type: personne
 | 2026  | HG Cross - Lokeren                                                       | 2e             |          |
 | 2026  | CXWorldCup - 3e Manche - Glasgow (Irlande)                               | 2e             |          |
 | 2026  | CXWorldCup - 4e Manche - Anvers (Belgique)                               | 2e             |          |
+| 2026  | CXWorldCup - 5e Manche - Coxyde (Belgique)                               | 3e             |          |
 
 
 # Style et Caractéristiques
