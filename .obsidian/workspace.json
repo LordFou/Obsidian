@@ -44,12 +44,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Plateformes/Pocket Flip.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Marko's Magic Football.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Pocket Flip"
+              "title": "Marko's Magic Football"
             }
           },
           {
@@ -301,9 +301,10 @@
   },
   "active": "78fd2cdc03211120",
   "lastOpenFiles": [
+    "Loisirs/Jeux Vidéos/Plateformes/Pocket Flip.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Marko's Magic Football.md",
     "Attachments/image-932.webp",
     "Retroid.md",
-    "Loisirs/Jeux Vidéos/Plateformes/Pocket Flip.md",
     "Red Lions.md",
     "Laurens Sweeck.md",
     "Attachments/image-931.webp",
@@ -345,7 +346,6 @@
     "Généalogie des consoles de jeux vidéo.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas",
-    "Attachments/image-923.webp",
-    "Attachments/image-922.webp"
+    "Attachments/image-923.webp"
   ]
 }
