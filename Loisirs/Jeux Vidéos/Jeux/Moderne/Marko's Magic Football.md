@@ -21,7 +21,7 @@ played: false
 personalRating: 0
 tags: mediaDB/game
 ---
-
+![[image-933.webp|500x353]]
 
 # Marko's Magic Football
 
@@ -32,7 +32,7 @@ tags: mediaDB/game
 	- Studio : 
 	- Personnalités : 
 - **Éditeur** : 
-- **Plateformes** : 
+- **Plateformes** : [[Mega Drive]]
 - **Franchise** : 
 - **Genre** : Adventure,Animation,Fantasy
 - **Résumé** :  

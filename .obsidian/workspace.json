@@ -46,7 +46,7 @@
               "state": {
                 "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Marko's Magic Football.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "Marko's Magic Football"
@@ -301,6 +301,7 @@
   },
   "active": "78fd2cdc03211120",
   "lastOpenFiles": [
+    "Attachments/image-933.webp",
     "Loisirs/Jeux Vidéos/Plateformes/Pocket Flip.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Marko's Magic Football.md",
     "Attachments/image-932.webp",
@@ -329,7 +330,6 @@
     "Carlos Alcaraz.md",
     "Tournoi de Vienne.md",
     "Alexander Blockx.md",
-    "Trophée Raymond Goethals.md",
     "Attachments/image-929.webp",
     "Attachments/image-928.webp",
     "Loisirs/Projet Perso",
