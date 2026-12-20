@@ -1,7 +1,7 @@
 ---
 type: personne
 ---
-
+![[image-938.webp|362x297]]
 # Noah Verreth
 
 # Informations Générales
@@ -34,8 +34,10 @@ Décrire le style de jeu, les points forts/faibles, les particularités.
 # Records et Faits Marquants
 - Record de Belgique
 	- Petit Bain
-		- 100m 4n - 52.40 (Décembre 2026) - (Ancien record vieux de 11 ans)
-		- 
+		- 50m Dos (23.07)
+		- 100m Dos (50.23)
+		- 200m Dos (1:53.14)
+		- 100m 4n (52.40) - Décembre 2026 (l'ancien record datait de 2015)
 
 # Controverses ou Événements Importants
 Évoquer les polémiques ou moments clés de sa carrière.
