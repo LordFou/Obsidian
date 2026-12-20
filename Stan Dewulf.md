@@ -1,16 +1,16 @@
 ---
 type: personne
 ---
-
+![[image-939.webp|294x266]]
 
 # Stan Dewulf
 
 # Informations Générales  
-- **Date de naissance** :  
+- **Date de naissance** :  1997
 - **Nationalité** :  Belge
 - **Sport / Discipline** :  [[Cyclisme]]
 - **Poste / Spécialité** (si applicable) :  
-- **Équipe(s) / Club(s)** :  
+- **Équipe(s) / Club(s)** :  [[Decathlon]], [[Lotto-Intermarché]]
 - **Période d’activité** :  
 
 # Palmarès et Distinctions  
@@ -24,7 +24,7 @@ type: personne
 Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants  
-Lister lebattus, les moments légendaires ou les anecdotes notables.
+- En décembre 2026, il est victime de plusieurs fractures après avoir été impliqué dans un accident à Denia en Espagne.
 
 # Controverses ou Événements Importants  
 Évoquer les polémiques ou moments clés de sa carrière.
