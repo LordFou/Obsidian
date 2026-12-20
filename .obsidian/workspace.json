@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Marko's Magic Football.md",
+                "file": "Culture/Médecine/Coronavirus MERS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Marko's Magic Football"
+              "title": "Coronavirus MERS"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Soccer",
+                "query": "Covid",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -79,8 +79,7 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -211,8 +210,11 @@
   },
   "active": "78fd2cdc03211120",
   "lastOpenFiles": [
-    "Soccer Kid.md",
+    "Culture/Sans titre.md",
+    "Culture/Médecine/Coronavirus MERS.md",
+    "Culture/Médecine",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Marko's Magic Football.md",
+    "Soccer Kid.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Soccer Kid.md",
     "Media DB/images/game_Soccer Kid (2019).jpg",
     "Loisirs/Sport/Sportifs/Stanislas Wawrinka.md",
@@ -244,8 +246,6 @@
     "Retroid.md",
     "Laurens Sweeck.md",
     "Attachments/image-931.webp",
-    "Dries Van Langendonck.md",
-    "Roos Vanotterdijk.md",
     "Attachments/image-930.webp",
     "Attachments/image-929.webp",
     "Attachments/image-928.webp",
