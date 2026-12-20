@@ -55,6 +55,12 @@ type: personne
 | 2026  | Championnat du Monde - Petit Bain - 100m Pap                                  | 5e (Série)<br>2e (Demi)<br>2e (Finale) 🥈                    | 55.98 (Série)<br>54.85 (Demi)<br>54.46 (Finale)            | ==🟡Record de Belgique==<br>==🟡Record d'Europe== |
 | 2026  | Championnat du Monde - Petit Bain - 50m Nl                                    | ? (Série)<br>16e (Demi)                                      | 24.13 (Série)<br>24.10 (Demi)<br>                          |                                                   |
 | 2026  | [[Sportif-Sportive Belge de l'année]]                                         | 1ière                                                        |                                                            |                                                   |
+| 2026  | [[International Swimming League]] (ISL) - 200m Br                             | 6e                                                           | 2.21.92                                                    |                                                   |
+| 2026  | [[International Swimming League]] (ISL) - 50m Br                              | 3e                                                           | 30.45                                                      |                                                   |
+| 2026  | [[International Swimming League]] (ISL) - 50m Nl                              | 4e                                                           | 24.91                                                      |                                                   |
+| 2026  | [[International Swimming League]] (ISL) - 50m Pap                             | 3e                                                           | 24.91                                                      |                                                   |
+| 2026  | [[International Swimming League]] (ISL) - 100m Nl                             | 2e                                                           | 58.30                                                      |                                                   |
+|       |                                                                               |                                                              |                                                            |                                                   |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
