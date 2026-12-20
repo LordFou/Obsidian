@@ -34,7 +34,8 @@ Décrire le style de jeu, les points forts/faibles, les particularités.
 Lister les records battus, les moments légendaires ou les anecdotes notables.
 
 # Controverses ou Événements Importants
-- En Octobre 2026, Marion est opérée d’une arythmie cardiaque
+- En octobre 2026, Marion est opérée (?) d’une arythmie cardiaque
+- En décembre 2026, elle doit de nouveau mettre sa carrière en pause en raison de son arythmie cardiaque.
 
 # Retraite et Reconversion
 Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, etc.).
@@ -42,3 +43,5 @@ Expliquer ce que le sportif fait après sa carrière (entraîneur, consultant, e
 # Sources et Références
 - [Lien vers une source](#)
 - [Article détaillé](#)
+
+![[image-934.webp|235x386]]
