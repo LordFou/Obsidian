@@ -5,7 +5,7 @@ type: personne
 # Sam Maes
 
 # Informations Générales
-- **Date de naissance** :  
+- **Date de naissance** :  1998
 - **Nationalité** :  Belge
 - **Sport / Discipline** : [[Ski ]]
 - **Poste / Spécialité** (si applicable) :  
@@ -30,7 +30,8 @@ type: personne
 | 2026  | Coupe du Monde - Copper Mountain (Colorado - USA) - Slalom Géant | Abandon                 |                                  |
 | 2026  | Coupe du Monde - Beaver Creek (USA) - Slalom Géant               | Abandon                 |                                  |
 | 2026  | Coupe du Monde - Val d'Isère (France) - Slalom Géant             | 8e                      |                                  |
-| 2026  | Coupe du Monde - Val d'Isère (France) - Slalom                   | Abandon                 |                                  |
+| 2026  | Coupe du Monde - Val d'Isère (France) - Slalom Géant             | Abandon                 |                                  |
+| 2026  | Coupe du Monde - Alta Badia - Slalom Géant                       | 9e (1ière manche)       |                                  |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

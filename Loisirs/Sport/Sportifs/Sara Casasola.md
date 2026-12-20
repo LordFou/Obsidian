@@ -21,6 +21,7 @@ type: personne
 | 2026  | CXWorldCup - 2e Manche - Tabor (République Tchèque) | ==🟡1ière== |          |
 | 2026  | CXWorldCup - 3e Manche - Glasgow (Irlande)          | ==🟡1ière== |          |
 | 2026  | CXWorldCup - 4e Manche - Anvers (Belgique)          | ==🟡1ière== |          |
+| 2026  | CXWorldCup - 5e Manche - Coxyde (Belgique)          | ==🟡1ière== |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.

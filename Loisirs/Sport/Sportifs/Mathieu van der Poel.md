@@ -64,6 +64,7 @@ type: personne
 | 2026  | [[Tour du Luxembourg]] - 5e étape                   | ==1ier==   |                                                                                                        |
 | 2026  | [[Tour du Luxembourg]] - Classement Final           | ==1ier==   |                                                                                                        |
 | 2026  | CXWorldCup - 4e Manche - Anvers (Belgique)          | ==🟡1ier== |                                                                                                        |
+| 2026  | CXWorldCup - 5e Manche - Coxyde (Belgique)          | ==🟡1ier== |                                                                                                        |
 ## Style et Caractéristiques
 - Toujours à l'attaque et beaucoup de victoires en solitaire
 - Il s'est déjà prix des bonnes fringales
