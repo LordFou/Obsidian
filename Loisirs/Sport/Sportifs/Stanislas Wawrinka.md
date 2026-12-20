@@ -27,6 +27,7 @@ Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants
 - 3 victoires en Grand Chelem
+- 16 titres en simple
 
 # Controverses ou Événements Importants
 Évoquer les polémiques ou moments clés de sa carrière.

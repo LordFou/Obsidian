@@ -62,6 +62,7 @@ tags: mediaDB/game
 - **Influencé par** :
 - **A inspiré** : 
 - **Comparable à** :
+	- [[Soccer Kid]]
 ## Anecdotes et Curiosités
 - 
 ## Liens et Ressources
