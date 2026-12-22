@@ -9,6 +9,8 @@
 	- Le pétrole
 		- Après 4 ans, les 2 camps visent les raffineries et réserve de pétrole. 
 		- La Russie connaît une des plus grandes pénuries à ce jour et les longues files aux pompes se multiplient.
+- Décembre 2026
+	- On ne parle plus de ligne de front mais de zone de front à cause de l'utilisation des drones.
 
 # Afghanistan / Pakistan
 - **Début** : février 2026 (Guerre déclarée et ouverte)
@@ -45,6 +47,8 @@
 			- Fourniture de pétrole sans passer par le [[détroit d'Ormuz]]
 			- Occidentalisation
 			- Occupation de petites îles revendiqués par l'[[Iran]]
+	- Décembre 2026
+		- 30% des bases américaines dans le golfe ont été détruites par les iraniens
 
 # Israël / Palestine
 - Après un attentat et une prise de nombreux otages par les terroristes du [[Hamas]] (tout a fait condamnable hein), Israël s'est lancé dans une guerre et surtout dans une surenchère qui aujourd'hui pousse le gouvernement israëlien à un véritable [[Génocide Palestinien]]

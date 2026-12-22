@@ -46,6 +46,7 @@ type: personne
 | 2026  | Trophée X2O - Cross de Beringen                                          | ==🟡1ier== |                                   |
 | 2026  | CXWorldCup - 1e Manche - Ostrava (République Tchèque)                    | ==1ier==   |                                   |
 | 2026  | CXWorldCup - 2e Manche - Tabor (République Tchèque)                      | ==1ier==   |                                   |
+| 2026  | Trophée X2O - 4e manche - Plage Cross (Hofstade)                         | 10e        |                                   |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

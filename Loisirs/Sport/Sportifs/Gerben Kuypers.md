@@ -1,24 +1,23 @@
 ---
 type: personne
 ---
-
-
+![[image-942.webp|412x250]]
 # Gerben Kuypers
 
 # Informations Générales  
 - **Date de naissance** :  
-- **Nationalité** :  
-- **Sport / Discipline** :  
+- **Nationalité** :  Belge
+- **Sport / Discipline** :  [[Cyclocross]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  
 - **Période d’activité** :  
 
 # Palmarès et Distinctions  
 
-| Année | Compétition        | Résultat | Remarque |
-| ----- | ------------------ | -------- | -------- |
-| 2026  | HG Cross - Lokeren | 1ier     |          |
-|       |                    |          |          |
+| Année | Compétition                                      | Résultat | Remarque |
+| ----- | ------------------------------------------------ | -------- | -------- |
+| 2026  | HG Cross - Lokeren                               | 1ier     |          |
+| 2026  | Trophée X2O - 4e manche - Plage Cross (Hofstade) | 1ier     |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.
