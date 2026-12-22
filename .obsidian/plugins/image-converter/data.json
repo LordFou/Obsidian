@@ -215,14 +215,11 @@
   "neverProcessFilenames": "",
   "modalBehavior": "never",
   "singleImageModalSettings": {
-    "revertToOriginalIfLarger": false,
-    "minimumCompressionSavingsInKB": 30,
-    "conversionPresetName": "None",
     "outputFormat": "WEBP",
     "quality": 100,
     "colorDepth": 1,
-    "resizeMode": "None",
-    "desiredWidth": 500,
+    "resizeMode": "Fit",
+    "desiredWidth": 300,
     "desiredHeight": 300,
     "desiredLongestEdge": 1000,
     "enlargeOrReduce": "Reduce",
@@ -231,7 +228,9 @@
     "pngquantQuality": "65-80",
     "ffmpegExecutablePath": "",
     "ffmpegCrf": 23,
-    "ffmpegPreset": "medium"
+    "ffmpegPreset": "medium",
+    "revertToOriginalIfLarger": false,
+    "minimumCompressionSavingsInKB": 30
   },
   "ProcessCurrentNoteconvertTo": "webp",
   "ProcessCurrentNotequality": 0.75,

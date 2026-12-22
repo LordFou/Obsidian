@@ -19,14 +19,14 @@ played: false
 personalRating: 0
 tags: mediaDB/game
 ---
-
+![[image-944.webp|0]]
 # Temple of Apshai Trilogy
 
 ## Informations Générales
 
 - **Année de sortie** :  1985
 - **Développeur** : 
-	- Studio : 
+	- Studio : [[Westwood Studios]]
 	- Personnalités : 
 - **Éditeur** : 
 - **Plateformes** : 

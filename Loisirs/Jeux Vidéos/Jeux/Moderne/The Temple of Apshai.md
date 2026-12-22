@@ -29,7 +29,7 @@ tags: mediaDB/game
 	- Personnalités : 
 - **Éditeur** : 
 - **Plateformes** : 
-- **Franchise** : 
+- **Franchise** : [[Franchise Temple of Apshai]]
 - **Genre** : N/A
 - **Résumé** :  
 
