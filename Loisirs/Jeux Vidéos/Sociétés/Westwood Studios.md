@@ -26,18 +26,18 @@ content: les 2 fondateurs s'installent dans une partie du garage des parents de 
 
 date: 1985 - 1992
 title: Travail de sous-traitance
-content: Les premières années sont consacrées à la sous-traitance. Ces contrats financent les premiers projets maison.
+content: Les premières années sont consacrées à la sous-traitance pour Epyx, SSI, Infocom, [[Disney]]. Ces contrats financent les premiers projets maison.
 ```
 
 
 ## Portages Développés
-| Année | Titre                        | Plateforme |
-| ----- | ---------------------------- | ---------- |
-| 1985  | [[Temple of Apshai Trilogy]] | [[Mac]]    |
-|       |                              |            |
-|       |                              |            |
-|       |                              |            |
-|       |                              |            |
+| Année | Titre                                          | Plateforme |
+| ----- | ---------------------------------------------- | ---------- |
+| 1985  | [[Temple of Apshai Trilogy]]                   | [[Mac]]    |
+| 1988  | [[Mars Saga]]                                  |            |
+|       | [[BattleTech - The Crescent Hawk's Inception]] |            |
+|       | [[BattleTech - The Crescent Hawk's Revenge]]   |            |
+|       |                                                |            |
 ## Jeux Développés
 | Année | Titre             |
 | ----- | ----------------- |

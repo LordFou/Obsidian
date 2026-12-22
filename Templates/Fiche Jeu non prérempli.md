@@ -1,3 +1,7 @@
+---
+type: game
+---
+
 # {{title}}
 
 ## Informations Générales
