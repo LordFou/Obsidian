@@ -11,6 +11,8 @@ En 1985, deux jeunes programmeurs de Las Vegas installent trois ordinateurs dans
 - **Nom complet** :  
 - **Date de création** :  1985
 - **Fondateurs** :  
+	- [[Brett Sperry]]
+	- [[Louis Castle]]
 - **Personnalités** :
 - **Pays d’origine** :  
 - **Site officiel** : [Lien](#)  
@@ -18,16 +20,19 @@ En 1985, deux jeunes programmeurs de Las Vegas installent trois ordinateurs dans
 
 ```timeline-labeled
 [line-5, body-2]
-date:  
-title: 
-content:
+date: 1985
+title: Fondation de Brelous Software et de [[Westwood Studios]]
+content: les 2 fondateurs s'installent dans une partie du garage des parents de Castle, une surface d'environ 37 mètres carrés. Leur matériel se résume à un [[Mac]], un [[Apple II]] et un [[Apple IIe]]. La société s'appelle d'abord [[Brelous Software]], contraction de leurs deux prénoms, puis devient Westwood Associates au bout de deux mois environ. 
 ```
 
 ## Jeux Développés
-| Année | Titre    |
-| ----- | -------- |
-| XXXX  | Dune II  |
-|       | Command  |
+| Année | Titre             |
+| ----- | ----------------- |
+| XXXX  | Dune II           |
+|       | Command & Conquer |
+|       | Lands of Lore     |
+|       | Blade Runner      |
+|       |                   |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)
@@ -44,6 +49,9 @@ Lister les prix, distinctions ou records obtenus.
 
 ## Filiales et Partenaires
 Lister les studios affiliés ou les collaborations importantes.
+## Anecdotes
+- Selon [[Louis Castle]], le nom vient du quartier de Westwood à Los Angeles, dont l'ambiance mêlait divertissement et sérieux professionnel.
+
 
 | Description      | URL                                                                             |
 | ---------------- | ------------------------------------------------------------------------------- |
