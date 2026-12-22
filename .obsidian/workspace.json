@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Temple of Apshai Trilogy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Westwood Studios"
+              "title": "Temple of Apshai Trilogy"
             }
           }
         ],
@@ -70,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Westwoo",
+                "query": "Temple of Apshai",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -94,7 +94,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -225,8 +226,11 @@
   },
   "active": "698f2d4af9c39c4d",
   "lastOpenFiles": [
-    "Louis Castle.md",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Temple of Apshai Trilogy.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/The Temple of Apshai.md",
+    "Temple of Apshai.md",
+    "Louis Castle.md",
     "Brett Sperry.md",
     "Attachments/image-943.webp",
     "Tim Merlier.md",
@@ -252,10 +256,7 @@
     "Culture/Politique/Police Belge.md",
     "Culture/Boucle de rétention.md",
     "Stan Dewulf.md",
-    "Lotto-Intermarché.md",
     "Attachments/image-939.webp",
-    "Loisirs/Sport/Compétitions/Quatre Jours de Dunkerque.md",
-    "Loisirs/Sport/Sportifs/Vincent Kompany.md",
     "Attachments/image-938.webp",
     "Attachments/image-937.webp",
     "Attachments/image-936.webp",
