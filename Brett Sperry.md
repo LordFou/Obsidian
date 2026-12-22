@@ -8,7 +8,7 @@ type: personne
 Brève introduction sur la personnalité : rôle dans l’industrie du jeu vidéo, importance, impact.
 
 ## Informations Générales
-- **Date de naissance** :  
+- **Date de naissance** :  1964
 - **Nationalité** :  Américain
 - **Profession(s)** : 
 	- Fondateur de [[Westwood Studios]]

@@ -23,8 +23,21 @@ En 1985, deux jeunes programmeurs de Las Vegas installent trois ordinateurs dans
 date: 1985
 title: Fondation de Brelous Software et de [[Westwood Studios]]
 content: les 2 fondateurs s'installent dans une partie du garage des parents de Castle, une surface d'environ 37 mètres carrés. Leur matériel se résume à un [[Mac]], un [[Apple II]] et un [[Apple IIe]]. La société s'appelle d'abord [[Brelous Software]], contraction de leurs deux prénoms, puis devient Westwood Associates au bout de deux mois environ. 
+
+date: 1985 - 1992
+title: Travail de sous-traitance
+content: Les premières années sont consacrées à la sous-traitance. Ces contrats financent les premiers projets maison.
 ```
 
+
+## Portages Développés
+| Année | Titre                    | Plateforme |
+| ----- | ------------------------ | ---------- |
+| XXXX  | Temple of Apshai Trilogy | [[Mac]]    |
+|       |                          |            |
+|       |                          |            |
+|       |                          |            |
+|       |                          |            |
 ## Jeux Développés
 | Année | Titre             |
 | ----- | ----------------- |
