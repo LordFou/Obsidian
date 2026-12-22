@@ -41,7 +41,7 @@ type: personne
 | 2026  | [[Championnat de Belgique de Cyclisme sur piste\|Champ. National Piste]] - Poursuite Individuelle | ==1ière 🥇==   |                                                                         |
 | 2026  | [[Vélo de Cristal]]                                                                               | ==🟡1ière==    |                                                                         |
 |       |                                                                                                   |                |                                                                         |
-| 2025  | [[Trophée de la Flandrienne]]                                                                     | 1ière 🥇       |                                                                         |
+| 2025  | [[Trophée Flandrien - Frandrienne]]                                                                     | 1ière 🥇       |                                                                         |
 | 2025  | [[Vélo de Cristal]]                                                                               | 1ière 🥇       |                                                                         |
 | 2025  | [[Championnat de Belgique de Cyclisme sur piste\|Champ. National Piste]] - Omnium                 | 1ière 🥇       |                                                                         |
 | 2025  | [[Tour de l’Ardèche]] - 1e étape                                                                  | 1ière 🥇       |                                                                         |
@@ -50,7 +50,7 @@ type: personne
 | 2025  | [[Championnat de Belgique de Cyclisme\|Championnat National]] - CLM                               | 1ière 🥇       |                                                                         |
 | 2025  | [[Tour des Flandres]]                                                                             | 1ière 🥇       |                                                                         |
 |       |                                                                                                   |                |                                                                         |
-| 2024  | [[Trophée de la Flandrienne]]                                                                     | 1ière 🥇       |                                                                         |
+| 2024  | [[Trophée Flandrien - Frandrienne]]                                                                     | 1ière 🥇       |                                                                         |
 | 2024  | [[Vélo de Cristal]]                                                                               | 1ière 🥇       |                                                                         |
 | 2024  | [[Championnat d'Europe de Cyclisme sur piste\|Champ. Europe Piste]] - Points                      | 1ière 🥇       |                                                                         |
 | 2024  | [[Championnat d'Europe de Cyclisme sur piste\|Champ. Europe Piste]] - Elimination                 | 1ière 🥇       |                                                                         |
@@ -60,7 +60,7 @@ type: personne
 | 2023  | [[Championnat du Monde de Cyclisme sur piste\|Champ. Europe Piste]] - Points                      | 1ière 🥇       |                                                                         |
 | 2023  | [[Championnat du Monde de Cyclisme sur piste\|Champ. Europe Piste]] - Elimination                 | 1ière 🥇       |                                                                         |
 | 2023  | [[Championnat d'Europe de Cyclisme sur piste\|Champ. Europe Piste]] - Elimination                 | 1ière 🥇       |                                                                         |
-| 2023  | [[Trophée de la Flandrienne]]                                                                     | 1ière 🥇       |                                                                         |
+| 2023  | [[Trophée Flandrien - Frandrienne]]                                                                     | 1ière 🥇       |                                                                         |
 | 2023  | [[Vélo de Cristal]]                                                                               | 1ière 🥇       |                                                                         |
 | 2023  | [[Championnat du Monde de Cyclisme\|Champ. Monde]]                                                | 1ière 🥇       |                                                                         |
 | 2023  | [[Simac Ladies Tour]] - Classement final                                                          | 1ière 🥇       |                                                                         |
@@ -69,14 +69,14 @@ type: personne
 | 2022  | [[Championnat du Monde de Cyclisme sur piste\|Champ. Monde Piste]] - Elimination                  | 1ière 🥇       |                                                                         |
 | 2022  | [[Championnat d'Europe de Cyclisme sur piste\|Champ. Europe Piste]] - Points                      | 1ière 🥇       |                                                                         |
 | 2022  | [[Championnat d'Europe de Cyclisme sur piste\|Champ. Europe Piste]] - Elimination                 | 1ière 🥇       |                                                                         |
-| 2022  | [[Trophée de la Flandrienne]]                                                                     | 1ière 🥇       |                                                                         |
+| 2022  | [[Trophée Flandrien - Frandrienne]]                                                                     | 1ière 🥇       |                                                                         |
 | 2022  | [[Vélo de Cristal]]                                                                               | 1ière 🥇       |                                                                         |
 |       |                                                                                                   |                |                                                                         |
 | 2021  | [[Championnat du Monde de Cyclisme sur piste\|Champ. Monde Piste]] - Points                       | 1ière 🥇       |                                                                         |
-| 2021  | [[Trophée de la Flandrienne]]                                                                     | 1ière 🥇       |                                                                         |
+| 2021  | [[Trophée Flandrien - Frandrienne]]                                                                     | 1ière 🥇       |                                                                         |
 | 2021  | [[Vélo de Cristal]]                                                                               | 1ière 🥇       |                                                                         |
 |       |                                                                                                   |                |                                                                         |
-| 2020  | [[Trophée de la Flandrienne]]                                                                     | 1ière 🥇       |                                                                         |
+| 2020  | [[Trophée Flandrien - Frandrienne]]                                                                     | 1ière 🥇       |                                                                         |
 | 2020  | [[Vélo de Cristal]]                                                                               | 1ière 🥇       |                                                                         |
 |       |                                                                                                   |                |                                                                         |
 | 2019  | [[Tour de Valence]]                                                                               | 1ière 🥇       |                                                                         |

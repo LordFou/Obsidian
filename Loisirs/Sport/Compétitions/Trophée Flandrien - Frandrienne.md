@@ -8,7 +8,7 @@ type: event
 
 Trophée décernée à la meilleure cycliste belge de l'année
 
-# Hommes
+# Femmes
 
 | Année | Vainqueur         | Remarque |
 | ----- | ----------------- | -------- |
@@ -19,9 +19,9 @@ Trophée décernée à la meilleure cycliste belge de l'année
 | 2024  | [[Lotte Kopecky]] |          |
 | 2025  | [[Lotte Kopecky]] |          |
 |       |                   |          |
-# Femmes
+# Hommes
 
-| Année | Vainqueur | Nationalité | Remarque |
-| ----- | --------- | ----------- | -------- |
-| 2025  |           |             |          |
-|       |           |             |          |
+| Année | Vainqueur         | Remarque |
+| ----- | ----------------- | -------- |
+| 2026  | [[Wout Van Aert]] |          |
+|       |                   |          |

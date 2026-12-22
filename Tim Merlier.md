@@ -63,6 +63,8 @@ type: personne
 | 2026  | [[Eneco Tour]] - 1e étape                                  | ==🟡1ier== |                                                               |
 | 2026  | [[Eneco Tour]] - 5e étape                                  | ==🟡1ier== |                                                               |
 | 2026  | [[Vélo d'Or]] - Sprint                                     | ==🟡1ier== |                                                               |
+| 2026  | [[Trophée Flandrien - Frandrienne]]                        | 3e         |                                                               |
+|       |                                                            |            |                                                               |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

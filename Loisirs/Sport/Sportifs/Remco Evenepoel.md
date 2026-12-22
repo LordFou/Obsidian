@@ -106,6 +106,7 @@ type: personne
 | 2026  | [[Chrono des Nations]]                                                           | ==🟡1ier==  | CLM                                                                                                                   |
 | 2026  | [[Vélo de Cristal]]                                                              | 1ier        |                                                                                                                       |
 | 2026  | [[Sportif-Sportive Belge de l'année]]                                            | 1ier        |                                                                                                                       |
+| 2026  | [[Trophée Flandrien - Frandrienne]]                                              | 2e          |                                                                                                                       |
 ## Historique
 ```timeline-labeled
 [line-5, body-2]
