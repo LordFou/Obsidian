@@ -6,7 +6,7 @@ type: team
 
 Entraineurs :
 - [[Marc Wilmots]] (BEL)
-- Roberto Martinez (POR)
+- [[Roberto Martinez]] (POR)
 - Domenico Tedesco (ALL)
 - Rudi Garcia (FRA)
 - Mark Van Bommel (NDL)

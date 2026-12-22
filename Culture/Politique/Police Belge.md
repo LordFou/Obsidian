@@ -1,3 +1,3 @@
 - Décembre 2026
 	- Ministre Bernard Quintin
-		- Projet pilote de 18 mois sur l'utilisation d'armes à léthalité réduite (Formations obligatoires)
+		- Projet pilote de 18 mois sur l'utilisation d'armes à léthalité réduite - Formations obligatoires - 
