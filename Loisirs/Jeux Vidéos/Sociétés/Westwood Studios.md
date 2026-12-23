@@ -56,6 +56,8 @@ content: En 1992, [[Virgin Games]] rachète [[Westwood Associates]], qui prend l
 |       | Blade Runner                                        |     |
 | 1993  | The Hand of Fate                                    |     |
 | 1994  | Malcolm's Revenge                                   |     |
+| 1994  | The Lion King                                       |     |
+|       | Young Merlin                                        |     |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)
