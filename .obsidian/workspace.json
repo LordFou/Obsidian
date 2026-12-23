@@ -11,17 +11,17 @@
             "id": "0e006334f5410ddd",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
-                "viewState": {
-                  "x": 302,
-                  "y": -643,
-                  "zoom": 0
-                }
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Path of Exile 2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie Société"
+              "icon": "lucide-file",
+              "title": "Path of Exile 2"
             }
           },
           {
@@ -92,7 +92,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Los Angeles",
+                "query": "Path",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -248,9 +248,15 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
+    "Loisirs/Sport/Sportifs/Gerben Kuypers.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Path of Exile 2.md",
+    "Joris Nieuwenhuis.md",
+    "Lucinda Brand.md",
+    "Loisirs/Sport/Sportifs/Sara Casasola.md",
+    "Red Lions.md",
+    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Electronic Arts.md",
     "Electronic Arts Los Angeles.md",
-    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Dune II - Battle for Arrakis.md",
     "Généalogie des Jeux Vidéos.canvas",
@@ -275,15 +281,9 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/MONOMOON.md",
     "[[Media.md",
     "Media DB/images/game_MONOMOON (2026).jpg",
-    "Louis Castle.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder II - The Legend of Darkmoon.md",
     "Attachments/image-948.webp",
     "Attachments/image-947.webp",
     "Attachments/image-946.webp",
-    "Virgin Games.md",
-    "Westwood Associates.md",
-    "Franchise Eye of The Beholder.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder.md",
     "Attachments/image-945.webp",
     "Attachments/image-944.webp",
     "Attachments/image-943.webp",

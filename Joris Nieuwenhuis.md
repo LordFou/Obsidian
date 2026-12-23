@@ -13,11 +13,12 @@ type: personne
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
-| Année | Compétition                                      | Résultat | Remarque |
-| ----- | ------------------------------------------------ | -------- | -------- |
-| 2025  | [[Cross de Merkplas]]                            | 1ier     |          |
-| 2026  | Trophée X2O - Classement Final                   | 1ier     |          |
-| 2026  | Trophée X2O - 4e manche - Plage Cross (Hofstade) | 2e       |          |
+| Année | Compétition                                      | Résultat   | Remarque |
+| ----- | ------------------------------------------------ | ---------- | -------- |
+| 2025  | [[Cross de Merkplas]]                            | 1ier       |          |
+| 2026  | Trophée X2O - Classement Final                   | 1ier       |          |
+| 2026  | Trophée X2O - 4e manche - Plage Cross (Hofstade) | 2e         |          |
+| 2026  | Trophée X2O - 5e manche - Loenhout               | ==🟡1ier== |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

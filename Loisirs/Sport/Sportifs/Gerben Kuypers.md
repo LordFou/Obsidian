@@ -18,6 +18,7 @@ type: personne
 | ----- | ------------------------------------------------ | -------- | -------- |
 | 2026  | HG Cross - Lokeren                               | 1ier     |          |
 | 2026  | Trophée X2O - 4e manche - Plage Cross (Hofstade) | 1ier     |          |
+| 2026  | Trophée X2O - 5e manche - Loenhout               | 3e       |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.
