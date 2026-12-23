@@ -35,7 +35,7 @@ tags: mediaDB/game
 - **Plateformes** : [[PC]]
 - **Franchise** : 
 - **Genre** : [[Réflexion]], [[Automatisation]], [[Cosy]]
-- **Résumé** :  
+- **Résumé** :  Il part d'une idée lumineuse : commencer avec quatre blocs élémentaires (feu, terre, eau, air) et les combiner dans des machines pour former des tas et des tas d'autres éléments. S'ensuivent surprise et réflexion, à se demander ce qui se passe si un bloc étoile filante tombe sur un bloc de terre, ou ce que donne la rencontre du bois et du feu.
 
 ## Détails Techniques
 - **Moteur de jeu** : 
