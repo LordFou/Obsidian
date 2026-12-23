@@ -25,26 +25,32 @@ played: false
 personalRating: 0
 tags: mediaDB/game
 ---
-![image|0](https://steamcdn-a.akamaihd.net/steam/apps/2694490/library_600x900_2x.jpg)
+![[image-952.webp|460x215]]
 # Path of Exile 2
 
 ## Informations Générales
 
 - **Année de sortie** :  2026
 - **Développeur** : 
-	- Studio : Grinding Gear Games
+	- Studio : [[Grinding Gear Games]]
 	- Personnalités : 
-- **Éditeur** : Grinding Gear Games
-- **Plateformes** : 
-- **Franchise** : 
-- **Genre** : Action,Adventure,Massively Multiplayer,RPG,Free To Play
+- **Éditeur** : [[Grinding Gear Games]]
+- **Plateformes** : [[PC]]
+- **Franchise** : [[Franchise Path Of Exile]]
+- **Genre** : [[Hack & Slash]]
 - **Résumé** :  
 
 ## Détails Techniques
 - **Moteur de jeu** : 
 - **Graphismes** : (2D, 3D, Pixel Art, etc.)
 - **Audio** : (Type de musique, Bande-son notable)
-- **Réception critique** : (Notes, Awards, Réactions de la presse)
+- **Réception critique** : 
+	- Izual
+		- C'est le meilleur hack'n'slash depuis [[Diablo II]]
+			- Profondeur
+			- End Game
+			- Possibilités de builds
+			- Formidable aventure tout simplement
 	- Steam Rating : 0
 - **Gameplay** :
 - **Durée estimée** : 
