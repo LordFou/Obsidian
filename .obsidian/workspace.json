@@ -28,17 +28,17 @@
             "id": "755fdfc5f8d462a6",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie des Jeux Vidéos.canvas",
-                "viewState": {
-                  "x": -956.581632653061,
-                  "y": -1149.5029930298826,
-                  "zoom": 1
-                }
+                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie des Jeux Vidéos"
+              "icon": "lucide-file",
+              "title": "Westwood Studios"
             }
           },
           {
@@ -92,7 +92,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "canvas",
+                "query": "Los Angeles",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -248,7 +248,12 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
+    "Electronic Arts.md",
+    "Electronic Arts Los Angeles.md",
+    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Dune II - Battle for Arrakis.md",
+    "Généalogie des Jeux Vidéos.canvas",
     "Loisirs/Jeux Vidéos/BAFTA Games Awards.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Command & Conquer - Renegade.md",
     "Franchise Command & Conquer.md",
@@ -257,11 +262,9 @@
     "Attachments/image-951.webp",
     "Command & Conquer - Renegade.md",
     "Command & Conquer.md",
-    "Généalogie des Jeux Vidéos.canvas",
     "Culture/Histoire/Films à (re)voir.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Command & Conquer - Red Alert.md",
     "Frank Klepacki.md",
-    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Historique Jeux Vidéo.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Underkeep.md",
     "Rake in Grass.md",
@@ -272,7 +275,6 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/MONOMOON.md",
     "[[Media.md",
     "Media DB/images/game_MONOMOON (2026).jpg",
-    "Dune II - Battle for Arrakis.md",
     "Louis Castle.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder II - The Legend of Darkmoon.md",
     "Attachments/image-948.webp",
@@ -283,8 +285,6 @@
     "Franchise Eye of The Beholder.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder.md",
     "Attachments/image-945.webp",
-    "SSI.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Cairn.md",
     "Attachments/image-944.webp",
     "Attachments/image-943.webp",
     "Culture/Médecine",

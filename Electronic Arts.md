@@ -7,6 +7,8 @@ type: societe
 ## Présentation
 Brève présentation de l’entreprise : origine, histoire, fondateurs, secteur d’activité.
 
+**Succursales**
+- [[Electronic Arts Los Angeles]]
 ## Informations Générales
 - **Nom complet** :  
 - **Date de création** :  

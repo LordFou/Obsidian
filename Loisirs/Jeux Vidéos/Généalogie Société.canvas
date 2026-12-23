@@ -6,15 +6,22 @@
 		{"id":"7b58a9e98a240182","type":"text","text":"[[Enix]]","x":-450,"y":-752,"width":250,"height":60},
 		{"id":"d87aef51b92182ce","type":"text","text":"[[Square Enix]]","x":-575,"y":-640,"width":250,"height":60},
 		{"id":"b0416f20ecf57f81","type":"text","text":"[[Square Soft]]","x":-720,"y":-752,"width":250,"height":60},
-		{"id":"d711c1af58730b40","x":116,"y":-962,"width":250,"height":60,"type":"text","text":"[[Westwood Associates]]"},
-		{"id":"1717b12ec8bf3cae","x":400,"y":-962,"width":250,"height":60,"type":"text","text":"[[Virgin Games]]"},
-		{"id":"c2baf56ba67d229c","x":256,"y":-827,"width":250,"height":60,"type":"text","text":"[[Westwood Studios]]"}
+		{"id":"d711c1af58730b40","type":"text","text":"[[Westwood Associates]] (1985)","x":80,"y":-1100,"width":286,"height":60},
+		{"id":"1717b12ec8bf3cae","type":"text","text":"[[Virgin Games]]","x":340,"y":-1000,"width":250,"height":60},
+		{"id":"c2baf56ba67d229c","type":"text","text":"[[Westwood Studios]] (1992)","x":98,"y":-857,"width":250,"height":60},
+		{"id":"5c5d6bfe8c52562e","type":"text","text":"[[Electronic Arts]]","x":560,"y":-857,"width":250,"height":60},
+		{"id":"c17fc6d49039621a","type":"text","text":"Petroglyph Games (2003)","x":-79,"y":-620,"width":250,"height":60},
+		{"id":"10410bc38d33166d","type":"text","text":"Jet Set Games (2015)","x":310,"y":-620,"width":250,"height":60},
+		{"id":"451a0ee9e2491331","type":"text","text":"[[Electronic Arts Los Angeles]] (2003)","x":62,"y":-747,"width":322,"height":50}
 	],
 	"edges":[
 		{"id":"b3b3efb762cf8ee0","fromNode":"1aae0d01db997a93","fromSide":"bottom","toNode":"43521cd9b3243c4e","toSide":"top"},
 		{"id":"44abd9a32debb64c","fromNode":"719351552dcabfac","fromSide":"bottom","toNode":"43521cd9b3243c4e","toSide":"top"},
 		{"id":"21fb13682c86e1f5","fromNode":"7b58a9e98a240182","fromSide":"bottom","toNode":"d87aef51b92182ce","toSide":"top"},
 		{"id":"d652418b6ec90f70","fromNode":"b0416f20ecf57f81","fromSide":"bottom","toNode":"d87aef51b92182ce","toSide":"top"},
-		{"id":"57b7225c62d700cd","fromNode":"d711c1af58730b40","fromSide":"bottom","toNode":"c2baf56ba67d229c","toSide":"top"}
+		{"id":"57b7225c62d700cd","fromNode":"d711c1af58730b40","fromSide":"bottom","toNode":"c2baf56ba67d229c","toSide":"top"},
+		{"id":"3df2668805bb1d0b","fromNode":"1717b12ec8bf3cae","fromSide":"bottom","toNode":"c2baf56ba67d229c","toSide":"top","label":"Rachat"},
+		{"id":"456d7cdd435002fc","fromNode":"5c5d6bfe8c52562e","fromSide":"left","toNode":"c2baf56ba67d229c","toSide":"right","label":"Rachat (1998)"},
+		{"id":"323834d79b1b0c0a","fromNode":"c2baf56ba67d229c","fromSide":"bottom","toNode":"451a0ee9e2491331","toSide":"top"}
 	]
 }
