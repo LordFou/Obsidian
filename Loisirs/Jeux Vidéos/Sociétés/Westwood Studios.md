@@ -37,7 +37,7 @@ content: Les premières années sont consacrées à la sous-traitance pour Epyx,
 | 1988  | [[Mars Saga]]                                  |            |
 |       | [[BattleTech - The Crescent Hawk's Inception]] |            |
 |       | [[BattleTech - The Crescent Hawk's Revenge]]   |            |
-|       |                                                |            |
+| 1991  | [[Eye of the Beholder]]                        |            |
 ## Jeux Développés
 | Année | Titre             |
 | ----- | ----------------- |

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Cairn.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Cairn"
+              "title": "Eye of the Beholder"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Game Baker",
+                "query": "SSI",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -204,6 +204,10 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
+    "SSI.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Cairn.md",
     "The Game Bakers.md",
     "Dylan Teuns.md",
     "Loisirs/Sport/Sportifs/Magnus Cort Nielsen.md",
@@ -218,7 +222,6 @@
     "Templates/Fiche Jeu non prérempli.md",
     "Templates/Fiche Jeu.md",
     "Templates/Fiche Jeux - Encodage rapide.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Mars Saga.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Temple of Apshai Trilogy.md",
     "Franchise Temple of Apshai.md",
@@ -229,9 +232,6 @@
     "Brett Sperry.md",
     "Attachments/image-943.webp",
     "Tim Merlier.md",
-    "Loisirs/Sport/Sportifs/Remco Evenepoel.md",
-    "Loisirs/Sport/Sportifs/Wout Van Aert.md",
-    "Loisirs/Sport/Compétitions/Trophée Flandrien - Frandrienne.md",
     "Attachments/image-942.webp",
     "Attachments/image-941.webp",
     "Attachments/image-940.webp",
