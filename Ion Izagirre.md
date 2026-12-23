@@ -10,7 +10,7 @@ type: personne
 - **Sport / Discipline** :  [[Cyclisme]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  [[Cofidis]]
-- **Période d’activité** :  ? - 2026 (37 ans)
+- **Période d’activité** :  2011 - 2026 (37 ans)
 
 # Palmarès et Distinctions
 | Année | Compétition             | Résultat | Remarque                                              |

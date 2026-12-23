@@ -10,7 +10,7 @@ type: personne
 - **Sport / Discipline** :  [[Cyclisme]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  
-- **Période d’activité** :  
+- **Période d’activité** :  2011 -> 2026
 - **Nbr Victoires** : 53
 
 # Palmarès et Distinctions

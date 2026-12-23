@@ -39,6 +39,8 @@ type: game
 		- Assez difficile mais en réalité, ça nous rend petit face à la montagne. Un peu le même sentiment que dans la réalité. Et malgré cette difficulté, on veut aller planter son drapeau en haut et vaincre le mont Kami
 	- 200K vente sur les 4 premiers jours du lancement
 	- Budget investi remboursé en moins d'un mois.
+	- Origami
+		- Bonne surprise de l'année 2026
 - **Gameplay** :
 	- On peut vraiment expérimenter l'escalade de la montagne par n'importe quelle voie, vous êtes absolument libre, tout dépend de l'énergie de votre personnage et de vos mouvements.
 	- C'est une vraie simulation, le centre du gameplay est l'escalade.

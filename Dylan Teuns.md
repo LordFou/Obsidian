@@ -14,7 +14,7 @@ type: personne
 	- [[Bahreïn]]
 	- [[Israël Premier Tech]]
 	- [[Cofidis]]
-- **Période d’activité** :   2014 - 2026 (Novembre)
+- **Période d’activité** :   2015 - 2026 (Novembre)
 - Nbr victoires : 14
 
 # Palmarès et Distinctions

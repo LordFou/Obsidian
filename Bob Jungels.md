@@ -5,12 +5,12 @@ type: personne
 # Bob Jungels
 
 # Informations Générales
-- **Date de naissance** :  
+- **Date de naissance** :  1992
 - **Nationalité** :  [[Luxembourgeois]]
 - **Sport / Discipline** :  [[Cyclisme]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  
-- **Période d’activité** :  
+- **Période d’activité** :  2013 -> 2026
 
 # Palmarès et Distinctions
 | Année | Compétition                    | Résultat | Remarque |
