@@ -45,13 +45,21 @@
             "id": "1a806bdb535ec0a3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Culture/Histoire/Films à (re)voir.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "Nouvel onglet"
+              "title": "Films à (re)voir"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -85,7 +93,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "canvas",
+                "query": "Film",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -239,12 +247,12 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "0e006334f5410ddd",
+  "active": "1a806bdb535ec0a3",
   "lastOpenFiles": [
+    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Command & Conquer - Red Alert.md",
     "Franchise Command & Conquer.md",
     "Command & Conquer.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Frank Klepacki.md",
     "Généalogie des Jeux Vidéos.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",

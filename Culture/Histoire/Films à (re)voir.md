@@ -1,7 +1,10 @@
 # Revoir
 - [[Heat]]
 - Un monde parfait
-- 
+- Grand Torino
+- Million Dollar Baby
+- Mystic River
+- Unforgiven
 
 # Voir
 - Compostelle => https://www.youtube.com/watch?v=jPz6C3ezSX4
