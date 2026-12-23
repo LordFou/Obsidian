@@ -24,11 +24,13 @@ content:
 ```
 
 ## Jeux Développés
-| Année | Titre          |
-| ----- | -------------- |
-| 2012  | [[Botanicula]] |
-| 2021  | [[Samorost 1]] |
-| 2026  | [[Phonopolis]] |
+| Année | Titre           |
+| ----- | --------------- |
+| 2012  | [[Botanicula]]  |
+| 2021  | [[Samorost 1]]  |
+| 2026  | [[Phonopolis]]  |
+|       | [[Machinarium]] |
+|       | [[Pilgrims]]    |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)

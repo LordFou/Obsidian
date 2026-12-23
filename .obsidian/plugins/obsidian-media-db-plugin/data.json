@@ -12,7 +12,7 @@
   "openNoteInNewTab": true,
   "useDefaultFrontMatter": true,
   "enableTemplaterIntegration": false,
-  "imageDownload": true,
+  "imageDownload": false,
   "imageFolder": "Media DB/images",
   "BoardgameGeekAPI_disabledMediaTypes": [],
   "ComicVineAPI_disabledMediaTypes": [],

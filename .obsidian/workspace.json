@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Phonopolis.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Westwood Studios"
+              "title": "Phonopolis"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "canvas",
+                "query": "Underkeep",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -212,10 +212,16 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "0e006334f5410ddd",
+  "active": "245850f62a8cdb3b",
   "lastOpenFiles": [
-    "Dune II - Battle for Arrakis.md",
+    "Amanita Design.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Phonopolis.md",
+    "Attachments/image-949.webp",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/MONOMOON.md",
+    "[[Media.md",
+    "Media DB/images/game_MONOMOON (2026).jpg",
+    "Dune II - Battle for Arrakis.md",
     "Louis Castle.md",
     "Généalogie des Jeux Vidéos.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder II - The Legend of Darkmoon.md",
@@ -240,17 +246,10 @@
     "Bauke Mollema.md",
     "Culture/Histoire/Films à (re)voir.md",
     "Loisirs/Sport/Compétitions/Championnat d'Europe de Handball.md",
-    "Templates/Fiche Jeu non prérempli.md",
-    "Templates/Fiche Jeu.md",
-    "Templates/Fiche Jeux - Encodage rapide.md",
-    "Mars Saga.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Temple of Apshai Trilogy.md",
     "Attachments/image-944.webp",
     "Attachments/image-943.webp",
     "Attachments/image-942.webp",
     "Attachments/image-941.webp",
-    "Attachments/image-940.webp",
-    "Attachments/image-939.webp",
     "Culture/Médecine",
     "Historique Ordinateurs.canvas",
     "Media DB/images",
