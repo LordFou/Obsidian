@@ -42,19 +42,27 @@ content: Virgin Interactive traverse des difficultés financières à la fin des
 
 date: Janvier 2003
 title: Fin du Studio
+content: En janvier 2003, [[Electronic Arts]] annonce la fermeture de [[Westwood Studios]] et d'EA Pacific et leur fusion dans EA Los Angeles. Le studio emploie alors une centaine de personnes, dont la plupart sont licenciées dès la fin du mois. Les projets en cours, comme [[Command & Conquer: Renegade 2]] et [[Command & Conquer: Continuum]], sont annulés. [[Westwood Studios]] ferme définitivement le 31 mars 2003.
+
+date: Avril 2003
+title: Transfert de compétences
 content: 
+- [[Petroglyph Games]] à Las Vegas
+- [[Jet Set Games]] avec [[Brett Sperry]], [[Adam Isgreen]], [[Rade Stojsavljevic]]
+  
+date: 2015
+title: Récompenses
+content: [[Brett Sperry]] et [[Louis Castle]] reçoivent au nom de [[Westwood Studios]], le prix Industry Icon lors des [[BAFTA Games Awards|Game Awards]].
 ```
 
-
-
 ## Portages Développés
-| Année | Titre                                               | Plateforme |
-| ----- | --------------------------------------------------- | ---------- |
-| 1985  | [[Temple of Apshai Trilogy]]                        | [[Mac]]    |
-| 1988  | [[Mars Saga]]                                       |            |
-|       | [[BattleTech - The Crescent Hawk's Inception]]      |            |
-|       | [[BattleTech - The Crescent Hawk's Revenge]]        |            |
-|       |                                                     |            |
+| Année | Titre                                          | Plateforme |
+| ----- | ---------------------------------------------- | ---------- |
+| 1985  | [[Temple of Apshai Trilogy]]                   | [[Mac]]    |
+| 1988  | [[Mars Saga]]                                  |            |
+|       | [[BattleTech - The Crescent Hawk's Inception]] |            |
+|       | [[BattleTech - The Crescent Hawk's Revenge]]   |            |
+|       |                                                |            |
 ## Jeux Développés
 | Année | Titre                                               |     |
 | ----- | --------------------------------------------------- | --- |
@@ -77,6 +85,8 @@ content:
 | 2001  | [[Emperor - Battle for Dune]]                       |     |
 | 2002  | [[Command & Conquer - Renegade]]                    |     |
 | 2002  | [[Earth & Beyond]]                                  |     |
+| -     | [[Command & Conquer: Renegade 2]]                   |     |
+| -     | [[Command & Conquer: Continuum]]                    |     |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)

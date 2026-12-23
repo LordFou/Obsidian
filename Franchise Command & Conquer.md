@@ -30,6 +30,8 @@ content:
 | [[Command & Conquer - Tiberian Sun]] | 1999  |             |          |
 | [[Command & Conquer - Red Alert 2]]  | 2000  |             |          |
 | [[Command & Conquer - Renegade]]     | 2001  |             |          |
+| [[Command & Conquer: Renegade 2]]    | -     |             |          |
+| [[Command & Conquer: Continuum]]     | -     |             |          |
 
 
 ## Mécaniques et innovations

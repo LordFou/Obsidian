@@ -11,17 +11,17 @@
             "id": "0e006334f5410ddd",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
+                "viewState": {
+                  "x": 302,
+                  "y": -643,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Westwood Studios"
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie Société"
             }
           },
           {
@@ -92,7 +92,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Earth",
+                "query": "canvas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -248,11 +248,12 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Earth & Beyond.md",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
-    "Earth & Beyond.md",
+    "Loisirs/Jeux Vidéos/BAFTA Games Awards.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Command & Conquer - Renegade.md",
     "Franchise Command & Conquer.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Earth & Beyond.md",
+    "Earth & Beyond.md",
     "Attachments/image-951.webp",
     "Command & Conquer - Renegade.md",
     "Command & Conquer.md",
@@ -284,7 +285,6 @@
     "Attachments/image-945.webp",
     "SSI.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Cairn.md",
-    "The Game Bakers.md",
     "Attachments/image-944.webp",
     "Attachments/image-943.webp",
     "Culture/Médecine",
