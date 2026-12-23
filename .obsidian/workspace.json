@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Command & Conquer.md",
+                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,28 +21,37 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Command & Conquer"
+              "title": "Westwood Studios"
             }
           },
           {
             "id": "755fdfc5f8d462a6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Command & Conquer.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Généalogie des Jeux Vidéos.canvas",
+                "viewState": {
+                  "x": -956.581632653061,
+                  "y": -1149.5029930298826,
+                  "zoom": 1
+                }
               },
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie des Jeux Vidéos"
+            }
+          },
+          {
+            "id": "1a806bdb535ec0a3",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Command & Conquer"
+              "title": "Nouvel onglet"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -230,13 +239,16 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "755fdfc5f8d462a6",
+  "active": "0e006334f5410ddd",
   "lastOpenFiles": [
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Command & Conquer - Red Alert.md",
+    "Franchise Command & Conquer.md",
+    "Command & Conquer.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Frank Klepacki.md",
     "Généalogie des Jeux Vidéos.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Historique Jeux Vidéo.canvas",
-    "Command & Conquer.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Underkeep.md",
     "Rake in Grass.md",
     "Attachments/image-950.webp",
@@ -265,8 +277,6 @@
     "Bob Jungels.md",
     "Nairo Quintana.md",
     "Ion Izagirre.md",
-    "Loisirs/Sport/Sportifs/Ben Swift.md",
-    "Damiano Caruso.md",
     "Attachments/image-944.webp",
     "Attachments/image-943.webp",
     "Attachments/image-942.webp",

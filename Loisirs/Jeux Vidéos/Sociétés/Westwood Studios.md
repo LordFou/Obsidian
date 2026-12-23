@@ -32,6 +32,9 @@ date: 1992
 title: Rachat par [[Virgin Games]]
 content: En 1992, [[Virgin Games]] rachète [[Westwood Associates]], qui prend le nom de [[Westwood Studios]]. D'après le site communautaire CNCNZ, [[Sierra]] aurait proposé davantage, mais les fondateurs ont préféré Virgin pour son réseau de distribution.
 
+date: 1993 - 2003
+title: Age d'or
+content: 
 ```
 
 
@@ -57,6 +60,7 @@ content: En 1992, [[Virgin Games]] rachète [[Westwood Associates]], qui prend l
 | 1994  | Malcolm's Revenge                                   |     |
 | 1994  | The Lion King                                       |     |
 | 1995  | [[Command & Conquer]]                               |     |
+| 1996  | [[Command & Conquer - Red Alert]]                   |     |
 |       | Young Merlin                                        |     |
 
 ## Moteur(s) Utilisé(s)
