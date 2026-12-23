@@ -19,7 +19,7 @@ played: false
 personalRating: 0
 tags: mediaDB/game
 ---
-
+![[image-945.webp|281]]
 # Eye of the Beholder
 
 ## Informations Générales
@@ -31,7 +31,9 @@ tags: mediaDB/game
 - **Éditeur** : [[SSI]]
 - **Plateformes** : 
 - **Franchise** : 
-- **Genre** : Fantasy
+	- [[Franchise Eye of The Beholder]]
+	- Licence [[Donjons & Dragons]]
+- **Genre** : [[Dungeon Crawler]]
 - **Résumé** :  
 
 ## Détails Techniques
@@ -56,6 +58,8 @@ tags: mediaDB/game
 - 
 ## Liens et Ressources
 
-| Description | URL       |
-| ----------- | --------- |
-| Source      | https://www.imdb.com/title/tt1209320/ |
+| Description | URL                                                                               |
+| ----------- | --------------------------------------------------------------------------------- |
+| Source      | https://www.imdb.com/title/tt1209320/                                             |
+| Trailer     | https://www.imdb.com/fr/video/vi1370930201/?playlistId=tt1209320&ref_=tt_ov_ov_vi |
+|             |                                                                                   |

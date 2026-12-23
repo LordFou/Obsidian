@@ -21,31 +21,38 @@ En 1985, deux jeunes programmeurs de Las Vegas installent trois ordinateurs dans
 ```timeline-labeled
 [line-5, body-2]
 date: 1985
-title: Fondation de Brelous Software et de [[Westwood Studios]]
+title: Fondation de Brelous Software et de [[Westwood Associates]]
 content: les 2 fondateurs s'installent dans une partie du garage des parents de Castle, une surface d'environ 37 mètres carrés. Leur matériel se résume à un [[Mac]], un [[Apple II]] et un [[Apple IIe]]. La société s'appelle d'abord [[Brelous Software]], contraction de leurs deux prénoms, puis devient Westwood Associates au bout de deux mois environ. 
 
 date: 1985 - 1992
 title: Travail de sous-traitance
 content: Les premières années sont consacrées à la sous-traitance pour Epyx, SSI, Infocom, [[Disney]]. Ces contrats financent les premiers projets maison.
+
+date: 1992
+title: Rachat par [[Virgin Games]]
+content: En 1992, [[Virgin Games]] rachète [[Westwood Associates]], qui prend le nom de [[Westwood Studios]]. D'après le site communautaire CNCNZ, [[Sierra]] aurait proposé davantage, mais les fondateurs ont préféré Virgin pour son réseau de distribution.
+
 ```
 
 
+
 ## Portages Développés
-| Année | Titre                                          | Plateforme |
-| ----- | ---------------------------------------------- | ---------- |
-| 1985  | [[Temple of Apshai Trilogy]]                   | [[Mac]]    |
-| 1988  | [[Mars Saga]]                                  |            |
-|       | [[BattleTech - The Crescent Hawk's Inception]] |            |
-|       | [[BattleTech - The Crescent Hawk's Revenge]]   |            |
-| 1991  | [[Eye of the Beholder]]                        |            |
+| Année | Titre                                               | Plateforme |
+| ----- | --------------------------------------------------- | ---------- |
+| 1985  | [[Temple of Apshai Trilogy]]                        | [[Mac]]    |
+| 1988  | [[Mars Saga]]                                       |            |
+|       | [[BattleTech - The Crescent Hawk's Inception]]      |            |
+|       | [[BattleTech - The Crescent Hawk's Revenge]]        |            |
+|       |                                                     |            |
 ## Jeux Développés
-| Année | Titre             |
-| ----- | ----------------- |
-| XXXX  | Dune II           |
-|       | Command & Conquer |
-|       | Lands of Lore     |
-|       | Blade Runner      |
-|       |                   |
+| Année | Titre                                               |     |
+| ----- | --------------------------------------------------- | --- |
+| XXXX  | Dune II - Battle for Arrakis                        |     |
+|       | Command & Conquer                                   |     |
+|       | Lands of Lore                                       |     |
+|       | Blade Runner                                        |     |
+| 1991  | [[Eye of the Beholder]]                             |     |
+| 1991  | [[Eye of the Beholder II - The Legend of Darkmoon]] |     |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)
