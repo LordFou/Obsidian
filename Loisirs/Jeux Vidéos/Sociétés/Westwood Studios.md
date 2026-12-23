@@ -34,7 +34,11 @@ content: En 1992, [[Virgin Games]] rachète [[Westwood Associates]], qui prend l
 
 date: 1993 - 2003
 title: Age d'or
-content: 
+content: le Las Vegas Sun décrit une entreprise de plus de 100 salariés installée au Las Vegas Technology Center. Plutôt que de se lancer dans l'accélération 3D via les moteurs existants, ils créent leur propre moteur
+
+date: 1998
+title: [[Electronic Arts]] rachète [[Westwood Studios]]
+content: Virgin Interactive traverse des difficultés financières à la fin des années 1990. Le 17 août 1998, [[Electronic Arts]] rachète [[Westwood Studios]] et les activités nord-américaines de Virgin pour 122,5 millions de dollars. Le lot comprend aussi [[Burst Studios]], une équipe basée à Irvine en Californie, rebaptisée [[Westwood Pacific]]. Westwood pèse alors entre 5 et 6 % du marché du jeu PC. Dans les années qui suivent, plusieurs anciens de la maison quittent l'entreprise.
 ```
 
 
@@ -55,13 +59,20 @@ content:
 | 1992  | [[Dune II - Battle for Arrakis]]                    |     |
 | 1992  | [[The Legend of Kyrandia]]                          |     |
 | 1993  | [[Lands of Lore - The Throne of Chaos]]             |     |
-|       | Blade Runner                                        |     |
-| 1993  | The Hand of Fate                                    |     |
-| 1994  | Malcolm's Revenge                                   |     |
-| 1994  | The Lion King                                       |     |
+| 1993  | [[The Hand of Fate]]                                |     |
+| 1994  | [[Malcolm's Revenge]]                               |     |
+| 1994  | [[The Lion King]]                                   |     |
+|       | [[Young Merlin]]                                    |     |
 | 1995  | [[Command & Conquer]]                               |     |
 | 1996  | [[Command & Conquer - Red Alert]]                   |     |
-|       | Young Merlin                                        |     |
+| 1997  | [[Blade Runner]]                                    |     |
+| 1999  | Lands of Lore III                                   |     |
+| 1999  | Command & Conquer - Tiberian Sun                    |     |
+| 2000  | Command & Conquer - Red Alert 2                     |     |
+|       | Nox                                                 |     |
+| 2001  | Emperor - Battle for Dune                           |     |
+|       | Command & Conquer - Renegade                        |     |
+|       | Earth & Beyond                                      |     |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)
