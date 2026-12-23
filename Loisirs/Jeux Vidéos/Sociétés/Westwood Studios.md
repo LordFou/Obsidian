@@ -39,6 +39,10 @@ content: le Las Vegas Sun décrit une entreprise de plus de 100 salariés instal
 date: 1998
 title: [[Electronic Arts]] rachète [[Westwood Studios]]
 content: Virgin Interactive traverse des difficultés financières à la fin des années 1990. Le 17 août 1998, [[Electronic Arts]] rachète [[Westwood Studios]] et les activités nord-américaines de Virgin pour 122,5 millions de dollars. Le lot comprend aussi [[Burst Studios]], une équipe basée à Irvine en Californie, rebaptisée [[Westwood Pacific]]. Westwood pèse alors entre 5 et 6 % du marché du jeu PC. Dans les années qui suivent, plusieurs anciens de la maison quittent l'entreprise.
+
+date: Janvier 2003
+title: Fin du Studio
+content: 
 ```
 
 
@@ -66,13 +70,13 @@ content: Virgin Interactive traverse des difficultés financières à la fin des
 | 1995  | [[Command & Conquer]]                               |     |
 | 1996  | [[Command & Conquer - Red Alert]]                   |     |
 | 1997  | [[Blade Runner]]                                    |     |
-| 1999  | Lands of Lore III                                   |     |
-| 1999  | Command & Conquer - Tiberian Sun                    |     |
-| 2000  | Command & Conquer - Red Alert 2                     |     |
-|       | Nox                                                 |     |
-| 2001  | Emperor - Battle for Dune                           |     |
-|       | Command & Conquer - Renegade                        |     |
-|       | Earth & Beyond                                      |     |
+| 1999  | [[Lands of Lore III]]                               |     |
+| 1999  | [[Command & Conquer - Tiberian Sun]]                |     |
+| 2000  | [[Command & Conquer - Red Alert 2]]                 |     |
+|       | [[Nox]]                                             |     |
+| 2001  | [[Emperor - Battle for Dune]]                       |     |
+| 2002  | [[Command & Conquer - Renegade]]                    |     |
+| 2002  | [[Earth & Beyond]]                                  |     |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)

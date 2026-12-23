@@ -23,10 +23,13 @@ title:
 content:
 ```
 ## Jeux principaux
-| Titre                             | Année | Plateformes | Remarque |
-| --------------------------------- | ----- | ----------- | -------- |
-| [[Command & Conquer]]             | 1995  |             |          |
-| [[Command & Conquer - Red Alert]] | 1996  |             |          |
+| Titre                                | Année | Plateformes | Remarque |
+| ------------------------------------ | ----- | ----------- | -------- |
+| [[Command & Conquer]]                | 1995  |             |          |
+| [[Command & Conquer - Red Alert]]    | 1996  |             |          |
+| [[Command & Conquer - Tiberian Sun]] | 1999  |             |          |
+| [[Command & Conquer - Red Alert 2]]  | 2000  |             |          |
+| [[Command & Conquer - Renegade]]     | 2001  |             |          |
 
 
 ## Mécaniques et innovations
