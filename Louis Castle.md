@@ -5,7 +5,7 @@ type: personne
 # Louis Castle
 
 ## Présentation
-Brève introduction sur la personnalité : rôle dans l’industrie du jeu vidéo, importance, impact.
+- Il est crédité de l'expression « real-time strategy » lors de la sortie de [[Dune II - Battle for Arrakis]].
 
 ## Informations Générales
 - **Date de naissance** :  1965

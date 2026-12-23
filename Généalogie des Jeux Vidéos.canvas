@@ -26,7 +26,8 @@
 		{"id":"2dd7c1c4e28a2c3f","type":"text","text":"[[PLATO]] IV","x":-900,"y":-1720,"width":250,"height":60},
 		{"id":"7b915d2dccaab4df","type":"text","text":"[[Empire]] (1973)","x":-900,"y":-1540,"width":250,"height":60},
 		{"id":"af382a1fa5f7f5ca","type":"text","text":"[[Spasim]] (1974)","x":-1200,"y":-1540,"width":250,"height":60},
-		{"id":"f9eba0d5d3038067","type":"text","text":"m119h (1974)","x":-568,"y":-1545,"width":250,"height":60}
+		{"id":"f9eba0d5d3038067","type":"text","text":"m119h (1974)","x":-568,"y":-1545,"width":250,"height":60},
+		{"id":"18bf9999704254e4","type":"text","text":"[[Dune II - Battle for Arrakis]]\nPose les bases du STR","x":-1122,"y":-1309,"width":250,"height":55}
 	],
 	"edges":[
 		{"id":"4a18a36038fad2b6","fromNode":"5ee6d9504f663625","fromSide":"bottom","toNode":"ba5a91f9b58b8e46","toSide":"top"},

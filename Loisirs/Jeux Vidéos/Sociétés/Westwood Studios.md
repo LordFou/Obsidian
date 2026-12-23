@@ -47,12 +47,15 @@ content: En 1992, [[Virgin Games]] rachète [[Westwood Associates]], qui prend l
 ## Jeux Développés
 | Année | Titre                                               |     |
 | ----- | --------------------------------------------------- | --- |
-| XXXX  | Dune II - Battle for Arrakis                        |     |
-|       | Command & Conquer                                   |     |
-|       | Lands of Lore                                       |     |
-|       | Blade Runner                                        |     |
 | 1991  | [[Eye of the Beholder]]                             |     |
 | 1991  | [[Eye of the Beholder II - The Legend of Darkmoon]] |     |
+| 1992  | [[Dune II - Battle for Arrakis]]                    |     |
+| 1992  | [[The Legend of Kyrandia]]                          |     |
+| 1993  | [[Lands of Lore - The Throne of Chaos]]             |     |
+|       | Command & Conquer                                   |     |
+|       | Blade Runner                                        |     |
+| 1993  | The Hand of Fate                                    |     |
+| 1994  | Malcolm's Revenge                                   |     |
 
 ## Moteur(s) Utilisé(s)
 - Moteur 1 (Ex : Unreal Engine, Unity, moteur propriétaire...)

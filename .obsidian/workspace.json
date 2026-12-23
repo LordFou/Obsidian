@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder II - The Legend of Darkmoon.md",
+                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Eye of the Beholder II - The Legend of Darkmoon"
+              "title": "Westwood Studios"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "SSI",
+                "query": "canvas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -179,9 +179,19 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "d38813b2cf982f28",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -204,10 +214,16 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
+    "Dune II - Battle for Arrakis.md",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Louis Castle.md",
+    "Généalogie des Jeux Vidéos.canvas",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder II - The Legend of Darkmoon.md",
+    "Attachments/image-948.webp",
+    "Attachments/image-947.webp",
+    "Attachments/image-946.webp",
     "Virgin Games.md",
     "Westwood Associates.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder II - The Legend of Darkmoon.md",
     "Franchise Eye of The Beholder.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder.md",
     "Attachments/image-945.webp",
@@ -229,20 +245,14 @@
     "Templates/Fiche Jeux - Encodage rapide.md",
     "Mars Saga.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Temple of Apshai Trilogy.md",
-    "Franchise Temple of Apshai.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/The Temple of Apshai.md",
     "Attachments/image-944.webp",
     "Attachments/image-943.webp",
     "Attachments/image-942.webp",
     "Attachments/image-941.webp",
     "Attachments/image-940.webp",
     "Attachments/image-939.webp",
-    "Attachments/image-938.webp",
-    "Attachments/image-937.webp",
-    "Attachments/image-936.webp",
     "Culture/Médecine",
     "Historique Ordinateurs.canvas",
-    "Généalogie des Jeux Vidéos.canvas",
     "Media DB/images",
     "Loisirs/Projet Perso",
     "Généalogie CRPG.canvas",

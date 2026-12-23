@@ -19,7 +19,7 @@ played: false
 personalRating: 0
 tags: mediaDB/game
 ---
-
+![[image-946.webp|0]]![[image-947.webp|168]]
 # Eye of the Beholder II: The Legend of Darkmoon
 
 ## Informations Générales
