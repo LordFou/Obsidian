@@ -10,7 +10,7 @@ type: personne
 - **Sport / Discipline** :  [[Cyclisme]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  
-- **Période d’activité** :  
+- **Période d’activité** :  2009 -> 2026
 
 # Palmarès et Distinctions
 | Année | Compétition                   | Résultat | Remarque                                 |

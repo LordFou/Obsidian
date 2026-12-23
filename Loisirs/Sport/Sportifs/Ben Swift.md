@@ -7,10 +7,10 @@ type: personne
 # Informations Générales
 - **Date de naissance** :  
 - **Nationalité** :  
-- **Sport / Discipline** :  
+- **Sport / Discipline** :  [[Cyclisme]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  [[Ineos]]
-- **Période d’activité** :  
+- **Période d’activité** :  2009 -> 2026
 
 # Palmarès et Distinctions
 | Année | Compétition           | Résultat                   | Remarque         |

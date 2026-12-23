@@ -11,12 +11,17 @@
             "id": "0e006334f5410ddd",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.16.2"
+                "file": "Loisirs/Sport/Sportifs/Ben Swift.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-book-up",
-              "title": "Notes de version 1.16.2"
+              "icon": "lucide-file",
+              "title": "Ben Swift"
             }
           }
         ]
@@ -53,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Films",
+                "query": "Swift",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -77,7 +82,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -196,8 +202,11 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "18f2722646109de2",
+  "active": "0e006334f5410ddd",
   "lastOpenFiles": [
+    "Damiano Caruso.md",
+    "Bauke Mollema.md",
+    "Culture/Histoire/Films à (re)voir.md",
     "Loisirs/Sport/Compétitions/Championnat d'Europe de Handball.md",
     "Templates/Fiche Jeu non prérempli.md",
     "Templates/Fiche Jeu.md",
@@ -205,7 +214,6 @@
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Mars Saga.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Temple of Apshai Trilogy.md",
-    "Culture/Histoire/Films à (re)voir.md",
     "Franchise Temple of Apshai.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/The Temple of Apshai.md",
     "Attachments/image-944.webp",
@@ -224,9 +232,7 @@
     "Loisirs/Sport/Sportifs/Gerben Kuypers.md",
     "Thibau Nys.md",
     "Joris Nieuwenhuis.md",
-    "Loisirs/Sport/Sportifs/Michael Vanthourenhout.md",
     "Attachments/image-942.webp",
-    "Culture/Histoire/Guerres dans le monde.md",
     "Attachments/image-941.webp",
     "Attachments/image-940.webp",
     "Attachments/image-939.webp",

@@ -5,12 +5,12 @@ type: personne
 # Bauke Mollema
 
 # Informations Générales
-- **Date de naissance** :  
+- **Date de naissance** :  1987
 - **Nationalité** :  Néerlandais
 - **Sport / Discipline** :  [[Cyclisme]]
 - **Poste / Spécialité** (si applicable) :  
 - **Équipe(s) / Club(s)** :  [[Lidl-Trek]]
-- **Période d’activité** :  
+- **Période d’activité** :  2008 -> 2026
 
 # Palmarès et Distinctions
 | Année | Compétition                     | Résultat | Remarque                  |
