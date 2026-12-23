@@ -27,7 +27,8 @@
 		{"id":"7b915d2dccaab4df","type":"text","text":"[[Empire]] (1973)","x":-900,"y":-1540,"width":250,"height":60},
 		{"id":"af382a1fa5f7f5ca","type":"text","text":"[[Spasim]] (1974)","x":-1200,"y":-1540,"width":250,"height":60},
 		{"id":"f9eba0d5d3038067","type":"text","text":"m119h (1974)","x":-568,"y":-1545,"width":250,"height":60},
-		{"id":"18bf9999704254e4","type":"text","text":"[[Dune II - Battle for Arrakis]]\nPose les bases du STR","x":-1122,"y":-1309,"width":250,"height":55}
+		{"id":"18bf9999704254e4","type":"text","text":"[[Dune II - Battle for Arrakis]]\nPose les bases du STR","x":-1122,"y":-1309,"width":250,"height":55},
+		{"id":"bd5a006a1cbc40c0","x":-1122,"y":-1200,"width":250,"height":27,"type":"text","text":"[[Command & Conquer]]"}
 	],
 	"edges":[
 		{"id":"4a18a36038fad2b6","fromNode":"5ee6d9504f663625","fromSide":"bottom","toNode":"ba5a91f9b58b8e46","toSide":"top"},
@@ -47,6 +48,7 @@
 		{"id":"bad4cbf61a78f98c","fromNode":"ab470338e4754624","fromSide":"bottom","toNode":"3793e78665655aa7","toSide":"top"},
 		{"id":"12a85bcef6f06b47","fromNode":"2dd7c1c4e28a2c3f","fromSide":"bottom","toNode":"7b915d2dccaab4df","toSide":"top"},
 		{"id":"0c93f04cd823d06f","fromNode":"2dd7c1c4e28a2c3f","fromSide":"bottom","toNode":"af382a1fa5f7f5ca","toSide":"top"},
-		{"id":"c87037feb64e074e","fromNode":"2dd7c1c4e28a2c3f","fromSide":"bottom","toNode":"f9eba0d5d3038067","toSide":"top"}
+		{"id":"c87037feb64e074e","fromNode":"2dd7c1c4e28a2c3f","fromSide":"bottom","toNode":"f9eba0d5d3038067","toSide":"top"},
+		{"id":"c23ffc9ca1a77a00","fromNode":"18bf9999704254e4","fromSide":"bottom","toNode":"bd5a006a1cbc40c0","toSide":"top"}
 	]
 }

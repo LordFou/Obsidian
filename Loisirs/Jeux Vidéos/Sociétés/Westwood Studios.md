@@ -52,11 +52,11 @@ content: En 1992, [[Virgin Games]] rachète [[Westwood Associates]], qui prend l
 | 1992  | [[Dune II - Battle for Arrakis]]                    |     |
 | 1992  | [[The Legend of Kyrandia]]                          |     |
 | 1993  | [[Lands of Lore - The Throne of Chaos]]             |     |
-|       | Command & Conquer                                   |     |
 |       | Blade Runner                                        |     |
 | 1993  | The Hand of Fate                                    |     |
 | 1994  | Malcolm's Revenge                                   |     |
 | 1994  | The Lion King                                       |     |
+| 1995  | [[Command & Conquer]]                               |     |
 |       | Young Merlin                                        |     |
 
 ## Moteur(s) Utilisé(s)

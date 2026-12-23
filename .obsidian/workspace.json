@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Phonopolis.md",
+                "file": "Command & Conquer.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Phonopolis"
+              "title": "Command & Conquer"
+            }
+          },
+          {
+            "id": "755fdfc5f8d462a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Command & Conquer.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Command & Conquer"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -58,7 +76,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Underkeep",
+                "query": "canvas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -212,18 +230,24 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "245850f62a8cdb3b",
+  "active": "755fdfc5f8d462a6",
   "lastOpenFiles": [
-    "Amanita Design.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Phonopolis.md",
-    "Attachments/image-949.webp",
+    "Généalogie des Jeux Vidéos.canvas",
+    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
+    "Historique Jeux Vidéo.canvas",
+    "Command & Conquer.md",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Underkeep.md",
+    "Rake in Grass.md",
+    "Attachments/image-950.webp",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Phonopolis.md",
+    "Amanita Design.md",
+    "Attachments/image-949.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/MONOMOON.md",
     "[[Media.md",
     "Media DB/images/game_MONOMOON (2026).jpg",
     "Dune II - Battle for Arrakis.md",
     "Louis Castle.md",
-    "Généalogie des Jeux Vidéos.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Eye of the Beholder II - The Legend of Darkmoon.md",
     "Attachments/image-948.webp",
     "Attachments/image-947.webp",
@@ -243,23 +267,17 @@
     "Ion Izagirre.md",
     "Loisirs/Sport/Sportifs/Ben Swift.md",
     "Damiano Caruso.md",
-    "Bauke Mollema.md",
-    "Culture/Histoire/Films à (re)voir.md",
-    "Loisirs/Sport/Compétitions/Championnat d'Europe de Handball.md",
     "Attachments/image-944.webp",
     "Attachments/image-943.webp",
     "Attachments/image-942.webp",
-    "Attachments/image-941.webp",
     "Culture/Médecine",
     "Historique Ordinateurs.canvas",
     "Media DB/images",
     "Loisirs/Projet Perso",
     "Généalogie CRPG.canvas",
     "Généalogie PLATO.canvas",
-    "Historique Jeux Vidéo.canvas",
     "Généalogie Matos Atari.canvas",
     "Généalogie des consoles de jeux vidéo.canvas",
-    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas"
   ]
 }
