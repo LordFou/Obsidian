@@ -43,8 +43,11 @@ type: game
 - **A inspiré** : 
 - **Comparable à** :
 ## Anecdotes et Curiosités
-- Développement très compliqué
+- Développement très compliqué 
+	- six ans de dev
+	- des testeurs de [[Capcom]] si peu emballés qu’ils réclamaient qu’on leur rende leur temps
 - Séance de "Table Read" = lecture de scénario ensemble sans enregistrement.
+- 
 ## Liens et Ressources
 
 | Description | URL                                              |
