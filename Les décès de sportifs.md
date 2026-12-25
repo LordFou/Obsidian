@@ -83,7 +83,10 @@ title: Féminicide
 content: L'espoir de l'athlétisme éthiopien [[Firehiwot Gesese]], 20 ans, a été retrouvée morte, vraisemblablement tuée par son mari.
 ![[image-909.webp|500x281]]
 
-
+date: Décembre 2026
+title: Fin de sprint
+content: Le sprinteur sud-africain [[Clarence Munyai]], recordman national du 200 m, est décédé à 28 ans. Les causes du décès ne sont pas encore connues.
+![[image-958.webp|500x281]]
 ```
 
 
