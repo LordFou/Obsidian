@@ -32,6 +32,7 @@ type: personne
 | 2026  | Coupe du Monde - Val d'Isère (France) - Slalom Géant             | 8e                      |                                  |
 | 2026  | Coupe du Monde - Val d'Isère (France) - Slalom Géant             | Abandon                 |                                  |
 | 2026  | Coupe du Monde - Alta Badia - Slalom Géant                       | 9e (1ière manche)       |                                  |
+| 2026  | Coupe du Monde - Madonna di Campiglio (Italie) - Slalom          | Abandon                 |                                  |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

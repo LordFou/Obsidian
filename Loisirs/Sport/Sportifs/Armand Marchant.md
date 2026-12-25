@@ -29,6 +29,7 @@ type: personne
 | 2026  | Coupe du Monde - Levi (Finlande) - Slalom Géant               | Eliminé en première manche |                            |
 | 2026  | Coupe du Monde - Gurgl (Autriche) - Slalom Géant              | 4e                         |                            |
 | 2026  | Coupe du Monde - Val d'Isère (France) - Slalom                | 6e                         |                            |
+| 2026  | Coupe du Monde - Madonna di Campiglio (Italie) - Slalom       | 20e                        |                            |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
