@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Wiimote.md",
+                "file": "Wii.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Wiimote"
+              "title": "Wii"
             }
           }
         ],
@@ -93,7 +93,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "wii",
+                "query": "MArio Ka",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -249,7 +249,13 @@
   },
   "active": "d50e75ce8bef3223",
   "lastOpenFiles": [
+    "Wii Wheel.md",
     "Wii.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Wii Sports.md",
+    "Franchise Mario.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Mario Kart Wii.md",
+    "Wii Sports.md",
+    "Wiimote.md",
     "Attachments/image-965.webp",
     "Loisirs/Jeux Vidéos/Franchise Resident Evil.md",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
@@ -276,13 +282,7 @@
     "Attachments/image-961.webp",
     "Loisirs/Jeux Vidéos/Franchise DOOM.md",
     "Sandy Petersen.md",
-    "Tom Hall.md",
-    "Kevin Cloud.md",
-    "Adrian Carmack.md",
-    "John Romero.md",
-    "John Carmack.md",
     "Attachments/image-960.webp",
-    "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
     "Attachments/image-959.webp",
     "Attachments/image-958.webp",
     "Attachments/image-957.webp",

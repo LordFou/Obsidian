@@ -18,6 +18,8 @@ type: matos
 - Périphériques
 	- [[Wiimote]] 
 	- [[Nunchuk]]
+	- [[Wii Wheel]]
+	- [[Balance Board]]
 
 ## Résumé et historique
 - Elle ne cherchait pas à rivaliser sur la puissance graphique, mais sur la façon de jouer. Sa manette sans fil détectait les mouvements du joueur : un coup de raquette, un lancer de boule de bowling ou un swing de golf se faisaient avec le bras, et plus seulement avec les pouces.
@@ -31,6 +33,7 @@ type: matos
 - Rayman contre les Lapins Crétins
 - Need for Speed Carbon
 - Super Monkey Ball - Banana Blitz
+- [[Wii Fit]]
 
 ## Anecdotes et faits marquants
 - pénurie à son lancement en France

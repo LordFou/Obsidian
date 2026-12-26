@@ -28,6 +28,7 @@ content:
 | [[Super Mario Bros 3]]      |       |              |          |
 | [[Super Mario Galaxy]]      |       |              |          |
 | [[Super Mario Bros Wonder]] |       |              |          |
+| [[Mario Kart Wii]]          | 2008  | [[Wii]]      |          |
 | [[Mario Kart World]]        | 2025  | [[Switch 2]] |          |
 
 
