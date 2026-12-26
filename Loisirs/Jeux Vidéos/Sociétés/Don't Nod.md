@@ -1,10 +1,10 @@
 ---
 type: societe
 ---
-# Don't Nod
+# Don't Nod Entertainment
 
 ## Présentation
-Brève présentation de l’entreprise : origine, histoire, fondateurs, secteur d’activité.
+- Au pic de son succès, la société a réuni plus de 250 salarié·es.
 
 ## Informations Générales
 - **Nom complet** :  
@@ -13,9 +13,19 @@ Brève présentation de l’entreprise : origine, histoire, fondateurs, secteur 
 - **Pays d’origine** :  France (Paris)
 - **Site officiel** : [Lien](#)  
 - **Mascotte** :
+- **Personnalités** :
+	- [[Oskar Guilbert]] (PDG)
 
 ```timeline-labeled
 [line-5, body-2]
+date: 2024
+title: Premie plan social
+content: En 2024, il y a eu un premier plan social, et l’entreprise s’est séparée de près de 70 personnes.
+
+date: 
+title:
+content:
+
 date: Juin 2026
 title: Fermeture des vannes 
 content: Le studio pourrait tomber à court d'argent dès novembre car son actionnaire [[Tencent]] ne souhaiterait plus le renflouer
@@ -24,6 +34,8 @@ content: Le studio pourrait tomber à court d'argent dès novembre car son actio
 ## Jeux Développés
 | Année | Titre            | Genre | Plateformes |
 | ----- | ---------------- | ----- | ----------- |
+| 2013  | [[Remember Me]]  |       |             |
+| 2018  | [[Vampyr]]       |       |             |
 | 2025  | [[Lost Records]] |       |             |
 | 2026  | [[Aphelion]]     |       |             |
 
