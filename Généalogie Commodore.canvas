@@ -1,26 +1,6 @@
 {
 	"nodes":[
 		{
-			"id":"f4bbc969b0250250",
-			"type":"text",
-			"text":"[[Amiga 500]] (1987)",
-			"styleAttributes":{},
-			"x":-260,
-			"y":-600,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"6a5ad7bd018fd89d",
-			"type":"text",
-			"text":"[[Amiga 1200]] (1992)",
-			"styleAttributes":{},
-			"x":-260,
-			"y":-480,
-			"width":260,
-			"height":60
-		},
-		{
 			"id":"9316151f7a035ce9",
 			"type":"text",
 			"text":"[[Amiga 1000]] (1985)",
@@ -29,18 +9,49 @@
 			"y":-720,
 			"width":260,
 			"height":60
+		},
+		{
+			"id":"f4bbc969b0250250",
+			"type":"text",
+			"text":"[[Amiga 500]] (1987)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-580,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"f526cecc95288b6a",
+			"type":"text",
+			"text":"[[Amiga 4000]] (1992) (PRO)",
+			"styleAttributes":{},
+			"x":-440,
+			"y":-410,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"365d0e8356b06339",
+			"type":"text",
+			"text":"[[Amiga 600]] (1992)",
+			"styleAttributes":{},
+			"x":-80,
+			"y":-410,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"6a5ad7bd018fd89d",
+			"type":"text",
+			"text":"[[Amiga 1200]] (1992) ",
+			"styleAttributes":{},
+			"x":-80,
+			"y":-260,
+			"width":260,
+			"height":60
 		}
 	],
 	"edges":[
-		{
-			"id":"efd81d12c8366134",
-			"styleAttributes":{},
-			"toFloating":false,
-			"fromNode":"f4bbc969b0250250",
-			"fromSide":"bottom",
-			"toNode":"6a5ad7bd018fd89d",
-			"toSide":"top"
-		},
 		{
 			"id":"d2bd94b63a32454d",
 			"styleAttributes":{},
@@ -48,6 +59,33 @@
 			"fromNode":"9316151f7a035ce9",
 			"fromSide":"bottom",
 			"toNode":"f4bbc969b0250250",
+			"toSide":"top"
+		},
+		{
+			"id":"614e37253822a090",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f4bbc969b0250250",
+			"fromSide":"bottom",
+			"toNode":"f526cecc95288b6a",
+			"toSide":"top"
+		},
+		{
+			"id":"29bb2e251b076df4",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f4bbc969b0250250",
+			"fromSide":"bottom",
+			"toNode":"365d0e8356b06339",
+			"toSide":"top"
+		},
+		{
+			"id":"5a3bb8062c8c39e7",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"365d0e8356b06339",
+			"fromSide":"bottom",
+			"toNode":"6a5ad7bd018fd89d",
 			"toSide":"top"
 		}
 	],

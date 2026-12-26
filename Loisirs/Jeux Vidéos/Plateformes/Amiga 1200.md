@@ -10,11 +10,22 @@ type: matos
 - Génération : 32 bits
 - Type : [[Micro-ordinateur]]
 - Support(s) : Disquette
-- Processeur : Advanced Graphics Architecture (AGA)
-- RAM : {{Quantité de mémoire vive}}
+- Processeur : 
+	- Advanced Graphics Architecture (AGA)
+	- Motorola 68EC020 - 14 MHz
+- RAM : 2 Mb (Mémoire chip)
 - Graphisme : 
 	- 256 couleurs parmi 16 millions
 	- mode HAM8
+- Audio
+	- Circuit sonore Paula 4 canaux
+	- Rien n'est prévu pour la 3D
+- Divers
+	- Clavier avec pavé numérique
+- Contrôleur 
+	- IDE accueille un disque dur, le port PCMCIA et surtout le connecteur d'extension placé sous la machine ouvrent la voie aux évolutions.
+- OS : 
+	- AmigaOS 3.0
 - Mascotte : 
 
 ## Résumé et historique
@@ -26,10 +37,9 @@ type: matos
 - {{Titre du jeu 3 (année)}}
 
 ## Anecdotes et faits marquants
-- {{Fait ou anecdote 1}}
-- {{Fait ou anecdote 2}}
-- {{Lien avec la musique, le design, l’influence culturelle...}}
+- Plus ambitieux, le chipset AAA reste dans les cartons de **Commodore** et ne sortira jamais.
+- 
 
 | Description | URL |
 | ----------- | --- |
-|             |     |
+|             |   
