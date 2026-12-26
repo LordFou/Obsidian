@@ -45,17 +45,17 @@
             "id": "d50e75ce8bef3223",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Commodore.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Généalogie Commodore.canvas",
+                "viewState": {
+                  "x": -101,
+                  "y": -2,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Commodore"
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie Commodore"
             }
           }
         ],
@@ -248,6 +248,7 @@
   },
   "active": "d50e75ce8bef3223",
   "lastOpenFiles": [
+    "Commodore.md",
     "Généalogie Commodore.canvas",
     "Amiga CD32.md",
     "Loisirs/Jeux Vidéos/Plateformes/Amiga 1200.md",
@@ -259,7 +260,6 @@
     "Loisirs/Jeux Vidéos/Plateformes/Sans titre.md",
     "Généalogie Matos Atari.canvas",
     "Attachments/image-964.webp",
-    "Commodore.md",
     "Loisirs/Jeux Vidéos/Sociétés/Don't Nod.md",
     "Jusant.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Vampyr.md",
