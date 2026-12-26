@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+                "file": "Wiimote.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Westwood Studios"
+              "title": "Wiimote"
             }
           }
         ],
@@ -247,8 +247,12 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "245850f62a8cdb3b",
+  "active": "d50e75ce8bef3223",
   "lastOpenFiles": [
+    "Wii.md",
+    "Attachments/image-965.webp",
+    "Loisirs/Jeux Vidéos/Franchise Resident Evil.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Généalogie Commodore.canvas",
     "Commodore.md",
     "Amiga CD32.md",
@@ -257,7 +261,6 @@
     "Amiga 500.md",
     "Amiga 4000.md",
     "Amiga 1000.md",
-    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Loisirs/Jeux Vidéos/Plateformes/Sans titre.md",
     "Généalogie Matos Atari.canvas",
     "Attachments/image-964.webp",
@@ -280,12 +283,10 @@
     "John Carmack.md",
     "Attachments/image-960.webp",
     "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
-    "Panic.md",
     "Attachments/image-959.webp",
     "Attachments/image-958.webp",
     "Attachments/image-957.webp",
     "Attachments/image-956.webp",
-    "Attachments/image-955.webp",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Historique Jeux Vidéo.canvas",

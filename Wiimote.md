@@ -5,17 +5,11 @@ type: matos
 # Wiimote
 
 ## Informations principales
-- Fabricant : {{Nom du fabricant}}
-- Année de sortie : {{Année}}
-- Génération : {{Ex: 8-bit, 16-bit, 32-bit...}}
-- Type : {{Console de salon, Portable, Micro-ordinateur...}}
-- Support(s) : {{Cartouches, CD, Disquettes, etc.}}
-- Processeur : {{Nom et fréquence}}
-- RAM : {{Quantité de mémoire vive}}
-- Mascotte : 
+- Fabricant : [[Nintendo]]
+- Année de sortie : 2006
 
 ## Résumé et historique
-{{Gros résumé sur l’histoire de la console/micro, son impact sur le marché, ses innovations, ses succès ou échecs. Parle aussi des modèles révisés et de son influence sur l’industrie.}}
+- Elle ressemblait à une télécommande de salon et était assez intuitive pour n'importe qui dans son utilisation
 
 ## Jeux emblématiques
 - {{Titre du jeu 1 (année)}}

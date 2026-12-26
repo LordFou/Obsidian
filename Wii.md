@@ -1,31 +1,39 @@
 ---
 type: matos
 ---
-
+![[image-965.webp|500x500]]
 # Wii
 
 ## Informations principales
-- Fabricant : {{Nom du fabricant}}
-- Année de sortie : {{Année}}
-- Génération : {{Ex: 8-bit, 16-bit, 32-bit...}}
-- Type : {{Console de salon, Portable, Micro-ordinateur...}}
-- Support(s) : {{Cartouches, CD, Disquettes, etc.}}
-- Processeur : {{Nom et fréquence}}
-- RAM : {{Quantité de mémoire vive}}
+- Fabricant : [[Nintendo]]
+- Année de sortie : 2006
+- Nom de code : Revolution
+- Génération : 
+- Type : [[console]]
+- Support(s) : [[Cartouche]]
+- Processeur : 
+- RAM : 
 - Mascotte : 
+- Prix de départ : 249 euros
+- Périphériques
+	- [[Wiimote]] 
+	- [[Nunchuk]]
 
 ## Résumé et historique
-{{Gros résumé sur l’histoire de la console/micro, son impact sur le marché, ses innovations, ses succès ou échecs. Parle aussi des modèles révisés et de son influence sur l’industrie.}}
+- Elle ne cherchait pas à rivaliser sur la puissance graphique, mais sur la façon de jouer. Sa manette sans fil détectait les mouvements du joueur : un coup de raquette, un lancer de boule de bowling ou un swing de golf se faisaient avec le bras, et plus seulement avec les pouces.
+- la Wii reste l'une des consoles les plus vendues de l'histoire.
+- Le calendrier a aussi joué en faveur de [[Nintendo]]. La sortie européenne de la [[Playstation 3]] ayant été décalée au printemps 2007 à cause de difficultés d'approvisionnement en composants, la [[Wii]] était la seule nouvelle console disponible pour Noël 2006.
 
 ## Jeux emblématiques
-- {{Titre du jeu 1 (année)}}
-- {{Titre du jeu 2 (année)}}
-- {{Titre du jeu 3 (année)}}
+- [[Wii Sports]] (inclus avec la vente de la console)
+- The Legend of Zelda - Twilight Princess
+- Red Steel
+- Rayman contre les Lapins Crétins
+- Need for Speed Carbon
+- Super Monkey Ball - Banana Blitz
 
 ## Anecdotes et faits marquants
-- {{Fait ou anecdote 1}}
-- {{Fait ou anecdote 2}}
-- {{Lien avec la musique, le design, l’influence culturelle...}}
+- pénurie à son lancement en France
 
 ## Liens connexes
 - [Page Wikipédia](https://wikipedia.org)
