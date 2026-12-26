@@ -45,17 +45,17 @@
             "id": "d50e75ce8bef3223",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie Commodore.canvas",
-                "viewState": {
-                  "x": -101,
-                  "y": -2,
-                  "zoom": 0
-                }
+                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie Commodore"
+              "icon": "lucide-file",
+              "title": "Westwood Studios"
             }
           }
         ],
@@ -93,7 +93,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "canvas",
+                "query": "wii",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -117,7 +117,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -246,10 +247,10 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "d50e75ce8bef3223",
+  "active": "245850f62a8cdb3b",
   "lastOpenFiles": [
-    "Commodore.md",
     "Généalogie Commodore.canvas",
+    "Commodore.md",
     "Amiga CD32.md",
     "Loisirs/Jeux Vidéos/Plateformes/Amiga 1200.md",
     "Amiga 600.md",
