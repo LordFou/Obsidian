@@ -1,16 +1,6 @@
 {
 	"nodes":[
 		{
-			"id":"1295e34bf784520b",
-			"type":"text",
-			"text":"[[Wii]] (2006)",
-			"styleAttributes":{},
-			"x":-260,
-			"y":-340,
-			"width":260,
-			"height":60
-		},
-		{
 			"id":"ca0340095d11a250",
 			"type":"text",
 			"text":"[[Wii Mini]] (2013)",
@@ -29,6 +19,66 @@
 			"y":-100,
 			"width":260,
 			"height":60
+		},
+		{
+			"id":"1295e34bf784520b",
+			"type":"text",
+			"text":"[[Wii]] (2006)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-580,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"1f1a9f7e8251dc7d",
+			"type":"text",
+			"text":"[[Wiimote]]",
+			"styleAttributes":{},
+			"x":-640,
+			"y":-580,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"6e68c45e20ba21bd",
+			"type":"text",
+			"text":"[[Wii Wheel]]",
+			"styleAttributes":{},
+			"x":-640,
+			"y":-500,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"325c7f4291491708",
+			"type":"text",
+			"text":"[[Playstation Move]]",
+			"styleAttributes":{},
+			"x":-1120,
+			"y":-580,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"a4e9f0eeddc1d4e6",
+			"type":"text",
+			"text":"[[Balance Board]]",
+			"styleAttributes":{},
+			"x":-640,
+			"y":-420,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"becf0a5c3dda6eee",
+			"type":"text",
+			"text":"[[Kinect]]",
+			"styleAttributes":{},
+			"x":-1120,
+			"y":-480,
+			"width":260,
+			"height":60
 		}
 	],
 	"edges":[
@@ -36,10 +86,12 @@
 			"id":"a328154a7720cbb2",
 			"styleAttributes":{},
 			"toFloating":false,
+			"fromFloating":false,
 			"fromNode":"1295e34bf784520b",
 			"fromSide":"bottom",
 			"toNode":"ca0340095d11a250",
-			"toSide":"top"
+			"toSide":"top",
+			"color":"1"
 		},
 		{
 			"id":"eb14de080cddd16a",
@@ -48,7 +100,62 @@
 			"fromNode":"ca0340095d11a250",
 			"fromSide":"bottom",
 			"toNode":"e8504ce977c209d8",
-			"toSide":"top"
+			"toSide":"top",
+			"color":"1"
+		},
+		{
+			"id":"31e82959f9fb62fd",
+			"styleAttributes":{"path":"long-dashed"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"1295e34bf784520b",
+			"fromSide":"left",
+			"toNode":"1f1a9f7e8251dc7d",
+			"toSide":"right",
+			"color":"3"
+		},
+		{
+			"id":"088ca771f5f3d2c2",
+			"styleAttributes":{"path":"long-dashed"},
+			"toFloating":false,
+			"fromNode":"1295e34bf784520b",
+			"fromSide":"left",
+			"toNode":"6e68c45e20ba21bd",
+			"toSide":"right",
+			"color":"3"
+		},
+		{
+			"id":"db089b3197d84fb4",
+			"styleAttributes":{"path":"long-dashed"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"1295e34bf784520b",
+			"fromSide":"left",
+			"toNode":"a4e9f0eeddc1d4e6",
+			"toSide":"right",
+			"color":"3"
+		},
+		{
+			"id":"29b4c1325c0daec9",
+			"styleAttributes":{"path":"dotted"},
+			"toFloating":false,
+			"fromNode":"1f1a9f7e8251dc7d",
+			"fromSide":"left",
+			"toNode":"becf0a5c3dda6eee",
+			"toSide":"right",
+			"color":"4"
+		},
+		{
+			"id":"2425b64099e71312",
+			"styleAttributes":{"path":"dotted"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"1f1a9f7e8251dc7d",
+			"fromSide":"left",
+			"toNode":"325c7f4291491708",
+			"toSide":"right",
+			"color":"6",
+			"label":"a inspiré"
 		}
 	],
 	"metadata":{

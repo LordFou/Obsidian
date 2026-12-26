@@ -48,4 +48,5 @@ type: matos
 - pénurie à son lancement en France
 
 ## Liens connexes
-- [Page Wikipédia](https://wikipedia.org)
+- https://pixel-memoire.serialz.be/console/wii/
+- 
