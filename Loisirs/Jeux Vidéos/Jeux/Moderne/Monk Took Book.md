@@ -31,10 +31,10 @@ tags: mediaDB/game
 	- Studio : [[SquarePlay Games]]
 	- Personnalités : 
 - **Éditeur** : [[SquarePlay Games]]
-- **Plateformes** : 
+- **Plateformes** : [[PC]]
 - **Franchise** : 
 - **Genre** : [[Simulation]]
-- **Résumé** :  
+- **Résumé** :  on incarne en effet un moine encapuchonné, chargé de ranger les livres qui arrivent dans son vaste monastère. La logique a son importance puisqu'on nous réclame certains livres lorsque la nuit tombe. Il faut donc être capable de les retrouver vite, sachant qu'ils ne sont identifiables que par un symbole sur leur couverture.
 
 ## Détails Techniques
 - **Moteur de jeu** : 
@@ -42,6 +42,7 @@ tags: mediaDB/game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 	- Steam Rating : 0
+	- Poty d'Argent 2026
 - **Gameplay** :
 - **Durée estimée** : 
 
@@ -61,3 +62,4 @@ tags: mediaDB/game
 | Description | URL       |
 | ----------- | --------- |
 | Source      | https://store.steampowered.com/app/4022090 |
+![[image-970.webp|500x282]]

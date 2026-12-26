@@ -48,7 +48,7 @@ tags: mediaDB/game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 	- Steam Rating : 0
-	- POTY 2026
+	- POTY d'Or 2026
 - **Gameplay** :
 - **Durée estimée** : 
 

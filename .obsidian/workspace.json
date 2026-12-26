@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Monk Took Book.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Cloudscrapers.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Monk Took Book"
+              "title": "Cloudscrapers"
             }
           },
           {
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Future",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -264,10 +264,14 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "d50e75ce8bef3223",
+  "active": "245850f62a8cdb3b",
   "lastOpenFiles": [
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Looking For Fael.md",
+    "Attachments/image-971.webp",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/After the Wane.md",
+    "Nova-box.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Monk Took Book.md",
+    "Attachments/image-970.webp",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Looking For Fael.md",
     "Attachments/image-969.webp",
     "Attachments/image-968.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Time Flies.md",
@@ -296,15 +300,11 @@
     "Amiga 600.md",
     "Amiga 500.md",
     "Amiga 4000.md",
-    "Amiga 1000.md",
-    "Loisirs/Jeux Vidéos/Plateformes/Sans titre.md",
     "Généalogie Matos Atari.canvas",
     "Attachments/image-964.webp",
-    "Loisirs/Jeux Vidéos/Sociétés/Don't Nod.md",
     "Attachments/image-963.webp",
     "Attachments/image-962.webp",
     "Attachments/image-961.webp",
-    "Attachments/image-960.webp",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Historique Jeux Vidéo.canvas",

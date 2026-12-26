@@ -44,6 +44,7 @@ tags: mediaDB/game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 	- Steam Rating : 0
+	- POTY
 - **Gameplay** :
 - **Durée estimée** : 
 
@@ -63,3 +64,4 @@ tags: mediaDB/game
 | Description | URL       |
 | ----------- | --------- |
 | Wiki        | https://store.steampowered.com/app/3562200 |
+![[image-971.webp|500x282]]
