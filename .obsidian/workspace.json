@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0e006334f5410ddd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Loisirs/Jeux Vidéos/Sociétés/Don't Nod.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Don't Nod"
-            }
-          },
-          {
             "id": "755fdfc5f8d462a6",
             "type": "leaf",
             "state": {
@@ -57,8 +40,26 @@
               "icon": "lucide-file",
               "title": "Films à (re)voir"
             }
+          },
+          {
+            "id": "d50e75ce8bef3223",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Loisirs/Jeux Vidéos/Plateformes/Amiga 1200.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Amiga 1200"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -92,7 +93,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Don't Nod",
+                "query": "canvas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -116,8 +117,7 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -246,10 +246,19 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "0e006334f5410ddd",
+  "active": "d50e75ce8bef3223",
   "lastOpenFiles": [
-    "Jusant.md",
+    "Généalogie Commodore.canvas",
+    "Amiga 500.md",
+    "Amiga 1000.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
+    "Loisirs/Jeux Vidéos/Plateformes/Sans titre.md",
+    "Généalogie Matos Atari.canvas",
+    "Loisirs/Jeux Vidéos/Plateformes/Amiga 1200.md",
+    "Attachments/image-964.webp",
+    "Commodore.md",
     "Loisirs/Jeux Vidéos/Sociétés/Don't Nod.md",
+    "Jusant.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Vampyr.md",
     "Attachments/image-963.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Remember Me.md",
@@ -272,18 +281,10 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Time Flies.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Herdling.md",
     "Attachments/image-959.webp",
-    "Les décès de sportifs.md",
-    "Loisirs/Jeux Vidéos/Périphériques/Sans titre.md",
     "Attachments/image-958.webp",
-    "Loisirs/Sport/Sportifs/Felipe Orts LLoret.md",
-    "Loisirs/Sport/Sportifs/Yordi Corsus.md",
-    "Loisirs/Sport/Sportifs/Joran Wyseure.md",
-    "Blanka Vas.md",
-    "Loisirs/Sport/Sportifs/Puck Pieterse.md",
     "Attachments/image-957.webp",
     "Attachments/image-956.webp",
     "Attachments/image-955.webp",
-    "Attachments/image-954.webp",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Historique Jeux Vidéo.canvas",
@@ -293,7 +294,6 @@
     "Loisirs/Projet Perso",
     "Généalogie CRPG.canvas",
     "Généalogie PLATO.canvas",
-    "Généalogie Matos Atari.canvas",
     "Généalogie des consoles de jeux vidéo.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas"
   ]

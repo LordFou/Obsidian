@@ -20,5 +20,9 @@
 		{"id":"b8519b989b2b8c16","fromNode":"0432e4798ce20719","fromSide":"bottom","toNode":"8a32b8718b6ba287","toSide":"top"},
 		{"id":"d1e9715d3879e1c2","fromNode":"8a32b8718b6ba287","fromSide":"bottom","toNode":"45f24173d7c55c79","toSide":"top"},
 		{"id":"05d2a9667a1318f2","fromNode":"45f24173d7c55c79","fromSide":"bottom","toNode":"e5bb7f3ed7bceb6d","toSide":"top"}
-	]
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }

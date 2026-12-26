@@ -1,0 +1,58 @@
+{
+	"nodes":[
+		{
+			"id":"f4bbc969b0250250",
+			"type":"text",
+			"text":"[[Amiga 500]] (1987)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-600,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"6a5ad7bd018fd89d",
+			"type":"text",
+			"text":"[[Amiga 1200]] (1992)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-480,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"9316151f7a035ce9",
+			"type":"text",
+			"text":"[[Amiga 1000]] (1985)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-720,
+			"width":260,
+			"height":60
+		}
+	],
+	"edges":[
+		{
+			"id":"efd81d12c8366134",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f4bbc969b0250250",
+			"fromSide":"bottom",
+			"toNode":"6a5ad7bd018fd89d",
+			"toSide":"top"
+		},
+		{
+			"id":"d2bd94b63a32454d",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"9316151f7a035ce9",
+			"fromSide":"bottom",
+			"toNode":"f4bbc969b0250250",
+			"toSide":"top"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
