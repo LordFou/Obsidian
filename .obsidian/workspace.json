@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
+                "file": "Loisirs/Jeux Vidéos/Doom.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,9 +21,8 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Playdate"
-            },
-            "group": "fbe5fc636e4fb860"
+              "title": "Doom"
+            }
           },
           {
             "id": "755fdfc5f8d462a6",
@@ -60,50 +59,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "ae23bfd37c4021a7",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "180d26aa1cf6326a",
-            "type": "leaf",
-            "state": {
-              "type": "localgraph",
-              "state": {
-                "file": "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
-                "options": {
-                  "collapse-filter": true,
-                  "search": "",
-                  "localJumps": 1,
-                  "localBacklinks": true,
-                  "localForelinks": true,
-                  "localInterlinks": false,
-                  "showTags": false,
-                  "showAttachments": false,
-                  "hideUnresolved": false,
-                  "collapse-color-groups": true,
-                  "colorGroups": [],
-                  "collapse-display": true,
-                  "showArrow": false,
-                  "textFadeMultiplier": 0,
-                  "nodeSizeMultiplier": 1,
-                  "lineSizeMultiplier": 1,
-                  "collapse-forces": true,
-                  "centerStrength": 0.518713248970312,
-                  "repelStrength": 10,
-                  "linkStrength": 1,
-                  "linkDistance": 250,
-                  "scale": 1,
-                  "close": false
-                }
-              },
-              "icon": "lucide-git-fork",
-              "title": "Graphique de Playdate"
-            },
-            "group": "fbe5fc636e4fb860"
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -137,7 +92,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Playdate",
+                "query": "Doom",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -161,7 +116,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -292,9 +248,12 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
+    "Attachments/image-960.webp",
+    "Loisirs/Jeux Vidéos/Franchise DOOM.md",
+    "Loisirs/Jeux Vidéos/Doom.md",
+    "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
     "Panic.md",
     "Cabel Sasser.md",
-    "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Time Flies.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Herdling.md",
     "Attachments/image-959.webp",
@@ -320,10 +279,7 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Sandcastle.md",
     "Attachments/image-955.webp",
     "Culture/Histoire/Films à (re)voir.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Handshakes - Hands On.md",
     "Attachments/image-954.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Standard Procedures.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Path of Exile 2.md",
     "Attachments/image-953.webp",
     "Attachments/image-952.webp",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",

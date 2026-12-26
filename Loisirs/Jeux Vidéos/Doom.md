@@ -6,10 +6,16 @@ type: game
 
 ## Informations Générales
 
-- **Année de sortie** : 
+- **Année de sortie** : 1993
 - **Développeur** : 
 	- Studio : 
 	- Personnalités : 
+		- [[John Carmack]] (programmation)
+		- [[John Romero]] (programmation)
+		- [[Adrian Carmack]] (graphisme) 
+		- [[Kevin Cloud]] (graphisme) 
+		- [[Tom Hall]]  (conception)
+		- [[Sandy Petersen]] (conception)
 - **Éditeur** : 
 - **Plateformes** : 
 - **Franchise** : [[Franchise Doom]]
@@ -34,7 +40,10 @@ type: game
 - **A inspiré** : 
 - **Comparable à** :
 ## Anecdotes et Curiosités
-- 
+- les bottes en peau de serpent d'[[Adrian Carmack]] ont fourni des textures
+- Le fusil BFG ainsi que certaines textures murales ont été inspirés d'un jouet Toys'R'Us également sorti en 1993
+  ![[image-960.webp|500x427]]
+- Plusieurs démons sont, eux, sculptés en pâte à modeler et photographiés sous plusieurs angles.
 ## Liens et Ressources
 
 | Description | URL |
