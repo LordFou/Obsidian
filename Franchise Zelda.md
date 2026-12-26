@@ -22,11 +22,12 @@ title:
 content:
 ```
 ## Jeux principaux
-| Titre                            | Année | Plateformes | Remarque |
-| -------------------------------- | ----- | ----------- | -------- |
-| [[Link's Awakening]]             |       |             |          |
-| [[Zelda II - Adventure of Link]] |       |             |          |
-| [[Zelda - Breath of The Wild]]   |       |             |          |
+| Titre                                       | Année | Plateformes | Remarque |
+| ------------------------------------------- | ----- | ----------- | -------- |
+| [[Link's Awakening]]                        |       |             |          |
+| [[Zelda II - Adventure of Link]]            |       |             |          |
+| [[Zelda - Breath of The Wild]]              |       |             |          |
+| [[The Legend of Zelda - Twilight Princess]] |       |             |          |
 
 
 ## Mécaniques et innovations

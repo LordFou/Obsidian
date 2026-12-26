@@ -1,7 +1,7 @@
 ---
 type: matos
 ---
-
+![[image-966.webp|500x474]]
 # Wii Wheel
 
 ## Informations principales

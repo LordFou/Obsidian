@@ -57,9 +57,26 @@
               "icon": "lucide-file",
               "title": "Wii"
             }
+          },
+          {
+            "id": "3799096f940c3a11",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wii Mini.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Wii Mini"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -93,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "MArio Ka",
+                "query": "canvas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -247,10 +264,18 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "d50e75ce8bef3223",
+  "active": "3799096f940c3a11",
   "lastOpenFiles": [
-    "Wii Wheel.md",
+    "Attachments/image-967.webp",
+    "Généalogie Nintendo.canvas",
+    "Wii Mini.md",
     "Wii.md",
+    "Franchise Zelda.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Super Mario Galaxy.md",
+    "Loisirs/Jeux Vidéos/Franchise Metroïd.md",
+    "Metroïd Prime 3 - Corruption.md",
+    "Wii Wheel.md",
+    "Attachments/image-966.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Wii Sports.md",
     "Franchise Mario.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Mario Kart Wii.md",
@@ -274,19 +299,12 @@
     "Jusant.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Vampyr.md",
     "Attachments/image-963.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Remember Me.md",
-    "Alain Damasio.md",
     "Attachments/image-962.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/007 First Light.md",
-    "Loisirs/Jeux Vidéos/Doom.md",
     "Attachments/image-961.webp",
-    "Loisirs/Jeux Vidéos/Franchise DOOM.md",
-    "Sandy Petersen.md",
     "Attachments/image-960.webp",
     "Attachments/image-959.webp",
     "Attachments/image-958.webp",
     "Attachments/image-957.webp",
-    "Attachments/image-956.webp",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Historique Jeux Vidéo.canvas",
@@ -296,7 +314,6 @@
     "Loisirs/Projet Perso",
     "Généalogie CRPG.canvas",
     "Généalogie PLATO.canvas",
-    "Généalogie des consoles de jeux vidéo.canvas",
-    "Loisirs/Jeux Vidéos/Généalogie Mr Driller.canvas"
+    "Généalogie des consoles de jeux vidéo.canvas"
   ]
 }

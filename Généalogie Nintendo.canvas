@@ -1,0 +1,58 @@
+{
+	"nodes":[
+		{
+			"id":"1295e34bf784520b",
+			"type":"text",
+			"text":"[[Wii]] (2006)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-340,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"ca0340095d11a250",
+			"type":"text",
+			"text":"[[Wii Mini]] (2013)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-220,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"e8504ce977c209d8",
+			"type":"text",
+			"text":"[[Wii U]]",
+			"styleAttributes":{},
+			"x":-260,
+			"y":-100,
+			"width":260,
+			"height":60
+		}
+	],
+	"edges":[
+		{
+			"id":"a328154a7720cbb2",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"1295e34bf784520b",
+			"fromSide":"bottom",
+			"toNode":"ca0340095d11a250",
+			"toSide":"top"
+		},
+		{
+			"id":"eb14de080cddd16a",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"ca0340095d11a250",
+			"fromSide":"bottom",
+			"toNode":"e8504ce977c209d8",
+			"toSide":"top"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
