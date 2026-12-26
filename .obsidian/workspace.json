@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Plateformes/Amiga 1200.md",
+                "file": "Commodore.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Amiga 1200"
+              "title": "Commodore"
             }
           }
         ],
@@ -249,10 +249,11 @@
   "active": "d50e75ce8bef3223",
   "lastOpenFiles": [
     "Généalogie Commodore.canvas",
+    "Amiga CD32.md",
+    "Loisirs/Jeux Vidéos/Plateformes/Amiga 1200.md",
     "Amiga 600.md",
     "Amiga 500.md",
     "Amiga 4000.md",
-    "Loisirs/Jeux Vidéos/Plateformes/Amiga 1200.md",
     "Amiga 1000.md",
     "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
     "Loisirs/Jeux Vidéos/Plateformes/Sans titre.md",
@@ -279,7 +280,6 @@
     "Attachments/image-960.webp",
     "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
     "Panic.md",
-    "Cabel Sasser.md",
     "Attachments/image-959.webp",
     "Attachments/image-958.webp",
     "Attachments/image-957.webp",

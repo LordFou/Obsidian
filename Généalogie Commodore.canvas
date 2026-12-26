@@ -49,6 +49,26 @@
 			"y":-260,
 			"width":260,
 			"height":60
+		},
+		{
+			"id":"9ea37630edbb81e2",
+			"type":"text",
+			"text":"[[Amiga CD32]] (1993) ",
+			"styleAttributes":{},
+			"x":-80,
+			"y":-120,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"08d495a0021184bd",
+			"type":"text",
+			"text":"Faillite [[Commodore]] (1994)",
+			"styleAttributes":{},
+			"x":-260,
+			"y":60,
+			"width":260,
+			"height":60
 		}
 	],
 	"edges":[
@@ -86,6 +106,24 @@
 			"fromNode":"365d0e8356b06339",
 			"fromSide":"bottom",
 			"toNode":"6a5ad7bd018fd89d",
+			"toSide":"top"
+		},
+		{
+			"id":"f38592ec65278631",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"6a5ad7bd018fd89d",
+			"fromSide":"bottom",
+			"toNode":"9ea37630edbb81e2",
+			"toSide":"top"
+		},
+		{
+			"id":"b4357a3217f93c88",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"9ea37630edbb81e2",
+			"fromSide":"bottom",
+			"toNode":"08d495a0021184bd",
 			"toSide":"top"
 		}
 	],

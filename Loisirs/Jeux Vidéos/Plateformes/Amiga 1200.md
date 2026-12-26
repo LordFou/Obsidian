@@ -23,7 +23,10 @@ type: matos
 - Divers
 	- Clavier avec pavé numérique
 - Contrôleur 
-	- IDE accueille un disque dur, le port PCMCIA et surtout le connecteur d'extension placé sous la machine ouvrent la voie aux évolutions.
+	- contrôleur IDE 
+		- disque dur
+		- port PCMCIA 
+		- connecteur d'extension placé sous la machine ouvrant la voie aux évolutions.
 - OS : 
 	- AmigaOS 3.0
 - Mascotte : 
@@ -32,9 +35,10 @@ type: matos
 {{Gros résumé sur l’histoire de la console/micro, son impact sur le marché, ses innovations, ses succès ou échecs. Parle aussi des modèles révisés et de son influence sur l’industrie.}}
 
 ## Jeux emblématiques
-- {{Titre du jeu 1 (année)}}
-- {{Titre du jeu 2 (année)}}
-- {{Titre du jeu 3 (année)}}
+- [[Alien Breed 2]] de [[Team17]]
+- [[Banshee]] de [[Core Design]]
+- Super Stardust
+- Brian the Lion
 
 ## Anecdotes et faits marquants
 - Plus ambitieux, le chipset AAA reste dans les cartons de **Commodore** et ne sortira jamais.
@@ -42,4 +46,4 @@ type: matos
 
 | Description | URL |
 | ----------- | --- |
-|             |   
+|             |     |
