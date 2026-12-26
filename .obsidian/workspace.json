@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Doom.md",
+                "file": "Loisirs/Jeux Vidéos/Sociétés/Don't Nod.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Doom"
+              "title": "Don't Nod"
             }
           },
           {
@@ -92,7 +92,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Doom",
+                "query": "Don't Nod",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -248,9 +248,17 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
-    "Attachments/image-960.webp",
-    "Loisirs/Jeux Vidéos/Franchise DOOM.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/007 First Light.md",
     "Loisirs/Jeux Vidéos/Doom.md",
+    "Attachments/image-961.webp",
+    "Loisirs/Jeux Vidéos/Franchise DOOM.md",
+    "Sandy Petersen.md",
+    "Tom Hall.md",
+    "Kevin Cloud.md",
+    "Adrian Carmack.md",
+    "John Romero.md",
+    "John Carmack.md",
+    "Attachments/image-960.webp",
     "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
     "Panic.md",
     "Cabel Sasser.md",
@@ -270,23 +278,15 @@
     "Loisirs/Sport/Sportifs/Armand Marchant.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Pragmata.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Pigeon Agents.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sanitarium.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Fakutori.md",
     "Attachments/image-957.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Beatblock.md",
-    "BubbleTabby.md",
     "Attachments/image-956.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Sandcastle.md",
     "Attachments/image-955.webp",
-    "Culture/Histoire/Films à (re)voir.md",
     "Attachments/image-954.webp",
     "Attachments/image-953.webp",
     "Attachments/image-952.webp",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Généalogie des Jeux Vidéos.canvas",
-    "Attachments/image-951.webp",
     "Historique Jeux Vidéo.canvas",
-    "Attachments/image-950.webp",
     "Culture/Médecine",
     "Historique Ordinateurs.canvas",
     "Media DB/images",

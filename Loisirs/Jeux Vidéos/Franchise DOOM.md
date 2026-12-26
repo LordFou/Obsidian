@@ -26,6 +26,9 @@ content:
 | Titre                                  | Année | Plateformes | Remarque |
 | -------------------------------------- | ----- | ----------- | -------- |
 | [[Doom]]                               | 1993  |             |          |
+| Doom II                                |       |             |          |
+| Final Doom                             |       |             |          |
+| Doom 64                                |       |             |          |
 | [[Doom ?]]                             | 2016  | PC, 3DO (!) |          |
 | [[Doom Eternal]]                       | 2018  |             |          |
 | [[Doom - The Dark Ages]]               | 2025  |             |          |
