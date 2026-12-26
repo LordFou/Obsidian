@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Les décès de sportifs.md",
+                "file": "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,8 +21,9 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Les décès de sportifs"
-            }
+              "title": "Playdate"
+            },
+            "group": "fbe5fc636e4fb860"
           },
           {
             "id": "755fdfc5f8d462a6",
@@ -57,6 +58,50 @@
               "icon": "lucide-file",
               "title": "Films à (re)voir"
             }
+          }
+        ]
+      },
+      {
+        "id": "ae23bfd37c4021a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "180d26aa1cf6326a",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graphique de Playdate"
+            },
+            "group": "fbe5fc636e4fb860"
           }
         ]
       }
@@ -247,8 +292,14 @@
   },
   "active": "0e006334f5410ddd",
   "lastOpenFiles": [
-    "Loisirs/Jeux Vidéos/Périphériques/Sans titre.md",
+    "Panic.md",
+    "Cabel Sasser.md",
+    "Loisirs/Jeux Vidéos/Plateformes/Playdate.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Time Flies.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/Herdling.md",
+    "Attachments/image-959.webp",
     "Les décès de sportifs.md",
+    "Loisirs/Jeux Vidéos/Périphériques/Sans titre.md",
     "Attachments/image-958.webp",
     "Loisirs/Sport/Sportifs/Felipe Orts LLoret.md",
     "Loisirs/Sport/Sportifs/Yordi Corsus.md",
@@ -273,19 +324,13 @@
     "Attachments/image-954.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Standard Procedures.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Path of Exile 2.md",
-    "Grinding Gear Games.md",
-    "Franchise Path Of Exile.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Path of Exile.md",
     "Attachments/image-953.webp",
     "Attachments/image-952.webp",
-    "Loisirs/Sport/Sportifs/Gerben Kuypers.md",
-    "Joris Nieuwenhuis.md",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
     "Généalogie des Jeux Vidéos.canvas",
     "Attachments/image-951.webp",
     "Historique Jeux Vidéo.canvas",
     "Attachments/image-950.webp",
-    "Attachments/image-949.webp",
     "Culture/Médecine",
     "Historique Ordinateurs.canvas",
     "Media DB/images",
