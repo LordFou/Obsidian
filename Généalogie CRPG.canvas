@@ -1,13 +1,8 @@
 {
 	"nodes":[
 		{"id":"17e7401d9450a1d4","type":"group","x":-960,"y":-560,"width":1480,"height":580,"label":"Genèse dans les universaités US"},
-		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-940,"y":-240,"width":250,"height":60},
 		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-832,"y":-440,"width":290,"height":60},
 		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-667,"y":-300,"width":250,"height":60},
-		{"id":"8ac347b43983a872","type":"text","text":"Moria (1975)","x":-345,"y":-360,"width":250,"height":60},
-		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":-345,"y":-300,"width":250,"height":60},
-		{"id":"c16180931ab96249","type":"text","text":"Oubliette (1977)","x":-345,"y":-240,"width":250,"height":60},
-		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":-345,"y":-180,"width":250,"height":60},
 		{
 			"id":"1178aec29347c572",
 			"type":"text",
@@ -18,7 +13,12 @@
 			"width":200,
 			"height":60
 		},
-		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974) => ==🔴Premier RPG de l'histoire==","x":-880,"y":-540,"width":387,"height":60}
+		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974) => ==🔴Premier RPG de l'histoire==","x":-880,"y":-540,"width":387,"height":60},
+		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":40,"y":-300,"width":250,"height":60},
+		{"id":"c16180931ab96249","type":"text","text":"Oubliette (1977)","x":40,"y":-240,"width":250,"height":60},
+		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":40,"y":-180,"width":250,"height":60},
+		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-936,"y":-300,"width":250,"height":60},
+		{"id":"8ac347b43983a872","type":"text","text":"[[Moria]] (1975) => Premier MMORPG (?)","x":-392,"y":-410,"width":345,"height":60}
 	],
 	"edges":[
 		{"id":"4578f7b50d8f63db","fromNode":"a480e92535801819","fromSide":"bottom","toNode":"60ef1676bbe2ae7b","toSide":"top"},
@@ -44,7 +44,7 @@
 			"color":"3"
 		},
 		{
-			"id":"049c38a728892b69",
+			"id":"73b7df2c42551ffc",
 			"styleAttributes":{"arrow":"circle","path":"dotted"},
 			"toFloating":false,
 			"fromFloating":false,

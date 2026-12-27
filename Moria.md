@@ -13,7 +13,7 @@ type: game
 - **Éditeur** : 
 - **Plateformes** : 
 - **Franchise** : 
-- **Genre** : 
+- **Genre** : [[RPG]], [[MMORPG]]
 - **Résumé** :  
 
 ## Détails Techniques
@@ -22,7 +22,7 @@ type: game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 - **Gameplay** :
-	- 4 stats qui sont sur une échelle de 0 à 100, on les augmente via l'appartenance à une guilde et en payant l'accès au rang supérieur
+	- 4 caractéristiques de personnage qui évoluent sur une échelle de 0 à 100, on les augmente via l'appartenance à une guilde et en payant l'accès au rang supérieur
 		- Ruse => attaque critique
 		- Piété => pour contrer certains ennemis
 		- Honneur (Gulde des Chevaliers) => attaque physique
@@ -31,6 +31,10 @@ type: game
 		- Armes
 		- Eau 
 		- Nourriture
+	- On peut mourir de soif et de faim ([[Survie]])
+	- On peut grouper avec 10 personnes à travers le monde !! Premier MMORPG (?)
+	- Le monde est énorme avec une grande ville et plus de 200 régions 
+	- Pas de but final, c'est plutôt un jeu bac à sable à explorer
 - **Durée estimée** : 
 
 ## Histoire et Univers

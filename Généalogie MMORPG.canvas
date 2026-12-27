@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{
+			"id":"683f383b3d0af339",
+			"type":"text",
+			"text":"Mainframe [[PLATO]]",
+			"styleAttributes":{"shape":"pill"},
+			"x":-288,
+			"y":-400,
+			"width":200,
+			"height":60
+		},
+		{"id":"62e243458361f8d0","type":"text","text":"[[Moria]] (1975)","x":-274,"y":-280,"width":172,"height":60}
+	],
+	"edges":[
+		{
+			"id":"ce2c01cb92abd159",
+			"styleAttributes":{"arrow":"circle","path":"dotted"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"683f383b3d0af339",
+			"fromSide":"bottom",
+			"toNode":"62e243458361f8d0",
+			"toSide":"top",
+			"color":"3"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

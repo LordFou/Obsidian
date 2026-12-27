@@ -26,8 +26,8 @@ type: game
 - **Gameplay** :
 	- But : amassez 20k XP
 		- Si vous mourrez, votre personnage est supprimé
-		- Si vous réussissez, votre nom est ajouté au Hall of Fame
-	- Fiche Perso
+		- Si vous réussissez, votre nom est ajouté au [[Hall of Fame]]
+	- Caractéristiques personnage
 		- Force
 		- Dextérité
 		- Constitution

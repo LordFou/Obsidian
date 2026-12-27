@@ -91,9 +91,26 @@
               "icon": "lucide-file",
               "title": "Moria"
             }
+          },
+          {
+            "id": "9cc2b725ed69f99c",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Généalogie MMORPG.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie MMORPG"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -281,17 +298,19 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "1700ef0a6c41e554",
+  "active": "9cc2b725ed69f99c",
   "lastOpenFiles": [
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+    "Généalogie CRPG.canvas",
     "Moria.md",
+    "Généalogie MMORPG.canvas",
+    "The Dungeon (pedit5).md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
     "Attachments/image-984.webp",
     "Attachments/image-983.webp",
     "Attachments/image-982.webp",
     "Attachments/image-981.webp",
     "Attachments/image-980.webp",
     "Attachments/image-979.webp",
-    "Généalogie CRPG.canvas",
     "m119h.md",
     "Généalogie Nintendo.canvas",
     "Gilles Thomas.md",
@@ -319,7 +338,6 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Cat Isle.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Find My Frogs - Branches.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Moves Of The Diamond Hand.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Elfie - A Sand Plan.md",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
@@ -329,7 +347,6 @@
     "Historique Ordinateurs.canvas",
     "Media DB/images",
     "Loisirs/Projet Perso",
-    "Généalogie PLATO.canvas",
-    "Généalogie des consoles de jeux vidéo.canvas"
+    "Généalogie PLATO.canvas"
   ]
 }
