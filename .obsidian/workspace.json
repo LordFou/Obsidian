@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Gilles Thomas.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Gilles Thomas"
+              "title": "dnd"
             }
           },
           {
@@ -64,19 +64,19 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Généalogie Nintendo.canvas",
+                "file": "Généalogie CRPG.canvas",
                 "viewState": {
-                  "x": -542,
-                  "y": -262,
-                  "zoom": 0
+                  "x": -440.84041064145987,
+                  "y": -144.83803766437958,
+                  "zoom": -0.07497147929408576
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Généalogie Nintendo"
+              "title": "Généalogie CRPG"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Krzysztof Ratajski",
+                "query": "canvas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -264,8 +264,11 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "245850f62a8cdb3b",
+  "active": "3799096f940c3a11",
   "lastOpenFiles": [
+    "Généalogie Nintendo.canvas",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+    "Gilles Thomas.md",
     "Loisirs/Sport/Sportifs/Emiel Verstrynge.md",
     "Tibor Del Grosso.md",
     "Loisirs/Sport/Sportifs/Wout Van Aert.md",
@@ -297,12 +300,8 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/[Redacted] The Safehouse.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Cloudscrapers.md",
     "Attachments/image-971.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/After the Wane.md",
-    "Nova-box.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Monk Took Book.md",
     "Attachments/image-970.webp",
     "Attachments/image-969.webp",
-    "Généalogie Nintendo.canvas",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
