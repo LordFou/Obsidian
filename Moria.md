@@ -45,6 +45,7 @@ type: game
 - **Thèmes abordés** : 
 - **Influencé par** :
 - **A inspiré** : 
+	- [[Oubliette]]
 - **Comparable à** :
 ## Anecdotes et Curiosités
 - Aucun rapport direct avec le [[Seigneur des anneaux]]

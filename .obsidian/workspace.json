@@ -8,37 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "755fdfc5f8d462a6",
+            "id": "9cc2b725ed69f99c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Sociétés/Westwood Studios.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Généalogie MMORPG.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Westwood Studios"
-            }
-          },
-          {
-            "id": "1a806bdb535ec0a3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Culture/Histoire/Films à (re)voir.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Films à (re)voir"
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie MMORPG"
             }
           },
           {
@@ -93,24 +76,24 @@
             }
           },
           {
-            "id": "9cc2b725ed69f99c",
+            "id": "a07adc45b7478709",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie MMORPG.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "Oubliette.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie MMORPG"
+              "icon": "lucide-file",
+              "title": "Oubliette"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -298,13 +281,14 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "9cc2b725ed69f99c",
+  "active": "a07adc45b7478709",
   "lastOpenFiles": [
-    "Généalogie CRPG.canvas",
     "Moria.md",
+    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+    "Oubliette.md",
+    "Généalogie CRPG.canvas",
     "Généalogie MMORPG.canvas",
     "The Dungeon (pedit5).md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
     "Attachments/image-984.webp",
     "Attachments/image-983.webp",
     "Attachments/image-982.webp",
@@ -337,7 +321,6 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Dreadline Express.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Cat Isle.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Find My Frogs - Branches.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Moves Of The Diamond Hand.md",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
