@@ -59,16 +59,16 @@
             }
           },
           {
-            "id": "3799096f940c3a11",
+            "id": "b8bed35747e891b9",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
                 "file": "Généalogie CRPG.canvas",
                 "viewState": {
-                  "x": -440.84041064145987,
-                  "y": -144.83803766437958,
-                  "zoom": -0.07497147929408576
+                  "x": -220,
+                  "y": -270,
+                  "zoom": -0.3985896577942072
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -264,10 +264,12 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "3799096f940c3a11",
+  "active": "b8bed35747e891b9",
   "lastOpenFiles": [
-    "Généalogie Nintendo.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+    "m119h.md",
+    "Généalogie CRPG.canvas",
+    "Généalogie Nintendo.canvas",
     "Gilles Thomas.md",
     "Loisirs/Sport/Sportifs/Emiel Verstrynge.md",
     "Tibor Del Grosso.md",
@@ -298,7 +300,6 @@
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Elfie - A Sand Plan.md",
     "Attachments/image-972.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/[Redacted] The Safehouse.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Cloudscrapers.md",
     "Attachments/image-971.webp",
     "Attachments/image-970.webp",
     "Attachments/image-969.webp",
@@ -311,7 +312,6 @@
     "Historique Ordinateurs.canvas",
     "Media DB/images",
     "Loisirs/Projet Perso",
-    "Généalogie CRPG.canvas",
     "Généalogie PLATO.canvas",
     "Généalogie des consoles de jeux vidéo.canvas"
   ]

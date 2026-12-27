@@ -1,14 +1,24 @@
 {
 	"nodes":[
-		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974) => ==🟡Premier RPG de l'histoire==","x":-848,"y":-600,"width":348,"height":80,"color":"3"},
-		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-1007,"y":-140,"width":250,"height":60},
-		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-677,"y":-249,"width":250,"height":60},
-		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-845,"y":-400,"width":290,"height":60},
-		{"id":"8ac347b43983a872","type":"text","text":"Moria (1975)","x":-677,"y":-80,"width":250,"height":60},
-		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":-677,"y":20,"width":250,"height":60},
-		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":-677,"y":220,"width":250,"height":60},
-		{"id":"c16180931ab96249","type":"text","text":"Oubliette (1977)","x":-677,"y":120,"width":250,"height":60},
-		{"id":"1178aec29347c572","type":"text","text":"Mainframe [[PLATO]]","x":-240,"y":-600,"width":200,"height":60}
+		{"id":"17e7401d9450a1d4","type":"group","x":-960,"y":-560,"width":1480,"height":580,"label":"Genèse dans les universaités US"},
+		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-940,"y":-240,"width":250,"height":60},
+		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974) => ==🔴Premier RPG de l'histoire==","x":-861,"y":-540,"width":348,"height":60},
+		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-832,"y":-440,"width":290,"height":60},
+		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-667,"y":-300,"width":250,"height":60},
+		{"id":"8ac347b43983a872","type":"text","text":"Moria (1975)","x":-345,"y":-360,"width":250,"height":60},
+		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":-345,"y":-300,"width":250,"height":60},
+		{"id":"c16180931ab96249","type":"text","text":"Oubliette (1977)","x":-345,"y":-240,"width":250,"height":60},
+		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":-345,"y":-180,"width":250,"height":60},
+		{
+			"id":"1178aec29347c572",
+			"type":"text",
+			"text":"Mainframe [[PLATO]]",
+			"styleAttributes":{"shape":"pill"},
+			"x":-320,
+			"y":-540,
+			"width":200,
+			"height":60
+		}
 	],
 	"edges":[
 		{"id":"4578f7b50d8f63db","fromNode":"a480e92535801819","fromSide":"bottom","toNode":"60ef1676bbe2ae7b","toSide":"top"},
@@ -21,6 +31,28 @@
 			"fromSide":"bottom",
 			"toNode":"a480e92535801819",
 			"toSide":"top"
+		},
+		{
+			"id":"13987c0c6574fc2e",
+			"styleAttributes":{"path":"dotted","arrow":"circle"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"1178aec29347c572",
+			"fromSide":"left",
+			"toNode":"f8ee28f98e28600d",
+			"toSide":"right",
+			"color":"3"
+		},
+		{
+			"id":"049c38a728892b69",
+			"styleAttributes":{"arrow":"circle","path":"dotted"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"1178aec29347c572",
+			"fromSide":"bottom",
+			"toNode":"8ac347b43983a872",
+			"toSide":"top",
+			"color":"3"
 		}
 	],
 	"metadata":{
