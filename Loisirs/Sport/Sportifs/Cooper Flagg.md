@@ -23,7 +23,7 @@ type: personne
 Décrire le style de jeu, les points forts/faibles, les particularités.
 
 # Records et Faits Marquants  
-- Plus jeune joueur de l'histoire de la NBA à inscrire au moins 40 points et délivrer au moins 15 passes au cours d'un match
+- Plus jeune joueur de l'histoire de la NBA à inscrire au moins 40 points et délivrer au moins 15 passes au cours d'un match (20 ans ?)
 # Controverses ou Événements Importants  
 Évoquer les polémiques ou moments clés de sa carrière.
 
