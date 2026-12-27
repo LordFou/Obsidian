@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Culture/Histoire/Guerres dans le monde.md",
+                "file": "Politique.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Guerres dans le monde"
+              "title": "Politique"
             }
           },
           {
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Guerre",
+                "query": "Politique",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -266,6 +266,7 @@
   },
   "active": "d50e75ce8bef3223",
   "lastOpenFiles": [
+    "Culture/Histoire/Guerres dans le monde.md",
     "Attachments/image-977.webp",
     "Loisirs/Sport/Sportifs/Cooper Flagg.md",
     "Attachments/image-976.webp",
@@ -301,7 +302,6 @@
     "Wii.md",
     "Généalogie Nintendo.canvas",
     "Wii Mini.md",
-    "Attachments/image-967.webp",
     "Franchise Zelda.md",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",

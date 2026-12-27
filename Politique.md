@@ -9,3 +9,9 @@
 
 # A surveiller
 - Qui va réellement tenir compte de l'incendie des Fagnes ?
+  
+# International
+
+| Pays   | Parti(s) au pouvoir | Représentant du Pays | Tendance | Dernières élections | Prochaines élections |
+| ------ | ------------------- | -------------------- | -------- | ------------------- | -------------------- |
+| Serbie | Liste étudiante     | Radomir Saicic       |          |                     |                      |

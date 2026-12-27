@@ -11,6 +11,8 @@
 		- La Russie connaît une des plus grandes pénuries à ce jour et les longues files aux pompes se multiplient.
 - Décembre 2026
 	- On ne parle plus de ligne de front mais de zone de front à cause de l'utilisation des drones.
+	- 12 déc : explosion d'une usine d’armement en serbie => 20 morts (russie soupçonnée)
+	- 13 déc : La russie envoie beaucoup d'avions dans l'enclave de Kaliningrad [RTBF](https://www.rtbf.be/article/de-nombreux-avions-militaires-russes-atterrissent-a-kaliningrad-un-message-de-poutine-a-la-patrie-et-a-l-otan-11830319)
 	- un objet non identifié abattu mercredi par la Finlande au-dessus de son territoire était bien un missile de croisière russe Kh-101 après une enquête technique. ([Wiki](https://fr.wikipedia.org/wiki/Kh-101)) ([Article RTBF](https://www.rtbf.be/article/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-11835157))
 	  ![[image-977.webp|306x910]]
 
