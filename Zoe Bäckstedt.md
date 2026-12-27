@@ -21,6 +21,7 @@ type: personne
 | 2026  | [[Tour de Suisse]] - 3e étape                            | ==1ière== |          |
 | 2026  | [[Baloise Ladies Tour]] - Classement final               | ==1ière== |          |
 | 2026  | [[Championnat du Monde de Cyclisme\|Champ. Monde]] - CLM | 2e 🥈     |          |
+| 2026  | CXWorldCup - 6e Manche - Gavere (Belgique)               | 2e        |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

@@ -51,6 +51,7 @@ type: personne
 | 2026  | CXWorldCup - 5e Manche - Coxyde (Belgique)                               | 3e             |          |
 | 2026  | Trophée X2O - 4e manche - Plage Cross (Hofstade)                         | ==🟡1ière==    |          |
 | 2026  | Trophée X2O - 5e manche - Loenhout                                       | ==🟡1ière==    |          |
+| 2026  | CXWorldCup - 6e Manche - Gavere (Belgique)                               | 3e             |          |
 
 
 # Style et Caractéristiques
