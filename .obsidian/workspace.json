@@ -74,9 +74,26 @@
               "icon": "lucide-layout-dashboard",
               "title": "Généalogie CRPG"
             }
+          },
+          {
+            "id": "1700ef0a6c41e554",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Moria.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Moria"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -264,11 +281,15 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "b8bed35747e891b9",
+  "active": "1700ef0a6c41e554",
   "lastOpenFiles": [
+    "Attachments/image-981.webp",
+    "Attachments/image-980.webp",
+    "Attachments/image-979.webp",
+    "Moria.md",
+    "Généalogie CRPG.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
     "m119h.md",
-    "Généalogie CRPG.canvas",
     "Généalogie Nintendo.canvas",
     "Gilles Thomas.md",
     "Loisirs/Sport/Sportifs/Emiel Verstrynge.md",
@@ -299,10 +320,7 @@
     "Attachments/image-973.webp",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Elfie - A Sand Plan.md",
     "Attachments/image-972.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/[Redacted] The Safehouse.md",
     "Attachments/image-971.webp",
-    "Attachments/image-970.webp",
-    "Attachments/image-969.webp",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
