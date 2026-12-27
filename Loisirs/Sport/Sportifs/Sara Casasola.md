@@ -25,6 +25,7 @@ type: personne
 | 2026  | CXWorldCup - 5e Manche - Coxyde (Belgique)          | ==🟡1ière== |          |
 | 2026  | Trophée X2O - 5e manche - Loenhout                  | 2e          |          |
 | 2026  | CXWorldCup - 6e Manche - Gavere (Belgique)          | ==🟡1ière== |          |
+| 2026  | CXWorldCup - 7e Manche - Namur (Belgique)           | 2e          |          |
 
 # Style et Caractéristiques  
 Décrire le style de jeu, les points forts/faibles, les particularités.

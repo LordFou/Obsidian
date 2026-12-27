@@ -87,6 +87,11 @@ date: Décembre 2026
 title: Fin de sprint
 content: Le sprinteur sud-africain [[Clarence Munyai]], recordman national du 200 m, est décédé à 28 ans. Les causes du décès ne sont pas encore connues.
 ![[image-958.webp|500x281]]
+
+date: Décembre 2026
+title: Crise Cardiaque
+content: L'ancien triple sauteur russe [[Lyukman Adams]] est décédé à l'âge de 38 ans d'une crise cardiaque.
+![[image-978.webp|500x281]]
 ```
 
 

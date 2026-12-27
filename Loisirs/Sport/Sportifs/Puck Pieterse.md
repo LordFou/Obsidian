@@ -23,6 +23,7 @@ type: personne
 | 2026  | [[Tour de France]] - Maillot Montagne                        | ==1ière== |          |
 | 2026  | [[Championnat d'Europe de Cyclisme\|Champ. Europe]] - Course | 2e        |          |
 | 2026  | [[Superprestige]] - Heusden-Zolder                           | 2e        |          |
+| 2026  | [[CXWorldCup]] - 7e Manche - Namur (Belgique)                | 3e        |          |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.
