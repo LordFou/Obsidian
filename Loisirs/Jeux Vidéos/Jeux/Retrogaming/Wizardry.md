@@ -1,16 +1,17 @@
 ---
 type: game
 ---
-
+![[Pasted image 20250328001341.png]]
 # Wizardry
 
-![[Pasted image 20250328001341.png]]
 ## Informations Générales
 
 - **Année de sortie** : [[1981]]
 - **Développeur** : 
 	- Studio : [[Sir-Tech]]
 	- Personnalités : 
+		- [[Andrew Greenberg]]
+		- [[Robert Woodhead]]
 - **Éditeur** : 
 - **Plateformes** : [[Apple II]]
 - **Genre** : [[RPG]]
@@ -35,5 +36,6 @@ type: game
 ## Anecdotes et Curiosités
 - Pas moins de 7 suites !
 - Impact déterminant au japon pour la suite de l'histoire des RPG
+- Les concepteurs du jeu ont été accusés de plagiat sur le jeu [[Oubliette]] par de nombreux utilisateurs des mainframes [[PLATO]]
 ## Liens et Ressources
 - 

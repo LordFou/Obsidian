@@ -43,6 +43,7 @@ type: game
 	- [[Moria]]
 	- [[Lord Foul's Bane]] (une nouvelle Fantasy de [[Stephen R. Donaldson]]) (1977)
 - **A inspiré** : 
+	- [[Wizardry]] (les concepteurs étaient de grands utilisateurs de la plateforme [[PLATO]])
 - **Comparable à** :
 ## Anecdotes et Curiosités
 - 

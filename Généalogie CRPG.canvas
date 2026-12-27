@@ -14,11 +14,41 @@
 			"height":60
 		},
 		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974) => ==🔴Premier RPG de l'histoire==","x":-880,"y":-540,"width":387,"height":60},
-		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":40,"y":-300,"width":250,"height":60},
-		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":40,"y":-180,"width":250,"height":60},
 		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-936,"y":-300,"width":250,"height":60},
 		{"id":"8ac347b43983a872","type":"text","text":"[[Moria]] (1975) => Premier MMORPG (?)","x":-392,"y":-410,"width":345,"height":60},
-		{"id":"c16180931ab96249","type":"text","text":"[[Oubliette]] (1977)","x":-344,"y":-300,"width":250,"height":60}
+		{"id":"c16180931ab96249","type":"text","text":"[[Oubliette]] (1977)","x":-310,"y":-300,"width":184,"height":60},
+		{
+			"id":"0edf543db981226a",
+			"type":"text",
+			"text":"[[Wizardry]] (1981)",
+			"styleAttributes":{},
+			"x":-493,
+			"y":-120,
+			"width":189,
+			"height":60
+		},
+		{
+			"id":"83349462dae2750d",
+			"type":"text",
+			"text":"Mordor - Depths of Dejenol (1995)",
+			"styleAttributes":{},
+			"x":-280,
+			"y":-120,
+			"width":300,
+			"height":60
+		},
+		{"id":"d6fad7906af3c481","type":"text","text":"Futurewar (1977)","x":200,"y":-530,"width":250,"height":60},
+		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":200,"y":-410,"width":250,"height":60},
+		{
+			"id":"7093ce7641361a3f",
+			"type":"text",
+			"text":"Demise - Rise of the Ku'tan (1999)",
+			"styleAttributes":{},
+			"x":40,
+			"y":-120,
+			"width":285,
+			"height":60
+		}
 	],
 	"edges":[
 		{"id":"4578f7b50d8f63db","fromNode":"a480e92535801819","fromSide":"bottom","toNode":"60ef1676bbe2ae7b","toSide":"top"},
@@ -61,6 +91,15 @@
 			"fromNode":"8ac347b43983a872",
 			"fromSide":"bottom",
 			"toNode":"c16180931ab96249",
+			"toSide":"top"
+		},
+		{
+			"id":"dc0cf74c0441a405",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"c16180931ab96249",
+			"fromSide":"bottom",
+			"toNode":"0edf543db981226a",
 			"toSide":"top"
 		}
 	],
