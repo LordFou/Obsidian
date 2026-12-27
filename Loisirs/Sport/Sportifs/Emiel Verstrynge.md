@@ -13,14 +13,15 @@ type: personne
 - **Période d’activité** :  
 
 # Palmarès et Distinctions
-| Année | Compétition                               | Résultat | Remarque                          |
-| ----- | ----------------------------------------- | -------- | --------------------------------- |
-| 2025  | X2O - 6e manche - Cross Baal              | 2e       | Derrière [[Mathieu van der Poel]] |
-|       |                                           |          |                                   |
-| 2026  | [[Championnat de Belgique de Cyclocross]] | 2e       | Derrière [[Thibau Nys]]           |
-| 2026  | [[Amstel Gold Race]]                      | 5e       |                                   |
-| 2026  | [[Liège-Bastogne-Liège]]                  | 4e       |                                   |
-| 2026  | [[Tour de Suisse]] - 2e étape             | 7e       |                                   |
+| Année | Compétition                                   | Résultat | Remarque                          |
+| ----- | --------------------------------------------- | -------- | --------------------------------- |
+| 2025  | X2O - 6e manche - Cross Baal                  | 2e       | Derrière [[Mathieu van der Poel]] |
+|       |                                               |          |                                   |
+| 2026  | [[Championnat de Belgique de Cyclocross]]     | 2e       | Derrière [[Thibau Nys]]           |
+| 2026  | [[Amstel Gold Race]]                          | 5e       |                                   |
+| 2026  | [[Liège-Bastogne-Liège]]                      | 4e       |                                   |
+| 2026  | [[Tour de Suisse]] - 2e étape                 | 7e       |                                   |
+| 2026  | [[CXWorldCup]] - 7e Manche - Namur (Belgique) | 3e       |                                   |
 
 # Style et Caractéristiques
 Décrire le style de jeu, les points forts/faibles, les particularités.

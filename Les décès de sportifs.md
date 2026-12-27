@@ -90,7 +90,7 @@ content: Le sprinteur sud-africain [[Clarence Munyai]], recordman national du 20
 
 date: Décembre 2026
 title: Crise Cardiaque
-content: L'ancien triple sauteur russe [[Lyukman Adams]] est décédé à l'âge de 38 ans d'une crise cardiaque.
+content: L'ancien triple sauteur russe [[Lyukman Adams]] est décédé à l'âge de 38 ans d'une crise cardiaque. En 2019, le tribunal arbitral du sport (TAS) lui avait infligé une suspension de quatre ans et tous ses résultats obtenus entre juillet 2012 et septembre 2014 avaient été annulés. Adams avait été condamné, avec onze compatriotes, sur base du rapport du professeur canadien **Richard McLaren** sur le dopage institutionnalisé en Russie.
 ![[image-978.webp|500x281]]
 ```
 

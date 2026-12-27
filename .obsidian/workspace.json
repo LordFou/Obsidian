@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Les décès de sportifs.md",
+                "file": "Gilles Thomas.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Les décès de sportifs"
+              "title": "Gilles Thomas"
             }
           },
           {
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Décès",
+                "query": "Krzysztof Ratajski",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -264,10 +264,14 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "d50e75ce8bef3223",
+  "active": "245850f62a8cdb3b",
   "lastOpenFiles": [
-    "Attachments/image-978.webp",
+    "Loisirs/Sport/Sportifs/Emiel Verstrynge.md",
+    "Tibor Del Grosso.md",
+    "Loisirs/Sport/Sportifs/Wout Van Aert.md",
     "Loisirs/Sport/Sportifs/Puck Pieterse.md",
+    "Les décès de sportifs.md",
+    "Attachments/image-978.webp",
     "CXWorldCup.md",
     "Loisirs/Sport/Sportifs/Sara Casasola.md",
     "Lucinda Brand.md",
@@ -276,8 +280,6 @@
     "Attachments/image-977.webp",
     "Loisirs/Sport/Sportifs/Cooper Flagg.md",
     "Attachments/image-976.webp",
-    "Loisirs/Sport/Sportifs/Wout Van Aert.md",
-    "Tibor Del Grosso.md",
     "Thibau Nys.md",
     "Loisirs/Sport/Sportifs/Mathieu van der Poel.md",
     "Zoe Bäckstedt.md",
@@ -299,9 +301,7 @@
     "Nova-box.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/Monk Took Book.md",
     "Attachments/image-970.webp",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Looking For Fael.md",
     "Attachments/image-969.webp",
-    "Attachments/image-968.webp",
     "Généalogie Nintendo.canvas",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
