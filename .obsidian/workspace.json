@@ -45,17 +45,17 @@
             "id": "b8bed35747e891b9",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie CRPG.canvas",
-                "viewState": {
-                  "x": -220,
-                  "y": -270,
-                  "zoom": -0.3985896577942072
-                }
+                "file": "Futurewar.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie CRPG"
+              "icon": "lucide-file",
+              "title": "Futurewar"
             }
           },
           {
@@ -283,9 +283,9 @@
   },
   "active": "b8bed35747e891b9",
   "lastOpenFiles": [
+    "Généalogie CRPG.canvas",
     "Futurewar.md",
     "Star Wars.md",
-    "Généalogie CRPG.canvas",
     "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Wizardry.md",
     "Moria.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
@@ -320,7 +320,6 @@
     "Loisirs/Sport/Sportifs/Mathieu van der Poel.md",
     "Zoe Bäckstedt.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/500 FINGER FILLET.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/Hermit and Pig.md",
     "Attachments/image-975.webp",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",

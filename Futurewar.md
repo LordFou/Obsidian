@@ -13,8 +13,8 @@ type: game
 - **Éditeur** : 
 - **Plateformes** : [[PLATO]]
 - **Franchise** : 
-- **Genre** : 
-- **Résumé** :  
+- **Genre** : [[RPG]], [[MMORPG]]
+- **Résumé** :  le jeu envoie les joueurs dans le futur lointain de 2020 (!!). Une guerre nucléaire à détruit la terre et a créé une armée de mutants. Vous devez toujours explorer des donjons mais avec quelques twists (comme éviter de marcher sur une mine ou être empoisonné par l'air ambiant)
 
 ## Détails Techniques
 - **Moteur de jeu** : 
@@ -22,6 +22,20 @@ type: game
 - **Audio** : (Type de musique, Bande-son notable)
 - **Réception critique** : (Notes, Awards, Réactions de la presse)
 - **Gameplay** :
+	- Choix parmi 5 équipes qui ont chacune leur point de départ et bonus
+		- Les Américains
+		- Les Guérilléros
+		- Les Barbares
+		- Les Martiens
+		- Les Cyborgs
+	- 8 classes
+		- Soldat
+		- Médecins
+		- Espion
+		- Prêtre
+		- ...
+	- Vous avez un radar qui détecte les joueurs et les ennemis
+
 - **Durée estimée** : 
 
 ## Histoire et Univers

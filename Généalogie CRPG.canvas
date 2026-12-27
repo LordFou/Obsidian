@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id":"17e7401d9450a1d4","type":"group","x":-960,"y":-560,"width":1480,"height":400,"label":"Genèse dans les universaités US"},
+		{"id":"17e7401d9450a1d4","type":"group","x":-960,"y":-560,"width":1480,"height":360,"color":"#1250a1","label":"Genèse dans les universaités US"},
 		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-832,"y":-440,"width":290,"height":60},
 		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-667,"y":-300,"width":250,"height":60},
 		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974) => ==🔴Premier RPG de l'histoire==","x":-880,"y":-540,"width":387,"height":60},
@@ -24,8 +24,8 @@
 			"type":"text",
 			"text":"[[Mordor - Depths of Dejenol]] (1995)",
 			"styleAttributes":{},
-			"x":-441,
-			"y":40,
+			"x":-442,
+			"y":-60,
 			"width":300,
 			"height":60
 		},
@@ -34,8 +34,8 @@
 			"type":"text",
 			"text":"[[Demise - Rise of the Ku'tan]] (1999)",
 			"styleAttributes":{},
-			"x":-99,
-			"y":40,
+			"x":-100,
+			"y":-60,
 			"width":285,
 			"height":60
 		},
@@ -44,8 +44,8 @@
 			"type":"text",
 			"text":"[[Wizardry]] (1981)",
 			"styleAttributes":{},
-			"x":-686,
-			"y":40,
+			"x":-687,
+			"y":-60,
 			"width":189,
 			"height":60
 		}
@@ -105,19 +105,28 @@
 			"color":"3"
 		},
 		{
-			"id":"35c43076408bca50",
+			"id":"682018f820b9d8d1",
 			"styleAttributes":{},
 			"toFloating":false,
-			"fromNode":"17e7401d9450a1d4",
+			"fromNode":"c16180931ab96249",
+			"fromSide":"bottom",
+			"toNode":"0edf543db981226a",
+			"toSide":"top"
+		},
+		{
+			"id":"49c29200d04c6d40",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"c16180931ab96249",
 			"fromSide":"bottom",
 			"toNode":"83349462dae2750d",
 			"toSide":"top"
 		},
 		{
-			"id":"832365f2ecc6873a",
+			"id":"91b43cc68b89707f",
 			"styleAttributes":{},
 			"toFloating":false,
-			"fromNode":"17e7401d9450a1d4",
+			"fromNode":"c16180931ab96249",
 			"fromSide":"bottom",
 			"toNode":"7093ce7641361a3f",
 			"toSide":"top"
