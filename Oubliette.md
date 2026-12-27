@@ -46,7 +46,7 @@ type: game
 	- [[Wizardry]] (les concepteurs étaient de grands utilisateurs de la plateforme [[PLATO]])
 - **Comparable à** :
 ## Anecdotes et Curiosités
-- 
+- Il existe une version [[Androïd]] et une version [[IPhone]]
 ## Liens et Ressources
 
 | Description | URL       |
