@@ -12,6 +12,6 @@
   
 # International
 
-| Pays   | Parti(s) au pouvoir | Représentant du Pays | Tendance | Dernières élections | Prochaines élections |
-| ------ | ------------------- | -------------------- | -------- | ------------------- | -------------------- |
-| Serbie | Liste étudiante     | Radomir Saicic       |          |                     |                      |
+| Pays   | Parti(s) au pouvoir | Représentant du Pays | Tendance | Dernières élections | Prochaines élections | Remarques                                    |
+| ------ | ------------------- | -------------------- | -------- | ------------------- | -------------------- | -------------------------------------------- |
+| Serbie | Liste étudiante     | Radomir Saicic       | ?        | 27/12/2026          | ?                    | Boycott du président sortant et de son parti |
