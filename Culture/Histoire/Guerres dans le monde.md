@@ -56,4 +56,16 @@
 
 # Israël / Palestine
 - Après un attentat et une prise de nombreux otages par les terroristes du [[Hamas]] (tout a fait condamnable hein), Israël s'est lancé dans une guerre et surtout dans une surenchère qui aujourd'hui pousse le gouvernement israëlien à un véritable [[Génocide Palestinien]]
-- 
+
+# USA vs Venezuela
+- Janvier 2026
+	- Les forces US envahissent le Venezuela et capture [[Nicolas Maduro]] qui se retrouve extradé et emprisonné aux états unis.
+	- Ils prennent le contrôle des exportations de pétrole et laisse le pouvoir à la vice présidente [[Delcy Rodriguez]]  
+
+# USA vs Cuba
+
+- Novembre - Décembre2026
+	- Menaces de Trump envers Cuba
+	- Mouvements des troupes de la Navy vers Cuba (22 avions ravitailleurs)
+- 28 déc 2026 : 
+	- Attaque ciblée sur un port par des F-35 américains afin de détruire le programme de drones et de missiles cubains (en cours)
