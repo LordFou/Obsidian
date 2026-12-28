@@ -10,6 +10,7 @@ type: game
 - **Développeur** : 
 	- Studio : 
 	- Personnalités : 
+		- 
 - **Éditeur** : 
 - **Plateformes** : [[PLATO]]
 - **Franchise** : 
@@ -39,7 +40,9 @@ type: game
 - **A inspiré** : 
 - **Comparable à** :
 ## Anecdotes et Curiosités
-- 
+- C'est un des derniers gros RPG du mainframe [[PLATO]] qui est une sorte de résumé et d'améliorations de tous les jeux précédents sur ce système.
+- Selon [[Richard Bartle]], 6% du temps total passé sur un mainframe [[PLATO]] a été passé sur ce jeu entre 1978 et 1985. Il fallait une équipe de volontaires pour aider à faire tout tourner comme des GM dans un MMORPG récent.
+- Il a été mis à jour jusqu'en 1995 et a encore une certaine popularité aujourd'hui.
 ## Liens et Ressources
 
 | Description | URL       |
