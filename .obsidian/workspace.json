@@ -49,9 +49,9 @@
               "state": {
                 "file": "Généalogie CRPG.canvas",
                 "viewState": {
-                  "x": -165.75052566533907,
-                  "y": 219.68044029064367,
-                  "zoom": -0.3985896577942072
+                  "x": 79.76063100068231,
+                  "y": 189.34161089787784,
+                  "zoom": -0.7319229911275404
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -260,11 +260,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 341.5
+    "width": 322.5
   },
   "left-ribbon": {
     "hiddenItems": {
