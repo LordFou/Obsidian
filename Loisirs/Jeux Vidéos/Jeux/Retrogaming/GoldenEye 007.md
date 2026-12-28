@@ -27,6 +27,7 @@ type: game
 	- Niveau réalistes et crédibles, on a l'impression d'y être (JV)
 	- 7/10 ([[Mark Edmonds]] un des développeurs vétéran du jeu)
 	- Meilleur FPS sur [[Nintendo 64]] ([[Recalbox]])
+	- 8 millions de vente => plus gros succès pour la [[Nintendo 64]]
 - **Gameplay** :
 - **Durée estimée** : 
 
@@ -43,6 +44,7 @@ type: game
 	- Le film [[Film - Golden Eye]]
 	- Le film [[Heat|Heat]]
 	- [[Virtua Cop]] pour le système de visée au pixel près
+	- [[Doom]]
 - **A inspiré** : 
 	- Alors que Quake fige un genre de FPS, [[GoldenEye 007]] crée un nouveau style de FPS infiltration et espionnage, pas juste un shooter. ==D'après JV, le jeu donne le "la" pour les 17 années à venir au moins (1997 -> ...)==
 - **Comparable à** :
@@ -66,7 +68,8 @@ type: game
 
 ## Anecdotes et Curiosités
 - Apparemment tout le monde se souvient de la première mission qui se termine par un kill de soldat russe sur les [[Jeu vidéo - Toilettes|toilettes]].
-- Les doubles sticks n'existaient pas encore sur les gamepads. Du coup, le jeu avait des contrôles très bizarres qui n'ont pas du tout été suivi par les mêmes création du genre. De plus, les dev ont travaillé avec des manettes saturn durant la majorité du développement
+- Les doubles sticks n'existaient pas encore sur les gamepads. Du coup, le jeu avait des contrôles très bizarres qui n'ont pas du tout été suivi par les mêmes création du genre. De plus, les dev ont travaillé avec des manettes saturn durant la majorité du développement. En réalité, ils ne connaissaient pas encore le fonctionnement de la nouvelle manette [[Nintendo 64]]. Voici leur meilleure prédiction
+   ![[image-991.webp|500x337]]
 - En bonus de fin de jeu, il est possible de débloquer 2 niveaux tirés de
 	- [[L'homme au pistolet d'or]]
 	- [[Moonraker]]
@@ -82,6 +85,8 @@ type: game
 
 ## Liens et Ressources
 
-| Description | URL |
-| ----------- | --- |
-|             |     |
+| Description             | URL                                                                       |
+| ----------------------- | ------------------------------------------------------------------------- |
+| Archives [[Rare]]       | https://gamehistory.org/goldeneye-007/                                    |
+| Articles retrogaming.me | https://retrogaming.me/goldeneye-007-73-pages-darchives-de-rare-en-ligne/ |
+|                         |                                                                           |

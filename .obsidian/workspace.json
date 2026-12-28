@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Franchise Mario.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Retrogaming/GoldenEye 007.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Franchise Mario"
+              "title": "GoldenEye 007"
             }
           },
           {
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Super Mario",
+                "query": "Golde",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -266,6 +266,8 @@
   },
   "active": "1700ef0a6c41e554",
   "lastOpenFiles": [
+    "Attachments/image-991.webp",
+    "Franchise Mario.md",
     "Super Mario Bros.md",
     "Attachments/image-990.webp",
     "Moria.md",
@@ -303,8 +305,6 @@
     "Politique.md",
     "Culture/Histoire/Guerres dans le monde.md",
     "Loisirs/Sport/Sportifs/Cooper Flagg.md",
-    "Thibau Nys.md",
-    "Loisirs/Sport/Sportifs/Mathieu van der Poel.md",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
