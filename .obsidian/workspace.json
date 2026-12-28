@@ -127,7 +127,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "canvas",
+                "query": "Trump",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -281,7 +281,7 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "b8bed35747e891b9",
+  "active": "245850f62a8cdb3b",
   "lastOpenFiles": [
     "Avatar.md",
     "Généalogie CRPG.canvas",
