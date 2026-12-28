@@ -13,6 +13,7 @@ type: matos
 - Processeur : {{Nom et fréquence}}
 - RAM : {{Quantité de mémoire vive}}
 - Mascotte : 
+- Nom de code : Ultra 64
 
 ## Résumé et historique
 {{Gros résumé sur l’histoire de la console/micro, son impact sur le marché, ses innovations, ses succès ou échecs. Parle aussi des modèles révisés et de son influence sur l’industrie.}}

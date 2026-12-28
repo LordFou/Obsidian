@@ -27,7 +27,7 @@ type: game
 	- Niveau réalistes et crédibles, on a l'impression d'y être (JV)
 	- 7/10 ([[Mark Edmonds]] un des développeurs vétéran du jeu)
 	- Meilleur FPS sur [[Nintendo 64]] ([[Recalbox]])
-	- 8 millions de vente => plus gros succès pour la [[Nintendo 64]]
+	- 8 millions de vente => un des plus gros succès pour la [[Nintendo 64]]
 - **Gameplay** :
 - **Durée estimée** : 
 
@@ -41,10 +41,11 @@ type: game
 - **Thèmes abordés** : 
 	- [[Espionnage]]
 - **Influencé par** :
-	- Le film [[Film - Golden Eye]]
-	- Le film [[Heat|Heat]]
+	- Le film [[Film - Golden Eye|Golden Eye]]
+	- Le film [[Film Heat|Heat]]
 	- [[Virtua Cop]] pour le système de visée au pixel près
 	- [[Doom]]
+	- [[Sega]] (pour certaines idées ?)
 - **A inspiré** : 
 	- Alors que Quake fige un genre de FPS, [[GoldenEye 007]] crée un nouveau style de FPS infiltration et espionnage, pas juste un shooter. ==D'après JV, le jeu donne le "la" pour les 17 années à venir au moins (1997 -> ...)==
 - **Comparable à** :
@@ -81,12 +82,14 @@ type: game
 - Le mode multi a été développé en 6 semaines sans en parler à [[Nintendo]]. Il permet notamment de jouer à 4 sur la même console au même titre que le mario kart de l'époque. Ils partageront la vedette.
 - Dans le multi, on peut incarner un des personnages de [[GoldFinger]] => [[Oddjob]]. Celui-ci est plus petit (par erreur mais assumée) et peut déséquilibrer les parties.
 - Il y a eu un GoldenEye 2 de prévu mais ce sera refusé par [[Martin Hollis]] qui voulait partir de la boite et faire autre chose.
+- Un recueil de notes a failli disparaître. Il dormait sur une étagère inutilisée au siège de [[Rare]], au Royaume-Uni, jusqu'à un grand rangement des bureaux. Quelqu'un l'a récupéré avant qu'il ne parte à la benne et l'a emporté chez lui. Il est ensuite arrivé en Californie, dans les locaux de la Video Game History Foundation, en 2026. Le donateur a demandé à rester anonyme : on sait seulement qu'il s'agit d'un ancien employé de [[Rare]], qui a travaillé au studio après la création du jeu.
 
 
 ## Liens et Ressources
 
-| Description             | URL                                                                       |
-| ----------------------- | ------------------------------------------------------------------------- |
-| Archives [[Rare]]       | https://gamehistory.org/goldeneye-007/                                    |
-| Articles retrogaming.me | https://retrogaming.me/goldeneye-007-73-pages-darchives-de-rare-en-ligne/ |
-|                         |                                                                           |
+| Description                            | URL                                                                                                                                             |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Article Video Game History  Foundation | https://gamehistory.org/goldeneye-007/                                                                                                          |
+| Articles retrogaming.me                | https://retrogaming.me/goldeneye-007-73-pages-darchives-de-rare-en-ligne/                                                                       |
+| Archives [[Rare]]                      | [URL](https://archive.gamehistory.org/item/0e6f8608-5794-4337-839a-c554a337829d/pdf?token=3e40698c-d1a0-42c8-8949-f1491f49d57d&length=40882721) |
+![[image-993.webp|500x344]]
