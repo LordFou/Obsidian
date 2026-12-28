@@ -1,7 +1,7 @@
 ---
 type: game
 ---
-
+![[image-988.webp|500x500]]
 # Futurewar
 
 ## Informations Générales

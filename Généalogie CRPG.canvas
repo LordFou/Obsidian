@@ -1,13 +1,8 @@
 {
 	"nodes":[
-		{"id":"17e7401d9450a1d4","type":"group","x":-960,"y":-560,"width":1480,"height":360,"color":"#1250a1","label":"Genèse dans les universaités US"},
+		{"id":"17e7401d9450a1d4","type":"group","x":-960,"y":-560,"width":1480,"height":560,"color":"#1250a1","label":"Genèse dans les universaités US"},
 		{"id":"a480e92535801819","type":"text","text":"[[The Dungeon (pedit5)]] (1975)","x":-832,"y":-440,"width":290,"height":60},
-		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-667,"y":-300,"width":250,"height":60},
 		{"id":"f8ee28f98e28600d","type":"text","text":"[[m119h]] (1974) => ==🔴Premier RPG de l'histoire==","x":-880,"y":-540,"width":387,"height":60},
-		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-936,"y":-300,"width":250,"height":60},
-		{"id":"8ac347b43983a872","type":"text","text":"[[Moria]] (1975) => ==🔴Premier MMORPG (?)==","x":-465,"y":-410,"width":345,"height":60},
-		{"id":"c16180931ab96249","type":"text","text":"[[Oubliette]] (1977)","x":-383,"y":-300,"width":184,"height":60},
-		{"id":"d6fad7906af3c481","type":"text","text":"[[Futurewar]] (1977)\n => ==🔴Premier RPG de SF==\n => ==🔴Premier FPS/RPG==","x":-33,"y":-410,"width":360,"height":85},
 		{
 			"id":"1178aec29347c572",
 			"type":"text",
@@ -18,25 +13,25 @@
 			"width":200,
 			"height":60
 		},
-		{"id":"f70a12333fad0b79","type":"text","text":"Avatar (1979)","x":147,"y":-540,"width":250,"height":60},
-		{
-			"id":"83349462dae2750d",
-			"type":"text",
-			"text":"[[Mordor - Depths of Dejenol]] (1995)",
-			"styleAttributes":{},
-			"x":-442,
-			"y":-60,
-			"width":300,
-			"height":60
-		},
+		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-937,"y":40,"width":250,"height":60},
 		{
 			"id":"7093ce7641361a3f",
 			"type":"text",
 			"text":"[[Demise - Rise of the Ku'tan]] (1999)",
 			"styleAttributes":{},
-			"x":-100,
-			"y":-60,
+			"x":260,
+			"y":240,
 			"width":285,
+			"height":60
+		},
+		{
+			"id":"83349462dae2750d",
+			"type":"text",
+			"text":"[[Mordor - Depths of Dejenol]] (1995)",
+			"styleAttributes":{},
+			"x":21,
+			"y":160,
+			"width":300,
 			"height":60
 		},
 		{
@@ -44,11 +39,16 @@
 			"type":"text",
 			"text":"[[Wizardry]] (1981)",
 			"styleAttributes":{},
-			"x":-687,
-			"y":-60,
+			"x":-113,
+			"y":70,
 			"width":189,
 			"height":60
-		}
+		},
+		{"id":"c16180931ab96249","type":"text","text":"[[Oubliette]] (1977)","x":-3,"y":-274,"width":184,"height":60},
+		{"id":"8ac347b43983a872","type":"text","text":"[[Moria]] (1975) => ==🔴Premier MMORPG (?)==","x":-85,"y":-384,"width":345,"height":60},
+		{"id":"d6fad7906af3c481","type":"text","text":"[[Futurewar]] (1977)\n => ==🔴Premier RPG de SF==\n => ==🔴Premier FPS/RPG==","x":-329,"y":-385,"width":218,"height":85},
+		{"id":"1003ab1de60c586e","type":"text","text":"[[dnd]] (1975)","x":-633,"y":-300,"width":250,"height":60},
+		{"id":"f70a12333fad0b79","type":"text","text":"[[Avatar]] (1979)","x":-345,"y":-100,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"4578f7b50d8f63db","fromNode":"a480e92535801819","fromSide":"bottom","toNode":"60ef1676bbe2ae7b","toSide":"top"},
@@ -74,17 +74,6 @@
 			"color":"3"
 		},
 		{
-			"id":"73b7df2c42551ffc",
-			"styleAttributes":{"arrow":"circle","path":"dotted","pathfindingMethod":"a-star"},
-			"toFloating":false,
-			"fromFloating":false,
-			"fromNode":"1178aec29347c572",
-			"fromSide":"bottom",
-			"toNode":"8ac347b43983a872",
-			"toSide":"top",
-			"color":"3"
-		},
-		{
 			"id":"42ec8a9f7ead8a38",
 			"styleAttributes":{},
 			"toFloating":false,
@@ -92,17 +81,6 @@
 			"fromSide":"bottom",
 			"toNode":"c16180931ab96249",
 			"toSide":"top"
-		},
-		{
-			"id":"a2e6bcf52eb5a6ab",
-			"styleAttributes":{"path":"dotted","pathfindingMethod":"a-star","arrow":"circle"},
-			"toFloating":false,
-			"fromFloating":false,
-			"fromNode":"1178aec29347c572",
-			"fromSide":"bottom",
-			"toNode":"d6fad7906af3c481",
-			"toSide":"left",
-			"color":"3"
 		},
 		{
 			"id":"682018f820b9d8d1",
@@ -129,6 +107,54 @@
 			"fromNode":"c16180931ab96249",
 			"fromSide":"bottom",
 			"toNode":"7093ce7641361a3f",
+			"toSide":"top"
+		},
+		{
+			"id":"87cb508c84272e2a",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"c16180931ab96249",
+			"fromSide":"bottom",
+			"toNode":"f70a12333fad0b79",
+			"toSide":"top"
+		},
+		{
+			"id":"c117066203f627e0",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"1003ab1de60c586e",
+			"fromSide":"bottom",
+			"toNode":"f70a12333fad0b79",
+			"toSide":"top"
+		},
+		{
+			"id":"3eeed3e0278ca96a",
+			"styleAttributes":{"arrow":"circle","path":"dotted"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"1178aec29347c572",
+			"fromSide":"bottom",
+			"toNode":"d6fad7906af3c481",
+			"toSide":"top",
+			"color":"3"
+		},
+		{
+			"id":"b2678edb64166add",
+			"styleAttributes":{"path":"dotted","arrow":"circle"},
+			"toFloating":false,
+			"fromNode":"1178aec29347c572",
+			"fromSide":"right",
+			"toNode":"8ac347b43983a872",
+			"toSide":"top",
+			"color":"3"
+		},
+		{
+			"id":"f6aea47186b5e810",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"d6fad7906af3c481",
+			"fromSide":"bottom",
+			"toNode":"f70a12333fad0b79",
 			"toSide":"top"
 		}
 	],

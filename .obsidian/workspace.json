@@ -45,17 +45,17 @@
             "id": "b8bed35747e891b9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Futurewar.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Généalogie CRPG.canvas",
+                "viewState": {
+                  "x": -241.24053492468218,
+                  "y": -270,
+                  "zoom": -0.3985896577942072
+                }
               },
-              "icon": "lucide-file",
-              "title": "Futurewar"
+              "icon": "lucide-layout-dashboard",
+              "title": "Généalogie CRPG"
             }
           },
           {
@@ -283,11 +283,14 @@
   },
   "active": "b8bed35747e891b9",
   "lastOpenFiles": [
+    "Avatar.md",
     "Généalogie CRPG.canvas",
+    "Futurewar.md",
+    "Attachments/image-988.webp",
+    "Attachments/image-987.webp",
     "Oubliette.md",
     "Attachments/image-986.webp",
     "Attachments/image-985.webp",
-    "Futurewar.md",
     "Star Wars.md",
     "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Wizardry.md",
     "Moria.md",
@@ -309,18 +312,15 @@
     "Loisirs/Sport/Sportifs/Wout Van Aert.md",
     "Loisirs/Sport/Sportifs/Puck Pieterse.md",
     "Les décès de sportifs.md",
-    "Attachments/image-978.webp",
     "CXWorldCup.md",
     "Loisirs/Sport/Sportifs/Sara Casasola.md",
     "Lucinda Brand.md",
     "Politique.md",
     "Culture/Histoire/Guerres dans le monde.md",
-    "Attachments/image-977.webp",
     "Loisirs/Sport/Sportifs/Cooper Flagg.md",
     "Thibau Nys.md",
     "Loisirs/Sport/Sportifs/Mathieu van der Poel.md",
     "Zoe Bäckstedt.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/500 FINGER FILLET.md",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
