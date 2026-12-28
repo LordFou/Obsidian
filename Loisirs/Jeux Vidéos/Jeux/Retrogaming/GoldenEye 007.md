@@ -10,9 +10,11 @@ type: game
 - **Développeur** : 
 	- Studio : [[Rare]] 
 	- Personnalités : 
-		- [[Martin Hollis]] (Ingénieur)
+		- [[Martin Hollis]] (Ingénieur/Directeur du jeu)
 		- [[Mark Edmonds]] (Dévelopeur)
 		- [[Karl Hilton]] (Dévelopeur)
+		- [[Duncan Botwood]] (Concepteur des niveaux)
+		- [[David Doak]] (Concepteur)
 - **Éditeur** : 
 - **Plateformes** : [[Nintendo 64]]
 - **Franchise** : 
@@ -43,9 +45,10 @@ type: game
 - **Influencé par** :
 	- Le film [[Film - Golden Eye|Golden Eye]]
 	- Le film [[Film Heat|Heat]]
-	- [[Virtua Cop]] pour le système de visée au pixel près
-	- [[Doom]]
-	- [[Sega]] (pour certaines idées ?)
+	- [[Virtua Cop]] pour le système de visée au pixel près ([[Sega]])
+	- [[Doom]] ([[ID Software]])
+	- [[Desert Tank]] pour les déplacements
+	- [[Star Wars - Dark Forces]]
 - **A inspiré** : 
 	- Alors que Quake fige un genre de FPS, [[GoldenEye 007]] crée un nouveau style de FPS infiltration et espionnage, pas juste un shooter. ==D'après JV, le jeu donne le "la" pour les 17 années à venir au moins (1997 -> ...)==
 - **Comparable à** :
@@ -69,7 +72,7 @@ type: game
 
 ## Anecdotes et Curiosités
 - Apparemment tout le monde se souvient de la première mission qui se termine par un kill de soldat russe sur les [[Jeu vidéo - Toilettes|toilettes]].
-- Les doubles sticks n'existaient pas encore sur les gamepads. Du coup, le jeu avait des contrôles très bizarres qui n'ont pas du tout été suivi par les mêmes création du genre. De plus, les dev ont travaillé avec des manettes saturn durant la majorité du développement. En réalité, ils ne connaissaient pas encore le fonctionnement de la nouvelle manette [[Nintendo 64]]. Voici leur meilleure prédiction
+- Les doubles sticks n'existaient pas encore sur les gamepads. Du coup, le jeu avait des contrôles très bizarres qui n'ont pas du tout été suivi par les mêmes création du genre. De plus, les dev ont travaillé avec des manettes [[Sega Saturn|Saturn]] bricolées avec un joystick bon marché durant la majorité du développement. En réalité, ils ne connaissaient pas encore le fonctionnement de la nouvelle manette [[Nintendo 64]]. Voici leur meilleure prédiction
    ![[image-991.webp|500x337]]
 - En bonus de fin de jeu, il est possible de débloquer 2 niveaux tirés de
 	- [[L'homme au pistolet d'or]]
@@ -87,9 +90,11 @@ type: game
 
 ## Liens et Ressources
 
-| Description                            | URL                                                                                                                                             |
-| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Article Video Game History  Foundation | https://gamehistory.org/goldeneye-007/                                                                                                          |
-| Articles retrogaming.me                | https://retrogaming.me/goldeneye-007-73-pages-darchives-de-rare-en-ligne/                                                                       |
-| Archives [[Rare]]                      | [URL](https://archive.gamehistory.org/item/0e6f8608-5794-4337-839a-c554a337829d/pdf?token=3e40698c-d1a0-42c8-8949-f1491f49d57d&length=40882721) |
+| Description                               | URL                                                                                                                                             |
+| ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Article Video Game History  Foundation    | https://gamehistory.org/goldeneye-007/                                                                                                          |
+| Articles retrogaming.me                   | https://retrogaming.me/goldeneye-007-73-pages-darchives-de-rare-en-ligne/                                                                       |
+| Archives [[Rare]]                         | [URL](https://archive.gamehistory.org/item/0e6f8608-5794-4337-839a-c554a337829d/pdf?token=3e40698c-d1a0-42c8-8949-f1491f49d57d&length=40882721) |
+| Video Explicative Game History Foundation | https://youtu.be/6Dm16-_Mehg?si=qFoNsT2PWGI2Jgyv                                                                                                |
+|                                           |                                                                                                                                                 |
 ![[image-993.webp|500x344]]
