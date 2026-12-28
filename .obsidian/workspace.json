@@ -1,113 +1,41 @@
 {
   "main": {
-    "id": "f3f83180870b7147",
+    "id": "9b5738f129032660",
     "type": "split",
     "children": [
       {
-        "id": "7602bf44d3c8663e",
+        "id": "b081f69e9b3c29ff",
         "type": "tabs",
         "children": [
           {
-            "id": "9cc2b725ed69f99c",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Généalogie MMORPG.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie MMORPG"
-            }
-          },
-          {
-            "id": "d50e75ce8bef3223",
+            "id": "d1f28b4b79b1bbf2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
+                "file": "Culture/Histoire/Guerres dans le monde.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "dnd"
-            }
-          },
-          {
-            "id": "b8bed35747e891b9",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Généalogie CRPG.canvas",
-                "viewState": {
-                  "x": 79.76063100068231,
-                  "y": 189.34161089787784,
-                  "zoom": -0.7319229911275404
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie CRPG"
-            }
-          },
-          {
-            "id": "1700ef0a6c41e554",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Moria.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Moria"
-            }
-          },
-          {
-            "id": "a07adc45b7478709",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Wizardry.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Wizardry"
+              "title": "Guerres dans le monde"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "502adf7c640efea1",
+    "id": "10646f34a5623bcc",
     "type": "split",
     "children": [
       {
-        "id": "7639977c60f8f28b",
+        "id": "1a516746cabd1b8e",
         "type": "tabs",
         "children": [
           {
-            "id": "96417dc30c1b96bf",
+            "id": "2066e9a3d214d366",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -122,13 +50,13 @@
             }
           },
           {
-            "id": "245850f62a8cdb3b",
+            "id": "eb3c1bcab851ce97",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "canvas",
-                "matchingCase": false,
+                "query": "Guerre",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
                 "extraContext": false,
@@ -139,16 +67,23 @@
             }
           },
           {
-            "id": "2e4949c43cea5af5",
+            "id": "b4ebb1a377404fc4",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {
-                "showSearch": false,
-                "searchQuery": ""
-              },
+              "state": {},
               "icon": "lucide-bookmark",
               "title": "Signets"
+            }
+          },
+          {
+            "id": "dbacc6f984f28690",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
             }
           }
         ],
@@ -156,51 +91,51 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 294.3000183105469
   },
   "right": {
-    "id": "5e6955520fa4fe4b",
+    "id": "424a7915b112611b",
     "type": "split",
     "children": [
       {
-        "id": "1109fbf3d2a35951",
+        "id": "793a32453de58a2b",
         "type": "tabs",
         "children": [
           {
-            "id": "36090af6f8c01c4a",
+            "id": "38e1afb54a3a7718",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Championnat du Monde de Cyclisme.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Escape from Ever After.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Rétroliens"
+              "title": "Rétrolien pour Escape from Ever After"
             }
           },
           {
-            "id": "dc3a85a95d0a6804",
+            "id": "e2303466fd1c8ab2",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Championnat du Monde de Cyclisme.md",
+                "file": "Loisirs/Jeux Vidéos/Jeux/Moderne/Escape from Ever After.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Liens sortants"
+              "title": "Liens sortants de Escape from Ever After"
             }
           },
           {
-            "id": "9ad1c7b11450ac65",
+            "id": "9871d3b303142bba",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -215,12 +150,11 @@
             }
           },
           {
-            "id": "24c360ec86456402",
+            "id": "662b93150171007e",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Championnat du Monde de Cyclisme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -230,17 +164,17 @@
             }
           },
           {
-            "id": "63e081442f448ce5",
+            "id": "a57efce46b870585",
             "type": "leaf",
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
-            "id": "18f2722646109de2",
+            "id": "cfaee1bb38725775",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -248,88 +182,82 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "d38813b2cf982f28",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
-            }
           }
         ],
         "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 322.5
+    "width": 356.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
       "canvas:Créer un nouveau canvas": false,
+      "bases:Créer une nouvelle base": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
-      "bases:Créer une nouvelle base": false,
-      "obsidian-hypothesis-plugin:Sync your hypothesis highlights": false,
+      "obsidian-media-db-plugin:Add new Media DB entry": false,
       "obsidian-git:Open Git source control": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-media-db-plugin:Add new Media DB entry": false
+      "obsidian-hypothesis-plugin:Sync your hypothesis highlights": false
     }
   },
-  "active": "b8bed35747e891b9",
+  "active": "d1f28b4b79b1bbf2",
   "lastOpenFiles": [
-    "Avatar.md",
-    "Généalogie CRPG.canvas",
-    "Futurewar.md",
-    "Attachments/image-988.webp",
-    "Attachments/image-987.webp",
-    "Oubliette.md",
-    "Attachments/image-986.webp",
-    "Attachments/image-985.webp",
-    "Star Wars.md",
-    "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Wizardry.md",
-    "Moria.md",
-    "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
-    "Androïd.md",
-    "Généalogie MMORPG.canvas",
-    "The Dungeon (pedit5).md",
-    "Attachments/image-984.webp",
-    "Attachments/image-983.webp",
-    "Attachments/image-982.webp",
-    "Attachments/image-981.webp",
-    "Attachments/image-980.webp",
-    "Attachments/image-979.webp",
-    "m119h.md",
-    "Généalogie Nintendo.canvas",
-    "Gilles Thomas.md",
-    "Loisirs/Sport/Sportifs/Emiel Verstrynge.md",
-    "Tibor Del Grosso.md",
-    "Loisirs/Sport/Sportifs/Wout Van Aert.md",
-    "Loisirs/Sport/Sportifs/Puck Pieterse.md",
-    "Les décès de sportifs.md",
-    "CXWorldCup.md",
-    "Loisirs/Sport/Sportifs/Sara Casasola.md",
-    "Lucinda Brand.md",
-    "Politique.md",
-    "Culture/Histoire/Guerres dans le monde.md",
-    "Loisirs/Sport/Sportifs/Cooper Flagg.md",
-    "Thibau Nys.md",
-    "Loisirs/Sport/Sportifs/Mathieu van der Poel.md",
-    "Zoe Bäckstedt.md",
-    "Généalogie Commodore.canvas",
-    "Généalogie Matos Atari.canvas",
-    "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
-    "Généalogie des Jeux Vidéos.canvas",
-    "Historique Jeux Vidéo.canvas",
+    "Culture/Médecine/Coronavirus MERS (MERS-CoV).md",
     "Culture/Médecine",
+    "m119h.md",
+    "[[Media.md",
+    "Wii Wheel.md",
+    "Wii Mini.md",
+    "Westwood Associates.md",
+    "Virgin Games.md",
+    "Tom Hall.md",
+    "Stan Dewulf.md",
+    "Soccer Kid.md",
+    "Sandy Petersen.md",
+    "SSI.md",
+    "Retroid.md",
+    "Loisirs/Sport/Sportifs/Julie Brouwers.md",
+    "Attachments/image-977.webp",
+    "Attachments/image-976.webp",
+    "Attachments/image-975.webp",
+    "Attachments/image-974.webp",
+    "Attachments/image-973.webp",
+    "Attachments/image-972.webp",
+    "Attachments/image-971.webp",
+    "Attachments/image-970.webp",
+    "Attachments/image-969.webp",
+    "Attachments/image-968.webp",
+    "Amiga CD32.md",
+    "Amiga 600.md",
+    "Amiga 500.md",
+    "Amiga 4000.md",
+    "Amiga 1000.md",
+    "Alain Damasio.md",
+    "Adrian Carmack.md",
+    "Tomohiro Nishikado.md",
+    "The Dungeon (pedit5).md",
+    "Strange Scaffold.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Assoupi.md",
+    "Loisirs/Jeux Vidéos/Sociétés/Aspyr Media.md",
     "Historique Ordinateurs.canvas",
-    "Media DB/images",
+    "Historique Jeux Vidéo.canvas",
+    "Généalogie des consoles de jeux vidéo.canvas",
+    "Généalogie PLATO.canvas",
+    "Généalogie CRPG.canvas",
     "Loisirs/Projet Perso",
-    "Généalogie PLATO.canvas"
+    "Loisirs/Jeux Vidéos/Musées",
+    "Famille/Vacances/Danemark/Bork Havn",
+    "Famille/Vacances/Danemark",
+    "Famille/Vacances",
+    "Loisirs/Sport/Compétitions/Sans titre",
+    "Sans titre",
+    "TI-99",
+    "Media DB/wiki",
+    "Loisirs/Jeux Vidéos/Généalogie Société.canvas"
   ]
 }

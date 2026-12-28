@@ -56,4 +56,11 @@
 
 # Israël / Palestine
 - Après un attentat et une prise de nombreux otages par les terroristes du [[Hamas]] (tout a fait condamnable hein), Israël s'est lancé dans une guerre et surtout dans une surenchère qui aujourd'hui pousse le gouvernement israëlien à un véritable [[Génocide Palestinien]]
-- 
+
+# USA vs Cuba
+
+- Novembre - Décembre
+	- Menaces de Trump envers Cuba
+	- Mouvements des troupes de la Navy vers Cuba (22 avions ravitailleurs)
+- 28 déc 2026 : 
+	- Attaque ciblée sur un port par des F-35 américains afin de détruire le programme de drône cubains (en cours)
