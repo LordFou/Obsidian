@@ -42,23 +42,6 @@
             }
           },
           {
-            "id": "b8bed35747e891b9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Donald Trump.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Donald Trump"
-            }
-          },
-          {
             "id": "1700ef0a6c41e554",
             "type": "leaf",
             "state": {
@@ -281,8 +264,9 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "b8bed35747e891b9",
+  "active": "1700ef0a6c41e554",
   "lastOpenFiles": [
+    "Donald Trump.md",
     "Attachments/image-989.webp",
     "Généalogie CRPG.canvas",
     "Avatar.md",
@@ -304,7 +288,6 @@
     "Attachments/image-982.webp",
     "Attachments/image-981.webp",
     "Attachments/image-980.webp",
-    "Attachments/image-979.webp",
     "m119h.md",
     "Généalogie Nintendo.canvas",
     "Gilles Thomas.md",
