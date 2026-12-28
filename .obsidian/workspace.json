@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Moria.md",
+                "file": "Super Mario Bros.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Moria"
+              "title": "Super Mario Bros"
             }
           },
           {
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Trump",
+                "query": "Super Mario",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -266,6 +266,7 @@
   },
   "active": "1700ef0a6c41e554",
   "lastOpenFiles": [
+    "Moria.md",
     "Donald Trump.md",
     "Attachments/image-989.webp",
     "Généalogie CRPG.canvas",
@@ -278,7 +279,6 @@
     "Attachments/image-985.webp",
     "Star Wars.md",
     "Loisirs/Jeux Vidéos/Jeux/Retrogaming/Wizardry.md",
-    "Moria.md",
     "Loisirs/Jeux Vidéos/Jeux/Moderne/dnd.md",
     "Androïd.md",
     "Généalogie MMORPG.canvas",

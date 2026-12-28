@@ -34,7 +34,7 @@ type: game
 - **A inspiré** : 
 - **Comparable à** :
 ## Anecdotes et Curiosités
-- 
+- Une faille a été trouvée dans le monde 1-2. Dans un des tableaux, on peut déclencher un écrasement de la mémoire au tableau suivant, ce qui déclenche l'écriture de texte avec la manette et de là, on peut accéder à la fin du jeu. Nouveau record du monde de speed running => 57 sec. [Article Rom Games](https://www.rom-game.fr/news/7885-mario-bros-manette.html)
 ## Liens et Ressources
 
 | Description | URL |
