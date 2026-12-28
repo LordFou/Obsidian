@@ -1,7 +1,7 @@
 ---
 type: game
 ---
-
+![[image-986.webp|500x500]]
 # Oubliette
 
 ## Informations Générales
@@ -11,7 +11,7 @@ type: game
 	- Studio : 
 	- Personnalités : 
 - **Éditeur** : 
-- **Plateformes** : 
+- **Plateformes** : [[PLATO]]
 - **Franchise** : 
 - **Genre** : 
 - **Résumé** :  

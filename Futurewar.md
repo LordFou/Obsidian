@@ -13,7 +13,7 @@ type: game
 - **Éditeur** : 
 - **Plateformes** : [[PLATO]]
 - **Franchise** : 
-- **Genre** : [[RPG]], [[MMORPG]]
+- **Genre** : [[RPG]], [[FPS]]
 - **Résumé** :  le jeu envoie les joueurs dans le futur lointain de 2020 (!!). Une guerre nucléaire à détruit la terre et a créé une armée de mutants. Vous devez toujours explorer des donjons mais avec quelques twists (comme éviter de marcher sur une mine ou être empoisonné par l'air ambiant)
 
 ## Détails Techniques
@@ -35,6 +35,10 @@ type: game
 		- Prêtre
 		- ...
 	- Vous avez un radar qui détecte les joueurs et les ennemis
+	- Combat
+		- Lorsque vous le débutez, votre arme apparait à l'écran en mode FPS et vous devez l'armer avant de tirer. 
+		- Il est découpé en courtes périodes de réaction qui donnent un effet temps réel.
+	- 
 
 - **Durée estimée** : 
 
@@ -50,7 +54,9 @@ type: game
 - **A inspiré** : 
 - **Comparable à** :
 ## Anecdotes et Curiosités
-- 
+- Premier RPG de SF de l'histoire
+- Premier RPG/FPS de l'histoire
+- Pas de lien avec [[Doom]] mais les ressemblances sont étonnantes.
 ## Liens et Ressources
 
 | Description | URL       |

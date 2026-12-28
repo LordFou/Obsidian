@@ -219,7 +219,7 @@
     "quality": 100,
     "colorDepth": 1,
     "resizeMode": "Fill",
-    "desiredWidth": 400,
+    "desiredWidth": 300,
     "desiredHeight": 300,
     "desiredLongestEdge": 250,
     "enlargeOrReduce": "Reduce",

@@ -7,7 +7,7 @@
 		{"id":"60ef1676bbe2ae7b","type":"text","text":"[[Rogue]] (1980)","x":-936,"y":-300,"width":250,"height":60},
 		{"id":"8ac347b43983a872","type":"text","text":"[[Moria]] (1975) => ==🔴Premier MMORPG (?)==","x":-465,"y":-410,"width":345,"height":60},
 		{"id":"c16180931ab96249","type":"text","text":"[[Oubliette]] (1977)","x":-383,"y":-300,"width":184,"height":60},
-		{"id":"d6fad7906af3c481","type":"text","text":"[[Futurewar]] (1977 => ==🔴Premier RPG de SF==","x":-33,"y":-410,"width":360,"height":60},
+		{"id":"d6fad7906af3c481","type":"text","text":"[[Futurewar]] (1977)\n => ==🔴Premier RPG de SF==\n => ==🔴Premier FPS/RPG==","x":-33,"y":-410,"width":360,"height":85},
 		{
 			"id":"1178aec29347c572",
 			"type":"text",

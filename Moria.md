@@ -11,7 +11,7 @@ type: game
 	- Studio : 
 	- Personnalités : 
 - **Éditeur** : 
-- **Plateformes** : plato
+- **Plateformes** : 
 - **Franchise** : 
 - **Genre** : [[RPG]], [[MMORPG]]
 - **Résumé** :  
