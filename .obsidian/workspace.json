@@ -45,17 +45,17 @@
             "id": "b8bed35747e891b9",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Généalogie CRPG.canvas",
-                "viewState": {
-                  "x": 79.76063100068231,
-                  "y": 189.34161089787784,
-                  "zoom": -0.7319229911275404
-                }
+                "file": "Donald Trump.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Généalogie CRPG"
+              "icon": "lucide-file",
+              "title": "Donald Trump"
             }
           },
           {
@@ -281,10 +281,11 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false
     }
   },
-  "active": "245850f62a8cdb3b",
+  "active": "b8bed35747e891b9",
   "lastOpenFiles": [
-    "Avatar.md",
+    "Attachments/image-989.webp",
     "Généalogie CRPG.canvas",
+    "Avatar.md",
     "Futurewar.md",
     "Attachments/image-988.webp",
     "Attachments/image-987.webp",

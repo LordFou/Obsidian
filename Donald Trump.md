@@ -15,7 +15,7 @@
 			- Allemagne
 		- Les européens qui réagissent
 			- Espagne
-	- Il crée un groupe pour la paix en parallèle de l'ONU... y'a quand même 2 pays européens dedans... 
+	- Il crée un groupe pour la paix en parallèle de l'ONU... y'a quand même 2-3 pays européens dedans... 
 	  ![[image-452.webp]]
 - Février 2026
 	- [[Donald Trump]] et [[Benjamin Netanayou]] attaque l'[[Iran]] => [[Guerres dans le monde]]
@@ -24,4 +24,7 @@
 	- ![[image-453.webp]]
 - Juin 2026
 	- Combat de MMA organisé dans le jardin de la [[Maison Blanche]] => [Article](https://www.rtbf.be/article/des-combats-dans-le-jardin-de-la-maison-blanche-pour-l-anniversaire-de-trump-l-evenement-mma-le-plus-attendu-de-l-histoire-11692028)
-- 
+- Décembre 2026
+	- [[Donald Trump]] attaque Cuba
+- Trump le "Président de la paix" qui se dit candidat au Prix Nobel 
+  ![[image-989.webp|500x625]]
