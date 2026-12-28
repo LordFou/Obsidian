@@ -25,6 +25,7 @@ content:
 | Titre                       | Année | Plateformes  | Remarque |
 | --------------------------- | ----- | ------------ | -------- |
 | [[Wrecking Crew]]           | 1985  | [[NES]]      |          |
+| [[Super Mario Bros]]        | 1985  | [[NES]]      |          |
 | [[Super Mario Bros 3]]      |       |              |          |
 | [[Super Mario Galaxy]]      |       |              |          |
 | [[Super Mario Bros Wonder]] |       |              |          |

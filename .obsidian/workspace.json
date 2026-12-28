@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Super Mario Bros.md",
+                "file": "Franchise Mario.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Super Mario Bros"
+              "title": "Franchise Mario"
             }
           },
           {
@@ -266,6 +266,8 @@
   },
   "active": "1700ef0a6c41e554",
   "lastOpenFiles": [
+    "Super Mario Bros.md",
+    "Attachments/image-990.webp",
     "Moria.md",
     "Donald Trump.md",
     "Attachments/image-989.webp",
@@ -287,7 +289,6 @@
     "Attachments/image-983.webp",
     "Attachments/image-982.webp",
     "Attachments/image-981.webp",
-    "Attachments/image-980.webp",
     "m119h.md",
     "Généalogie Nintendo.canvas",
     "Gilles Thomas.md",
@@ -304,7 +305,6 @@
     "Loisirs/Sport/Sportifs/Cooper Flagg.md",
     "Thibau Nys.md",
     "Loisirs/Sport/Sportifs/Mathieu van der Poel.md",
-    "Zoe Bäckstedt.md",
     "Généalogie Commodore.canvas",
     "Généalogie Matos Atari.canvas",
     "Loisirs/Jeux Vidéos/Généalogie Société.canvas",
